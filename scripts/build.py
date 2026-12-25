@@ -1,0 +1,73 @@
+"""Build a portable reader from the local snapshot, without any network calls."""
+import argparse
+import base64
+import csv
+import json
+from pathlib import Path
+import wave
+
+ROOT = Path(__file__).resolve().parents[1]
+SYSTEMS = ['Li', 'Gong', 'Miyake']
+
+
+def validate(items, glosses):
+    if len(items) != 20 or len({r['code'] for r in items}) != 20:
+        raise ValueError('20 distinct code points required')
+    expected = set()
+    for n, r in enumerate(items, 1):
+        if r['n'] != n or r['code'] != f"U+{ord(r['x']):05X}":
+            raise ValueError(f"Unexpected character or sequence at {n}")
+        if (len(r['cols']) != 3 or len(r['clips']) != 3 or r['tone'] not in (1, 2)
+                or any(not s.endswith(str(r['tone'])) for s in r['cols'][:2])):
+            raise ValueError(f"Readings or tone at {n}")
+        if bool(r['wen']) != bool(r['fan']) or len(r['fan']) not in (0, 2):
+            raise ValueError(f"Fanqie at {n}")
+        expected.update((r['code'], p) for p in r['ms'])
+    if len(glosses) != len(expected) or {(g['code'], g['position']) for g in glosses} != expected:
+        raise ValueError('Manuscript locations mismatch')
+
+
+def load():
+    rows = json.loads((ROOT/'data/readings.json').read_text('utf-8'))
+    with (ROOT/'data/glosses.tsv').open(encoding='utf-8', newline='') as f:
+        glosses = list(csv.DictReader(f, delimiter='\t'))
+    validate(rows, glosses)
+    return rows, glosses
+
+
+def encode(raw):
+    return base64.b64encode(raw).decode('ascii')
+
+
+def render(audio):
+    rows, glosses = load()
+    sounds = {}
+    for r in rows:
+        r['sources'] = [g for g in glosses if g['code'] == r['code']]
+        if not audio:
+            continue
+        for system, clip in zip(SYSTEMS, r['clips']):
+            clip['sounds'] = []
+            for suffix in ('', '_flat'):
+                file = audio / f"{r['n']:02d}_{r['code']}_{system}{suffix}.wav"
+                with wave.open(str(file)) as wav:
+                    if ((wav.getframerate(), wav.getsampwidth(), wav.getnchannels()) != (22050, 2, 1)
+                            or round(wav.getnframes()*1000/22050) != clip['ms']
+                            or len(wav.readframes(wav.getnframes())) != wav.getnframes()*2):
+                        raise ValueError(file)
+                raw = file.read_bytes()
+                clip['sounds'].append(sounds.setdefault(raw, len(sounds)))
+    page = (ROOT/'scripts/reader.html').read_text('utf-8')
+    def safe(data):
+        return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+    return (page.replace('@@FONT@@', encode((ROOT/'assets/Tangut.woff2').read_bytes()))
+            .replace('@@OFL@@', (ROOT/'assets/OFL.txt').read_text('utf-8'))
+            .replace('@@DATA@@', safe(rows)).replace('@@AUDIO@@', safe(list(map(encode, sounds)))))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--audio', type=Path, help='Directory with all 120 demonstration WAV files')
+    parser.add_argument('--out', type=Path, default=ROOT/'index.html')
+    args = parser.parse_args()
+    args.out.write_text(render(args.audio), encoding='utf-8', newline='\n')

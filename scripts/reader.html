@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>西夏语音研究 · 二十字对读</title>
+<style>
+@font-face{font-family:Tang;src:url(data:font/woff2;base64,@@FONT@@);font-display:swap;unicode-range:U+17000-18DFF}
+*{box-sizing:border-box}body{margin:0;color:#173e40;background:#f7f4eb;font:16px/1.65 Tang,"Noto Serif CJK SC","Songti SC",serif}
+main{max-width:1100px;margin:auto;padding:24px}header,.row,nav,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:2px solid #173e40;padding-bottom:14px}h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);letter-spacing:.08em}
+h2{font-size:24px}h3{font-size:17px;margin:18px 0 6px}small,.meta,footer,summary,select,input,button{font:14px/1.6 Tang,system-ui,sans-serif}
+.meta,small,footer{color:#526660}.accent,b{color:#993c29}a{color:#176357;text-underline-offset:3px}
+button,input,select{border:1px solid #b5c4bb;border-radius:5px;padding:8px 12px;background:#fffdf7;color:inherit;max-width:100%;min-height:42px}
+button,select,summary{cursor:pointer}button:hover,button:focus-visible{border-color:#176357;background:#e4ede5}button[aria-pressed=true],button.active,.primary{background:#17564e;color:white;border-color:#17564e}
+button:disabled{opacity:.55;cursor:default}.layout{display:grid;grid-template-columns:285px 1fr;gap:32px;margin:22px 0}
+#menu{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}#menu button{padding:3px 0 6px;font-size:30px;line-height:1.45}
+#menu span{display:block;font:12px system-ui;opacity:.86}input,select{width:100%;margin-bottom:8px}
+.hero{display:flex;align-items:center;gap:18px;margin-bottom:14px}.glyph{font-size:72px;line-height:1.35;color:#993c29}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.cols article{padding:13px;background:#fffdf7;border-top:3px solid #adbdaf}
+.ipa{font:23px/1.8 "DejaVu Sans",sans-serif;overflow-wrap:anywhere;color:#142e36}.cols button{width:100%;margin:6px 0}
+.note{padding:12px 15px;background:#eee8d8;border-left:3px solid #b37f43;margin:12px 0}.tools{gap:6px;justify-content:flex-start}
+section,aside{min-width:0}details{border-top:1px solid #ced4c6;margin-top:14px;padding-top:10px}summary{font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px;overflow-wrap:anywhere}td,th{text-align:left;border-bottom:1px solid #d5dacd;padding:6px 5px}
+#positions p{overflow-wrap:anywhere;margin:6px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+footer{border-top:1px solid #b8bfaf;padding:16px 0}#status{min-height:24px}#empty{padding:10px 0}.tag{font-size:13px;color:#843d26;letter-spacing:.08em}
+@media(max-width:760px){main{padding:14px}.layout{display:block;margin:12px 0}.cols{gap:5px}.cols article{padding:7px}.ipa{font-size:18px}
+#menu{display:flex;overflow:auto;padding-bottom:5px}#menu button{min-width:52px;font-size:23px}.glyph{font-size:55px}
+.cols small{font-size:12px}.cols button{padding:6px 2px}.filters{display:grid;grid-template-columns:1fr 1fr;gap:6px}.hero{gap:12px}h2{font-size:21px}.side{display:none}}
+</style></head>
+<body><main>
+<header><h1>西夏语音研究</h1><span class="tag">二十字对读　／　研究样本 01</span></header>
+<div class="layout"><aside>
+<div class="filters">
+<input type="search" id="query" aria-label="检索字、释义或码位" placeholder="烟雾、字形或 U+17FC9">
+<select id="filter" aria-label="筛选证据"><option value="all">全部样本</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
+</div>
+<div class="row meta"><span id="count"></span><button id="reset">重置</button></div>
+<div id="menu"></div><p class="side meta">前 3 字可连看“烟雾”的反切。第 8、17 字适合比较两种起音。词组的释义属于整词。</p>
+</aside>
+<section><div id="empty" hidden>未找到匹配字，请调整检索词或筛选条件。</div><div id="body">
+<nav><button id="prev">‹ 上一字</button><span class="meta" id="number"></span><button id="next">下一字 ›</button></nav>
+<div id="head"></div>
+<div id="controls" class="tools"><button id="normal" aria-pressed="true">原演示调</button><button id="flat" aria-pressed="false">统一音高</button><button id="sequence">▶ 三栏连听</button><button id="stop">停止</button></div>
+<div id="cols" class="cols"></div>
+<div id="status" role="status" class="meta"></div>
+<div id="notes"></div>
+<h3>韵书与反切</h3><div id="rime"></div>
+<h3>英藏写本 · 藏文注音</h3><div id="ms"></div>
+<h3>《番汉合时掌中珠》</h3><div id="positions"></div>
+<details><summary>单字调值与连读的限度</summary>
+<p>调类 1、2 对应平、上。龚勋（2025）提出单字平声高降、上声中平的假说，<a href="https://doi.org/10.30184/BCL.202506_18(1).0002">见论文</a>。龚煌城拟音另列，两位学者须区分。原演示调沿用试听包的人为曲线，没有实现这套新假说。统一模式的目标是 135 Hz。单字调不能直接推定句调。</p></details>
+<details><summary>盲测资格与证据边界</summary>
+<p>本页列出的注音已查阅，仅作复核。合格的独立盲测为 0 条。未录字位表示样本索引中未列，不能推断原书没有。亲属语言、真人试读和连读声学检查待补。每项材料单独核验，不计算历史真实性百分比。</p></details>
+</div></section></div>
+<footer>拟音及韵表据五订稿试听样本。定位参照万彬《西夏文造字谱》十九订稿。三宅栏末数不作调类。所有示范音均为合成近似音。
+<details><summary>资料来源与字体许可</summary>
+<p>研究编排按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名。选字、重排及加注后独立呈现。<a href="https://github.com/mangooding/tangut-atlas/tree/6c47b9902e7c345372aa11fd427be1b82140d491">五订稿</a> · <a href="https://github.com/mangooding/tangut-atlas/tree/3c71b5020a42d712e45be0f770949ae13aecdc03/data">十九订稿附表</a> · <a href="https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8">原拟音栏</a> · <a href="https://github.com/nkay0/Tangut-rhyme-dictionaries-data/tree/5feb1ef399041c2749a5c007f4850c6bd53a0c65">韵表</a> · <a href="https://www.babelstone.co.uk/Tangut/TangutTibetan.html">Andrew West 藏文转录索引</a>。Noto Serif Tangut 子集。</p><pre>@@OFL@@</pre></details></footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script><script type="application/json" id="audio">@@AUDIO@@</script>
+<script>
+const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent), sounds=JSON.parse($('audio').textContent);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const names=['李范文','龚煌城','三宅'], player=new Audio();
+let current=rows.find(r=>r.code===location.hash.slice(1))||rows[0], pool=rows, flat=0, version=0;
+function halt(){
+ version++;player.pause();player.onended=null;player.onerror=null;$('status').textContent='';
+}
+function play(ids){
+ halt();const token=version;
+ function advance(){
+  if(version!==token)return;
+  if(!ids.length){$('status').textContent='播放完毕';return}
+  const i=ids.shift();
+  player.src='data:audio/wav;base64,'+sounds[current.clips[i].sounds[flat]];
+  $('status').textContent='正在播放 · '+names[i]+(flat?' · 统一音高':' · 原演示调');
+  player.onended=advance;
+  player.play().catch(()=>{if(version===token)$('status').textContent='浏览器未能播放，请用系统浏览器打开后重试。'});
+ }
+ advance();
+}
+const filters={all:r=>true,fan:r=>!!r.fan,ms:r=>r.ms.length>0,palm:r=>Object.keys(r.palm).length>0,diff:r=>r.cols[0]!==r.cols[1]};
+function search(){
+ const q=$('query').value.trim().toUpperCase();
+ pool=rows.filter(r=>filters[$('filter').value](r)&&[r.x,r.name,r.code,r.lfw,...r.cols].some(t=>t.toUpperCase().includes(q)));
+ show(pool.includes(current)?current:pool[0]);
+}
+function show(r){
+ halt();$('body').hidden=!r;$('empty').hidden=!!r;
+ $('count').textContent=pool.length+' / '+rows.length+' 字';
+ $('menu').replaceChildren(...pool.map(x=>{
+  const b=document.createElement('button');b.className=r===x?'active':'';
+  b.innerHTML=esc(x.x)+'<span>'+String(x.n).padStart(2,'0')+'</span>';b.title=x.name+' '+x.code;
+  b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',String(x===r));b.onclick=()=>show(x);return b;
+ }));
+ if(!r)return;
+ current=r;
+ const menu=$('menu'), b=menu.querySelector('.active');
+ menu.scrollLeft=b.offsetLeft-menu.offsetLeft-(menu.clientWidth-b.offsetWidth)/2;
+ $('number').textContent='样本 '+String(r.n).padStart(2,'0')+' / 20';
+ $('head').innerHTML='<div class="hero"><div class="glyph">'+esc(r.x)+'</div><div><h2>'+esc(r.name)+'</h2><div class="meta">'+esc(r.code)+'　'+esc(r.lfw)+'　综合韵 '+r.rime+'　调类 '+r.tone+'</div></div></div>';
+ $('controls').style.display=sounds.length?'flex':'none';
+ $('cols').innerHTML=r.cols.map((v,i)=>{
+  const c=r.clips[i], f=flat?c.ff:c.f;
+  return '<article><small>'+names[i]+'</small><div class="ipa">'+esc(v)+'</div>'+(sounds.length?'<button data-clip="'+i+'">▶ '+(i===2?'简读':'试听')+'</button><small>'+f[0]+' → '+f[1]+' Hz<br>'+c.ms+' ms</small>':'')+'</article>';
+ }).join('');
+ $('cols').querySelectorAll('button').forEach(btn=>btn.onclick=()=>play([+btn.dataset.clip]));
+ $('notes').innerHTML='<p class="meta">'+(sounds.length?'基频为合成有声段首尾各五分之一的中位数。':'当前为无音频版。')+'三宅末数不作声调。</p><div class="note"><b>'+(filters.diff(r)?'李、龚写法有异':'李、龚写法相同')+'</b>　'+esc(r.note)+'</div>';
+ $('rime').innerHTML='韵表序号 '+esc(r.seq)+(r.fan?'　《文海》'+esc(r.wen)+'　反切 <strong>'+esc(r.fan)+'</strong>':'　样本未列反切')+(r.check.length?'<p class="meta">三栏已经逐项对照十九订稿 '+esc(r.check.join('、'))+' 表。</p>':'');
+ $('ms').innerHTML=r.sources.length?'<table><tr><th>馆号 · 行位</th><th>West</th><th>Tai</th><th>Stein</th></tr>'+r.sources.map(g=>'<tr><td><a href="https://www.babelstone.co.uk/Tangut/Or_12380_'+Number(g.position.split('·')[0])+'.html">'+esc(g.position)+'</a></td><td>'+esc(g.West)+'</td><td>'+esc(g.Tai)+'</td><td>'+esc(g.Stein1928)+'</td></tr>').join('')+'</table><p class="meta">据 West 对读表复核，未校原件。横线表示未列。多次出现不能算作多份独立证据。</p>':'本批未列藏文注音。';
+ if(r.code==='U+17365')$('ms').innerHTML+='<b>11:11 存在异读，保留 rgo 与 rgi 两种转录。</b>';
+ $('positions').innerHTML=Object.entries(r.palm).map(([k,v])=>'<p>'+esc(k)+'　'+esc(v.join('、'))+'</p>').join('')||'本批未列相关字位。';
+ if(filters.palm(r))$('positions').innerHTML+='<p class="meta">夏词是词条，左注为注汉字音的西夏字。这里仅定位，不据出现次数判定读音。</p>';
+}
+$('normal').onclick=$('flat').onclick=e=>{
+ flat=Number(e.target.id==='flat');$('normal').setAttribute('aria-pressed',String(!flat));$('flat').setAttribute('aria-pressed',String(!!flat));show(current)
+};
+$('sequence').onclick=()=>play([0,1,2]);$('stop').onclick=halt;
+$('prev').onclick=()=>show(pool[(pool.indexOf(current)+pool.length-1)%pool.length]);
+$('next').onclick=()=>show(pool[(pool.indexOf(current)+1)%pool.length]);
+$('filter').onchange=search;$('query').oninput=search;
+$('reset').onclick=()=>{$('query').value='';$('filter').value='all';pool=rows;show(rows[0])};
+show(current);
+</script></body></html>

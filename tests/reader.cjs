@@ -1,0 +1,48 @@
+// Unit-test page logic without a browser, audio device, or network.
+const assert=require('node:assert/strict'), fs=require('node:fs'), vm=require('node:vm');
+const html=fs.readFileSync(__dirname+'/../index.html','utf8');
+const elements={};
+class Element {
+  constructor(){this.style={};this.value='';this.children=[]}
+  setAttribute(k,v){this[k]=v}
+  replaceChildren(...nodes){this.children=nodes}
+  querySelector(){return this.children.find(b=>b.className==='active')}
+  querySelectorAll(){return [...this.innerHTML.matchAll(/data-clip="(\d)"/g)].map(m=>({dataset:{clip:m[1]}}))}
+}
+for(const [,id] of html.matchAll(/ id="(\w+)"/g)) elements[id]=new Element();
+for(const [,id,body] of html.matchAll(/<script type="application\/json" id="(\w+)">(.+?)<\/script>/g))elements[id].textContent=body;
+elements.filter.value='all';
+let queue=[];
+class Audio {
+  play(){queue.push(this.src);return Promise.resolve()}
+  pause(){this.paused=true}
+}
+const doc={getElementById:id=>elements[id],createElement:()=>new Element()};
+const env=vm.createContext({document:doc,location:{hash:''},Audio});
+const run=s=>vm.runInContext(s,env,{timeout:2000});
+run(html.split('<script>')[1].split('</script>')[0]);
+for(const [f,n] of Object.entries({diff:2,palm:11,fan:8,ms:3,all:20})){
+ elements.filter.value=f;elements.filter.onchange();assert.equal(elements.menu.children.length,n);
+ elements.reset.onclick();
+}
+elements.query.value='U+17365';elements.query.oninput();assert.ok(elements.ms.innerHTML.includes('rgo'));
+elements.query.value='no-match';elements.query.oninput();assert.equal(elements.body.hidden,true);
+elements.reset.onclick();
+for(const mode of ['flat','normal']){
+ elements[mode].onclick({target:{id:mode}});
+ for(let n=1;n<=20;n++){
+  assert.equal(run('current.n'),n);
+  queue=[];elements.sequence.onclick();
+  for(let i=0;i<3;i++)run('player.onended()');
+  assert.equal(queue.length,3);
+  assert.equal(elements.status.textContent,'播放完毕');
+  for(const [i,sys] of ['Li','Gong','Miyake'].entries()){
+   const file=String(n).padStart(2,'0')+'_'+run('current.code')+'_'+sys+(mode==='flat'?'_flat':'')+'.wav';
+   const expected=fs.readFileSync(__dirname+'/../audio/'+file).toString('base64');
+   assert.ok(queue[i]==='data:audio/wav;base64,'+expected,file);
+  }
+  elements.next.onclick();
+ }
+}
+elements.sequence.onclick();elements.stop.onclick();assert.equal(run('player.onended'),null);
+console.log('OK: 20 characters, filters, lookup, 120 clip routes, simulated playback queue and stop');

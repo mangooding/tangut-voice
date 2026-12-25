@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.tmp
+.venv/
+notes.html
+synthesis/kit/
+synthesis/entries.json.gz
+synthesis/rhyme.csv
+synthesis/mix.wav
+synthesis/data.json
+synthesis/chars.txt
+private/
