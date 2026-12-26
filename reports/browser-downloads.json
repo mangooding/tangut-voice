@@ -1,0 +1,46 @@
+{
+  "utc": "2026-12-26T21:35:02.5384773Z",
+  "checks": [
+    {
+      "sha256": "1b19a258a01fbe5a563e1f4ff5f31f372de9efdf0a33184e4f5d16ce91df7d44",
+      "url": "https://mangooding.github.io/tangut-voice/",
+      "bytes": 817856,
+      "path": "index.html",
+      "http": 200,
+      "matches": true
+    },
+    {
+      "sha256": "59b1c2554ec5fcc2a027deb51381122a855d51484ec51f29e2c93f2c8a15d0d9",
+      "url": "https://mangooding.github.io/tangut-voice/offline.html",
+      "bytes": 57654056,
+      "path": "offline.html",
+      "http": 200,
+      "matches": true
+    },
+    {
+      "sha256": "16fda14ef49c3b129612cae3e97202edeb3e5de88280385304d34caea731c334",
+      "url": "https://mangooding.github.io/tangut-voice/media/16fda14ef49c3b129612cae3e97202edeb3e5de88280385304d34caea731c334.wav",
+      "bytes": 28678,
+      "path": "media/16fda14ef49c3b129612cae3e97202edeb3e5de88280385304d34caea731c334.wav",
+      "http": 200,
+      "matches": true
+    },
+    {
+      "sha256": "d49ae66491818ea26156f4dc14403e2379e6571f7d87e7968aedc597794957a8",
+      "url": "https://mangooding.github.io/tangut-voice/media/d49ae66491818ea26156f4dc14403e2379e6571f7d87e7968aedc597794957a8.wav",
+      "bytes": 27608,
+      "path": "media/d49ae66491818ea26156f4dc14403e2379e6571f7d87e7968aedc597794957a8.wav",
+      "http": 200,
+      "matches": true
+    },
+    {
+      "sha256": "db84e155668408427bdae33d7281032f16618a6527c9b8f6bf103ae8eb7007dd",
+      "url": "https://mangooding.github.io/tangut-voice/media/db84e155668408427bdae33d7281032f16618a6527c9b8f6bf103ae8eb7007dd.wav",
+      "bytes": 24460,
+      "path": "media/db84e155668408427bdae33d7281032f16618a6527c9b8f6bf103ae8eb7007dd.wav",
+      "http": 200,
+      "matches": true
+    }
+  ],
+  "revision": "3fbf82c4ee20909588b2e03696029f1ad0dec14b"
+}

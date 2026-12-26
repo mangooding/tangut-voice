@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-26T21:08:06+00:00",
-  "url": "https://mangooding.github.io/tangut-voice/?rev=f387c270abada16aa81feff05b8f8f92d85fb5ee",
+  "utc": "2026-12-26T21:34:24+00:00",
+  "url": "https://mangooding.github.io/tangut-voice/?rev=3fbf82c4ee20909588b2e03696029f1ad0dec14b",
   "host": "Windows 10.0.19045 AMD64",
   "playwright": "1.66.1",
   "inventory_size": 6177,
@@ -16,7 +16,8 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "c27c32fd1473d8a15e01ef9c19e71bcd462d545e370d2b437da97e30d4d8f986",
+      "html_sha256": "1b19a258a01fbe5a563e1f4ff5f31f372de9efdf0a33184e4f5d16ce91df7d44",
+      "hash_source": "HTTP response",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
         "postScriptName": "TangutVoiceSerif-Regular",
@@ -41,8 +42,18 @@
         547,
         569,
         569,
-        547
+        547,
+        649,
+        625,
+        554
       ],
+      "playback_order": [
+        "three sample modes × 3",
+        "U+17002 × 2",
+        "U+17070 × 1"
+      ],
+      "silent_checked": "U+18D20",
+      "playable_filter": 6006,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -56,7 +67,8 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "c27c32fd1473d8a15e01ef9c19e71bcd462d545e370d2b437da97e30d4d8f986",
+      "html_sha256": "1b19a258a01fbe5a563e1f4ff5f31f372de9efdf0a33184e4f5d16ce91df7d44",
+      "hash_source": "HTTP response",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
         "postScriptName": "TangutVoiceSerif-Regular",
@@ -81,8 +93,18 @@
         547,
         569,
         569,
-        547
+        547,
+        649,
+        625,
+        554
       ],
+      "playback_order": [
+        "three sample modes × 3",
+        "U+17002 × 2",
+        "U+17070 × 1"
+      ],
+      "silent_checked": "U+18D20",
+      "playable_filter": 6006,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -96,7 +118,8 @@
         "height": 839
       },
       "status": 200,
-      "html_sha256": "c27c32fd1473d8a15e01ef9c19e71bcd462d545e370d2b437da97e30d4d8f986",
+      "html_sha256": "1b19a258a01fbe5a563e1f4ff5f31f372de9efdf0a33184e4f5d16ce91df7d44",
+      "hash_source": "HTTP response",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
         "postScriptName": "TangutVoiceSerif-Regular",
@@ -121,8 +144,18 @@
         547,
         569,
         569,
-        547
+        547,
+        649,
+        625,
+        554
       ],
+      "playback_order": [
+        "three sample modes × 3",
+        "U+17002 × 2",
+        "U+17070 × 1"
+      ],
+      "silent_checked": "U+18D20",
+      "playable_filter": 6006,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -136,7 +169,8 @@
         "height": 659
       },
       "status": 200,
-      "html_sha256": "c27c32fd1473d8a15e01ef9c19e71bcd462d545e370d2b437da97e30d4d8f986",
+      "html_sha256": "1b19a258a01fbe5a563e1f4ff5f31f372de9efdf0a33184e4f5d16ce91df7d44",
+      "hash_source": "HTTP response",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
         "postScriptName": "TangutVoiceSerif-Regular",
@@ -161,8 +195,18 @@
         547,
         569,
         569,
-        547
+        547,
+        649,
+        625,
+        554
       ],
+      "playback_order": [
+        "three sample modes × 3",
+        "U+17002 × 2",
+        "U+17070 × 1"
+      ],
+      "silent_checked": "U+18D20",
+      "playable_filter": 6006,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
