@@ -66,17 +66,19 @@ header a{text-decoration:none;font:14px system-ui,sans-serif}
 </div></section></div>
 <footer>拟音及韵表据五订稿试听样本。定位参照万彬《西夏文造字谱》十九订稿。所有示范音均为合成近似音，历史调值未定。
 <details><summary>资料来源与字体许可</summary>
-<p>李、三宅读音据 Wiktionary 贡献者（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>），龚煌城栏据龚勋编 <a href="https://github.com/semakosa/tangut-pronunciation-db">Tangut Pronunciation Database</a> 2025-05-07 GHC 栏（Limited Public Use）。经 mkpoli 整理，选取二十字供比较。<a href="https://github.com/mangooding/tangut-voice/blob/main/SOURCES.md">版本与使用范围</a></p>
+<p>全库读音据英语 Wiktionary 贡献者（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>），<a href="https://en.wiktionary.org/w/index.php?oldid=79050796">李范文</a>、<a href="https://en.wiktionary.org/w/index.php?oldid=79050797">三宅</a>两栏经 mkpoli 整理，按码位重排，同许可发布。二十字另引龚勋编 <a href="https://github.com/semakosa/tangut-pronunciation-db">Tangut Pronunciation Database</a> 2025-05-07 GHC 栏（Limited Public Use）。<a href="https://github.com/mangooding/tangut-voice/blob/main/SOURCES.md">版本与使用范围</a></p>
 <p>研究编排按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名。选字、重排及加注后独立呈现。<a href="https://github.com/mangooding/tangut-atlas/tree/6c47b9902e7c345372aa11fd427be1b82140d491">五订稿</a> · <a href="https://github.com/mangooding/tangut-atlas/tree/3c71b5020a42d712e45be0f770949ae13aecdc03/data">十九订稿附表</a> · <a href="https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8">原拟音栏</a> · <a href="https://github.com/nkay0/Tangut-rhyme-dictionaries-data/tree/5feb1ef399041c2749a5c007f4850c6bd53a0c65">韵表</a> · <a href="https://www.babelstone.co.uk/Tangut/TangutTibetan.html">Andrew West 藏文转录索引</a>。网页内嵌 Tangut Voice Serif 1.000，基于 Noto Serif Tangut 2.170，补排 32 字。<a href="https://github.com/mangooding/tangut-voice/blob/main/reports/font.json">字形核验</a>。</p><pre>@@OFL@@</pre></details></footer>
 </main>
 <script type="application/json" id="data">@@DATA@@</script><script type="application/json" id="audio">@@AUDIO@@</script>
 <script type="application/json" id="inventory">@@INVENTORY@@</script><script type="application/json" id="composed">@@COMPOSED@@</script>
+<script type="application/json" id="openreadings">@@OPEN@@</script>
 <script>
 const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent), sounds=JSON.parse($('audio').textContent);
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const names=['李范文','龚煌城','三宅'], player=new Audio();
 const samples=new Map(rows.map(r=>[r.code,r])), composed=JSON.parse($('composed').textContent);
-const library=JSON.parse($('inventory').textContent).map((code,i)=>samples.get(code)||{code,x:String.fromCodePoint(parseInt(code.slice(2),16)),idx:i+1});
+const pairs=JSON.parse($('openreadings').textContent);
+const library=JSON.parse($('inventory').textContent).map((code,i)=>samples.get(code)||{code,x:String.fromCodePoint(parseInt(code.slice(2),16)),idx:i+1,pair:pairs[i]});
 let current=library.find(r=>r.code===location.hash.slice(1).toUpperCase())||rows[0], pool=current.n?rows:library, flat=0, version=0;
 if(!current.n)$('filter').value='lib';
 function halt(){
@@ -100,7 +102,7 @@ function search(){
  const q=$('query').value.trim().toUpperCase();
  const key=$('filter').value;
  const base=key==='lib'||(q&&key==='all')?library:key==='extra'?library.filter(r=>composed[r.code]):rows.filter(filters[key]);
- pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:[])].some(t=>t.toUpperCase().includes(q))):base;
+ pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:r.pair)].some(t=>t&&t.toUpperCase().includes(q))):base;
  show(pool.includes(current)?current:pool[0]);
 }
 function show(r){
@@ -125,8 +127,13 @@ function show(r){
  if(!r.n){
   $('number').textContent='字库 '+r.idx+' / '+library.length;
   $('head').innerHTML='<div class="hero"><div class="glyph">'+esc(r.x)+'</div><div><h2>'+r.code+'</h2><div class="meta">西夏文 · Unicode 字头</div></div></div>';
-  $('controls').style.display='none';$('cols').innerHTML='';
-  $('notes').innerHTML='<div class="note">本字尚无审核通过的样音。<button id="listen">返回试听</button></div><p>字形来源　'+(composed[r.code]?'Tangut Voice Serif 补排 · '+composed[r.code]+'（待独立校形）':'Noto Serif Tangut 2.170')+'</p>';
+  $('controls').style.display='none';
+  $('cols').innerHTML=[r.pair[0],null,r.pair[1]].map((s,i)=>{
+   const hint=i===1?'仅在试听样本中逐例引用':!s?'此版本未列':s.includes('?')?'原栏存疑':i===2&&/[1-4]$/.test(s)?'等别 '+s.at(-1):i===0&&/[12]$/.test(s)?'调类 '+s.at(-1):'调类未定';
+   const display=s?esc(s.replaceAll('<sub>?</sub>','₍?₎')):'—';
+   return '<article><small>'+names[i]+'</small><div class="ipa">'+display+'</div><small>'+hint+'</small></article>';
+  }).join('');
+  $('notes').innerHTML='<div class="note">本字尚无审核通过的样音。 <button id="listen">返回试听</button></div><p>字形来源　'+(composed[r.code]?'Tangut Voice Serif 补排 · '+composed[r.code]+'（待独立校形）':'Noto Serif Tangut 2.170')+'</p><p class="meta">拟音据英语 Wiktionary（CC BY-SA 4.0）<a href="https://en.wiktionary.org/w/index.php?oldid=79050796">李栏</a>、<a href="https://en.wiktionary.org/w/index.php?oldid=79050797">三宅栏</a>。三宅末数不作调类。历史调值未定。</p>';
   $('listen').onclick=$('reset').onclick;return;
  }
  $('number').textContent='样本 '+String(r.n).padStart(2,'0')+' / 20';
@@ -141,6 +148,8 @@ function show(r){
  $('rime').innerHTML='韵表序号 '+esc(r.seq)+(r.fan?'　《文海》'+esc(r.wen)+'　反切 <strong>'+esc(r.fan)+'</strong>':'　样本未列反切')+(r.check.length?'<p class="meta">三栏已经逐项对照十九订稿 '+esc(r.check.join('、'))+' 表。</p>':'');
  $('ms').innerHTML=r.sources.length?'<table><tr><th>馆号 · 行位</th><th>West</th><th>Tai</th><th>Stein</th></tr>'+r.sources.map(g=>'<tr><td><a href="https://www.babelstone.co.uk/Tangut/Or_12380_'+Number(g.position.split('·')[0])+'.html">'+esc(g.position)+'</a></td><td>'+esc(g.West)+'</td><td>'+esc(g.Tai)+'</td><td>'+esc(g.Stein1928)+'</td></tr>').join('')+'</table><p class="meta">据 West 对读表复核，未校原件。横线表示未列。多次出现不能算作多份独立证据。</p>':'本批未列藏文注音。';
  if(r.code==='U+17365')$('ms').innerHTML+='<b>11:11 存在异读，保留 rgo 与 rgi 两种转录。</b>';
+ if(r.code==='U+186A2')$('rime').innerHTML+='<div class="note"><b>下字与本字调类不同</b>　下字 𗒢（韵表 3923）为调类 1，本字为调类 2。反切注另记「上」，不能单凭下字判调。</div>';
+ if(r.ms.length)$('ms').innerHTML+='<p class="meta">Stein 栏指 1928 年书中所载 Laufer 判读。</p>';
  $('positions').innerHTML=Object.entries(r.palm).map(([k,v])=>'<p>'+esc(k)+'　'+esc(v.join('、'))+'</p>').join('')||'本批未列相关字位。';
  if(filters.palm(r))$('positions').innerHTML+='<p class="meta">夏词是词条，左注为注汉字音的西夏字。这里仅定位，不据出现次数判定读音。</p>';
 }

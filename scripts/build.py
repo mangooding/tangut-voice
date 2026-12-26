@@ -46,6 +46,12 @@ def render(audio):
         raise ValueError('Inventory does not match sample')
     with (ROOT/'data/composition.tsv').open(encoding='utf-8') as f:
         composed = {r[0]:r[1] for r in list(csv.reader(f, delimiter='\t'))[1:]}
+    source = json.loads((ROOT/'data/open-readings.json').read_text('utf-8'))
+    if list(source['records']) != inventory or source['order'] != ['li_fanwen', 'miyake']:
+        raise ValueError('Open columns and inventory must align')
+    for r in rows:
+        if source['records'][r['code']] != r['cols'][::2]:
+            raise ValueError(f"Check source readings at {r['code']}")
     sounds = {}
     for r in rows:
         r['sources'] = [g for g in glosses if g['code'] == r['code']]
@@ -68,6 +74,7 @@ def render(audio):
     return (page.replace('@@FONT@@', encode((ROOT/'assets/Tangut.woff2').read_bytes()))
             .replace('@@OFL@@', (ROOT/'assets/OFL.txt').read_text('utf-8'))
             .replace('@@INVENTORY@@', safe(inventory)).replace('@@COMPOSED@@', safe(composed))
+            .replace('@@OPEN@@', safe(list(source['records'].values())))
             .replace('@@DATA@@', safe(rows)).replace('@@AUDIO@@', safe(list(map(encode, sounds)))))
 
 

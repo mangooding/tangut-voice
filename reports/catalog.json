@@ -1,0 +1,60 @@
+{
+  "inputs": {
+    "synthesis/entries.json.gz": [
+      "https://raw.githubusercontent.com/mkpoli/tangut-input/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-entries.json.gz",
+      "d5136f5dafad472d1e372aa569fb1097875d294d38f2b8c6eafc45c7e8eeb3cd",
+      "mixed; internal only"
+    ],
+    "synthesis/rhyme.csv": [
+      "https://raw.githubusercontent.com/nkay0/Tangut-rhyme-dictionaries-data/5feb1ef399041c2749a5c007f4850c6bd53a0c65/tangut%20rhyme%20dictionaries%20data.csv",
+      "25f47f08ea77948503472c03b0155ca1b7e5d7c54f3da011d93cfc5a64107f95",
+      "no bulk grant found"
+    ],
+    "private/txg-readings.json.gz": [
+      "https://raw.githubusercontent.com/mkpoli/tangut-input/0d10b6020a7020000a53ee22b55c7eda646755f8/data/wiktionary/txg-readings.json.gz",
+      "91a86eddbd2158baa32a5f1f54ecc38744a6f2701e1d64fa1682d05402ee04df",
+      "CC BY-SA 4.0"
+    ]
+  },
+  "inventory": 6177,
+  "entries": 6144,
+  "rhyme_rows": 6112,
+  "counts": {
+    "public_li_fanwen": 6001,
+    "public_miyake": 6060,
+    "entries_matched": 6144,
+    "verified_rhyme_heads": 6074,
+    "verified_rhyme_rows": 6082,
+    "no_open_readings": 108,
+    "multiple_rhyme_candidates": 35
+  },
+  "source_cell_states": {
+    "li_fanwen": {
+      "recorded": 5992,
+      "empty": 152,
+      "no_record": 33
+    },
+    "gong_huangcheng": {
+      "recorded": 5827,
+      "empty": 275,
+      "uncertain": 42,
+      "no_record": 33
+    },
+    "miyake": {
+      "recorded": 5964,
+      "empty": 84,
+      "uncertain": 96,
+      "no_record": 33
+    }
+  },
+  "review": {
+    "code_empty": 27,
+    "code_mismatch": 3,
+    "multiple_candidates": 35,
+    "no_verified_rhyme": 103,
+    "tone_review_gong_huangcheng": 48,
+    "tone_review_li_fanwen": 49,
+    "wiki_only_li_fanwen": 9
+  },
+  "public_sha256": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f"
+}

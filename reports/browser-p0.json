@@ -1,0 +1,143 @@
+{
+  "utc": "2026-12-26T20:52:13+00:00",
+  "url": "https://mangooding.github.io/tangut-voice/",
+  "host": "Windows 10.0.19045 AMD64",
+  "playwright": "1.66.1",
+  "inventory_size": 6177,
+  "inventory_sha256": "b1502ddd5addaac5f95630c87731a73bdd507e5efb369613a86d47548b942961",
+  "scope": "CDP text layout, selection and in-page DataTransfer with keyboard insertion, trusted HTML audio ended events. OS clipboard, IME, speaker, real mobile devices and Safari not tested.",
+  "profiles": {
+    "chrome": {
+      "channel": "chrome",
+      "version": "159.0.8154.113",
+      "emulated_device": null,
+      "viewport_css_px": {
+        "width": 1366,
+        "height": 900
+      },
+      "status": 200,
+      "html_sha256": "aa0af8f8b97dafeeafcd6e4c1a6d16067fb1041108bc18faf96945e3d7206fe1",
+      "rendered_font": {
+        "familyName": "Tangut Voice Serif",
+        "postScriptName": "TangutVoiceSerif-Regular",
+        "isCustomFont": true,
+        "glyphCount": 6177
+      },
+      "search_by_code_and_char": [
+        "U+17FC9",
+        "U+187F8",
+        "U+18D09",
+        "U+17000",
+        "U+18D20"
+      ],
+      "horizontal_overflow": false,
+      "trusted_audio_ended_ms": [
+        569,
+        569,
+        547,
+        569,
+        569,
+        547
+      ]
+    },
+    "edge": {
+      "channel": "msedge",
+      "version": "154.0.4258.37",
+      "emulated_device": null,
+      "viewport_css_px": {
+        "width": 1366,
+        "height": 900
+      },
+      "status": 200,
+      "html_sha256": "aa0af8f8b97dafeeafcd6e4c1a6d16067fb1041108bc18faf96945e3d7206fe1",
+      "rendered_font": {
+        "familyName": "Tangut Voice Serif",
+        "postScriptName": "TangutVoiceSerif-Regular",
+        "isCustomFont": true,
+        "glyphCount": 6177
+      },
+      "search_by_code_and_char": [
+        "U+17FC9",
+        "U+187F8",
+        "U+18D09",
+        "U+17000",
+        "U+18D20"
+      ],
+      "horizontal_overflow": false,
+      "trusted_audio_ended_ms": [
+        569,
+        569,
+        547,
+        569,
+        569,
+        547
+      ]
+    },
+    "pixel": {
+      "channel": "chrome",
+      "version": "159.0.8154.113",
+      "emulated_device": "Pixel 7",
+      "viewport_css_px": {
+        "width": 412,
+        "height": 839
+      },
+      "status": 200,
+      "html_sha256": "aa0af8f8b97dafeeafcd6e4c1a6d16067fb1041108bc18faf96945e3d7206fe1",
+      "rendered_font": {
+        "familyName": "Tangut Voice Serif",
+        "postScriptName": "TangutVoiceSerif-Regular",
+        "isCustomFont": true,
+        "glyphCount": 6177
+      },
+      "search_by_code_and_char": [
+        "U+17FC9",
+        "U+187F8",
+        "U+18D09",
+        "U+17000",
+        "U+18D20"
+      ],
+      "horizontal_overflow": false,
+      "trusted_audio_ended_ms": [
+        569,
+        569,
+        547,
+        569,
+        569,
+        547
+      ]
+    },
+    "iphone": {
+      "channel": "chrome",
+      "version": "159.0.8154.113",
+      "emulated_device": "iPhone 15",
+      "viewport_css_px": {
+        "width": 393,
+        "height": 659
+      },
+      "status": 200,
+      "html_sha256": "aa0af8f8b97dafeeafcd6e4c1a6d16067fb1041108bc18faf96945e3d7206fe1",
+      "rendered_font": {
+        "familyName": "Tangut Voice Serif",
+        "postScriptName": "TangutVoiceSerif-Regular",
+        "isCustomFont": true,
+        "glyphCount": 6177
+      },
+      "search_by_code_and_char": [
+        "U+17FC9",
+        "U+187F8",
+        "U+18D09",
+        "U+17000",
+        "U+18D20"
+      ],
+      "horizontal_overflow": false,
+      "trusted_audio_ended_ms": [
+        569,
+        569,
+        547,
+        569,
+        569,
+        547
+      ]
+    }
+  }
+}
