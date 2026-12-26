@@ -1,0 +1,171 @@
+{
+  "utc": "2026-12-26T21:08:06+00:00",
+  "url": "https://mangooding.github.io/tangut-voice/?rev=f387c270abada16aa81feff05b8f8f92d85fb5ee",
+  "host": "Windows 10.0.19045 AMD64",
+  "playwright": "1.66.1",
+  "inventory_size": 6177,
+  "inventory_sha256": "b1502ddd5addaac5f95630c87731a73bdd507e5efb369613a86d47548b942961",
+  "scope": "CDP text layout, selection and in-page DataTransfer with keyboard insertion, trusted HTML audio ended events. OS clipboard, IME, speaker, real mobile devices and Safari not tested.",
+  "profiles": {
+    "chrome": {
+      "channel": "chrome",
+      "version": "159.0.8154.113",
+      "emulated_device": null,
+      "viewport_css_px": {
+        "width": 1366,
+        "height": 900
+      },
+      "status": 200,
+      "html_sha256": "c27c32fd1473d8a15e01ef9c19e71bcd462d545e370d2b437da97e30d4d8f986",
+      "rendered_font": {
+        "familyName": "Tangut Voice Serif",
+        "postScriptName": "TangutVoiceSerif-Regular",
+        "isCustomFont": true,
+        "glyphCount": 6177
+      },
+      "search_by_code_and_char": [
+        "U+17FC9",
+        "U+17023",
+        "U+187F8",
+        "U+18D09",
+        "U+17000",
+        "U+18D20"
+      ],
+      "horizontal_overflow": false,
+      "trusted_audio_ended_ms": [
+        569,
+        569,
+        547,
+        569,
+        569,
+        547,
+        569,
+        569,
+        547
+      ],
+      "mp3_duration_s": 14.270833,
+      "verse_tokens": 34,
+      "audio_prefetch": false
+    },
+    "edge": {
+      "channel": "msedge",
+      "version": "154.0.4258.37",
+      "emulated_device": null,
+      "viewport_css_px": {
+        "width": 1366,
+        "height": 900
+      },
+      "status": 200,
+      "html_sha256": "c27c32fd1473d8a15e01ef9c19e71bcd462d545e370d2b437da97e30d4d8f986",
+      "rendered_font": {
+        "familyName": "Tangut Voice Serif",
+        "postScriptName": "TangutVoiceSerif-Regular",
+        "isCustomFont": true,
+        "glyphCount": 6177
+      },
+      "search_by_code_and_char": [
+        "U+17FC9",
+        "U+17023",
+        "U+187F8",
+        "U+18D09",
+        "U+17000",
+        "U+18D20"
+      ],
+      "horizontal_overflow": false,
+      "trusted_audio_ended_ms": [
+        569,
+        569,
+        547,
+        569,
+        569,
+        547,
+        569,
+        569,
+        547
+      ],
+      "mp3_duration_s": 14.270833,
+      "verse_tokens": 34,
+      "audio_prefetch": false
+    },
+    "pixel": {
+      "channel": "chrome",
+      "version": "159.0.8154.113",
+      "emulated_device": "Pixel 7",
+      "viewport_css_px": {
+        "width": 412,
+        "height": 839
+      },
+      "status": 200,
+      "html_sha256": "c27c32fd1473d8a15e01ef9c19e71bcd462d545e370d2b437da97e30d4d8f986",
+      "rendered_font": {
+        "familyName": "Tangut Voice Serif",
+        "postScriptName": "TangutVoiceSerif-Regular",
+        "isCustomFont": true,
+        "glyphCount": 6177
+      },
+      "search_by_code_and_char": [
+        "U+17FC9",
+        "U+17023",
+        "U+187F8",
+        "U+18D09",
+        "U+17000",
+        "U+18D20"
+      ],
+      "horizontal_overflow": false,
+      "trusted_audio_ended_ms": [
+        569,
+        569,
+        547,
+        569,
+        569,
+        547,
+        569,
+        569,
+        547
+      ],
+      "mp3_duration_s": 14.270833,
+      "verse_tokens": 34,
+      "audio_prefetch": false
+    },
+    "iphone": {
+      "channel": "chrome",
+      "version": "159.0.8154.113",
+      "emulated_device": "iPhone 15",
+      "viewport_css_px": {
+        "width": 393,
+        "height": 659
+      },
+      "status": 200,
+      "html_sha256": "c27c32fd1473d8a15e01ef9c19e71bcd462d545e370d2b437da97e30d4d8f986",
+      "rendered_font": {
+        "familyName": "Tangut Voice Serif",
+        "postScriptName": "TangutVoiceSerif-Regular",
+        "isCustomFont": true,
+        "glyphCount": 6177
+      },
+      "search_by_code_and_char": [
+        "U+17FC9",
+        "U+17023",
+        "U+187F8",
+        "U+18D09",
+        "U+17000",
+        "U+18D20"
+      ],
+      "horizontal_overflow": false,
+      "trusted_audio_ended_ms": [
+        569,
+        569,
+        547,
+        569,
+        569,
+        547,
+        569,
+        569,
+        547
+      ],
+      "mp3_duration_s": 14.270833,
+      "verse_tokens": 34,
+      "audio_prefetch": false
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-26T20:48:09+00:00",
+  "utc": "2026-12-26T21:07:01+00:00",
   "url": "file:index.html",
   "host": "Windows 10.0.19045 AMD64",
   "playwright": "1.66.1",
@@ -16,7 +16,7 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "54e6cc534f994f608f4d2cb3bb0441eef1206cb073aa3f4ac535f39d23515a4b",
+      "html_sha256": "94975b8d85590be18ff19764bf8bd34a39e4473b3defa499acf1e2785bb47e5a",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
         "postScriptName": "TangutVoiceSerif-Regular",
@@ -25,6 +25,7 @@
       },
       "search_by_code_and_char": [
         "U+17FC9",
+        "U+17023",
         "U+187F8",
         "U+18D09",
         "U+17000",
@@ -37,8 +38,14 @@
         547,
         569,
         569,
+        547,
+        569,
+        569,
         547
-      ]
+      ],
+      "mp3_duration_s": 14.270833,
+      "verse_tokens": 34,
+      "audio_prefetch": false
     },
     "edge": {
       "channel": "msedge",
@@ -49,7 +56,7 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "54e6cc534f994f608f4d2cb3bb0441eef1206cb073aa3f4ac535f39d23515a4b",
+      "html_sha256": "94975b8d85590be18ff19764bf8bd34a39e4473b3defa499acf1e2785bb47e5a",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
         "postScriptName": "TangutVoiceSerif-Regular",
@@ -58,6 +65,7 @@
       },
       "search_by_code_and_char": [
         "U+17FC9",
+        "U+17023",
         "U+187F8",
         "U+18D09",
         "U+17000",
@@ -70,8 +78,14 @@
         547,
         569,
         569,
+        547,
+        569,
+        569,
         547
-      ]
+      ],
+      "mp3_duration_s": 14.270833,
+      "verse_tokens": 34,
+      "audio_prefetch": false
     },
     "pixel": {
       "channel": "chrome",
@@ -82,7 +96,7 @@
         "height": 839
       },
       "status": 200,
-      "html_sha256": "54e6cc534f994f608f4d2cb3bb0441eef1206cb073aa3f4ac535f39d23515a4b",
+      "html_sha256": "94975b8d85590be18ff19764bf8bd34a39e4473b3defa499acf1e2785bb47e5a",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
         "postScriptName": "TangutVoiceSerif-Regular",
@@ -91,6 +105,7 @@
       },
       "search_by_code_and_char": [
         "U+17FC9",
+        "U+17023",
         "U+187F8",
         "U+18D09",
         "U+17000",
@@ -103,8 +118,14 @@
         547,
         569,
         569,
+        547,
+        569,
+        569,
         547
-      ]
+      ],
+      "mp3_duration_s": 14.270833,
+      "verse_tokens": 34,
+      "audio_prefetch": false
     },
     "iphone": {
       "channel": "chrome",
@@ -115,7 +136,7 @@
         "height": 659
       },
       "status": 200,
-      "html_sha256": "54e6cc534f994f608f4d2cb3bb0441eef1206cb073aa3f4ac535f39d23515a4b",
+      "html_sha256": "94975b8d85590be18ff19764bf8bd34a39e4473b3defa499acf1e2785bb47e5a",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
         "postScriptName": "TangutVoiceSerif-Regular",
@@ -124,6 +145,7 @@
       },
       "search_by_code_and_char": [
         "U+17FC9",
+        "U+17023",
         "U+187F8",
         "U+18D09",
         "U+17000",
@@ -136,8 +158,14 @@
         547,
         569,
         569,
+        547,
+        569,
+        569,
         547
-      ]
+      ],
+      "mp3_duration_s": 14.270833,
+      "verse_tokens": 34,
+      "audio_prefetch": false
     }
   }
 }

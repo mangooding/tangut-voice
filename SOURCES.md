@@ -8,6 +8,13 @@
 - 龚勋（2025），[西夏语调值问题](https://doi.org/10.30184/BCL.202506_18(1).0002)，中国语言学集刊 18(1)，33–58。仅列单字调值假说。
 - [mkpoli 对各栏的来源说明](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/README.md)。李、三宅栏经 Wiktionary 贡献者整理，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，此处选字、重排，原读音字符串保留。龚煌城栏取自龚勋编 [Tangut Pronunciation Database](https://doi.org/10.25365/phaidra.654)，2025-05-07，University of Vienna。[Limited Public Use](https://github.com/semakosa/tangut-pronunciation-db/blob/main/LICENSE-DATA.md) 只在此逐例引证及做内部计算，不公开批量转录、可逆映射或整库龚栏音库。nkay0 的韵书表未见整表再分发许可。合成近似音由 eSpeak NG 与 Praat 流程产生，未附引擎和权重。
 
+## 衍生资料与试诵
+
+- [开放两栏](data/open-readings.json) 直接取自 [Wiktionary 固定输入](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/wiktionary/txg-readings.json.gz)，与合编表交集逐字比对。见[修订号与署名](docs/catalog.md)。[输入清单](reports/catalog.json)和[文献清单](reports/evidence.json)记录各自版本和 SHA-256。
+- 原 120 路沿用交接 WAV。在此基础上以 Praat 重合成 20 份高降波形，见[调形、依赖和验收](docs/acoustics.md)。[逐项表](reports/acoustics.tsv)记录控制码、替换音及输入输出指纹。绝对频率由项目选定。
+- 《将进酒》据李白原诗首四句的现代试译，提供者已确认有权公开原 AI 试诵及其音色。按原文件标签提取字头、分组和拟音。见[逐字校读](docs/recitation.md)。公开播放与原音色再授权是两项不同的权利，未包含声音模型和音色文件。
+- 单条引证、衍生字体、开放两栏与第三方程序各按对应条款使用。仓库公开没有改变受限输入的使用条件。原编者未为整个交接包指定统一的再许可条款。
+
 ## 字库与字形
 
 - [inventory.tsv](https://raw.githubusercontent.com/mangooding/tangut-atlas/3c71b5020a42d712e45be0f770949ae13aecdc03/data/inventory.tsv) 据万彬上述十九订稿，提取全部行的码位并校对字符，不按拆字状态删行。校验和见 [核验记录](reports/font.json)。[Unicode License v3](assets/UNICODE-LICENSE.txt) 随附。
