@@ -1,0 +1,658 @@
+{
+  "script_sha256": "3f9cc86901edffe0776d76de6aeb10cd9a8c9861848296ba629d026ce6457439",
+  "first_pass_sha256": "181ab6eb430655f43cc1f3c8a705cc0a7b532ce8c5fd2c3c44175d4d7dafa1ca",
+  "parameters": {
+    "eSpeak_NG": "1.52.0",
+    "seed": 1729,
+    "speed": 108,
+    "pitch_parameter": 53,
+    "target_Hz": 135,
+    "sampling_Hz": 22050,
+    "filter": "Butterworth order 2, 68–7800 Hz, causal",
+    "trim": 0.002,
+    "pad": [
+      1000,
+      1700
+    ],
+    "praat": "6.1.38",
+    "python": "3.12.13",
+    "os": "Windows",
+    "dependencies": {
+      "espeakng-loader": "0.2.4",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "praat-parselmouth": "0.4.7"
+    },
+    "source_sha256": {
+      "scripts/segments.py": "8f6c77bbf9c4425082ea5e1a7fd55594ca883374b007a47a7851a61a67c36082",
+      "scripts/phonemes.py": "f4ba3477a333b46d6bc26b96f71734830e412519221cefd175681fa55e545c58",
+      "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+      "synthesis/engine.py": "a8a5186e79ac8877eff32ab4d93b9e63fd758464f4da9864ab1ca2bd995a71ca",
+      "docs/segment-plan.md": "b9e2961d065717aa7f67fa00dbb0806221211f5b2e6288c92d29437f975142ea",
+      "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f"
+    }
+  },
+  "reruns": {
+    "en:rj'ar-": {
+      "voice": "en",
+      "ph": "r-j'ar-",
+      "target": "ɹjaɹ",
+      "ipa": "ɹjˈaɹ",
+      "issues": [],
+      "sha256": "1316a4b9c262e101e52fb3daef18b168000aee3af2658c5fc7d5cda604951c3e",
+      "metrics": {
+        "samples": 11351,
+        "ms": 515,
+        "voiced": 74,
+        "start_hz": 134.96,
+        "end_hz": 134.93,
+        "mid_F1_hz": 687.3,
+        "mid_F2_hz": 1483.0,
+        "mid_pairs": 18,
+        "VOT_ms": null,
+        "peak": 0.849976
+      },
+      "recovered": [
+        "U+17142",
+        "U+17196",
+        "U+171B6",
+        "U+17231",
+        "U+174B7",
+        "U+176CF",
+        "U+17CC8",
+        "U+17CD0",
+        "U+17EBD",
+        "U+17F85",
+        "U+180DB",
+        "U+180DC",
+        "U+18159",
+        "U+18164",
+        "U+18203",
+        "U+182DC",
+        "U+18455",
+        "U+185F5",
+        "U+185F6"
+      ]
+    },
+    "en:rj'ijr-": {
+      "voice": "en",
+      "ph": "r-j'ijr-",
+      "target": "ɹjijɹ",
+      "ipa": "ɹjˈijɹ",
+      "issues": [],
+      "sha256": "0d1cba0e7d036cee6c27ac72850ff029506f7925d63206fef62de67898c4addb",
+      "metrics": {
+        "samples": 14073,
+        "ms": 638,
+        "voiced": 98,
+        "start_hz": 134.94,
+        "end_hz": 135.01,
+        "mid_F1_hz": 383.9,
+        "mid_F2_hz": 1968.4,
+        "mid_pairs": 22,
+        "VOT_ms": null,
+        "peak": 0.791931
+      },
+      "recovered": [
+        "U+1700E",
+        "U+17052",
+        "U+17058",
+        "U+17122",
+        "U+173D6",
+        "U+173E3",
+        "U+173FA",
+        "U+173FD",
+        "U+17400",
+        "U+17557",
+        "U+17620",
+        "U+17780",
+        "U+178B4",
+        "U+178C0",
+        "U+17B75",
+        "U+17BBD",
+        "U+17C73",
+        "U+17E60",
+        "U+17E65",
+        "U+180C7",
+        "U+1812A",
+        "U+1819D",
+        "U+181C5",
+        "U+18275",
+        "U+18350",
+        "U+18411",
+        "U+1843B",
+        "U+18450"
+      ]
+    },
+    "en:rj'ir-": {
+      "voice": "en",
+      "ph": "r-j'ir-",
+      "target": "ɹjiɹ",
+      "ipa": "ɹjˈiɹ",
+      "issues": [],
+      "sha256": "9e5fcdc04ec51c140a0daa31589a968477ce122723c61b788e714537f415d87c",
+      "metrics": {
+        "samples": 10921,
+        "ms": 495,
+        "voiced": 71,
+        "start_hz": 134.83,
+        "end_hz": 134.91,
+        "mid_F1_hz": 366.1,
+        "mid_F2_hz": 2036.6,
+        "mid_pairs": 15,
+        "VOT_ms": null,
+        "peak": 0.849976
+      },
+      "recovered": [
+        "U+170E3",
+        "U+170EA",
+        "U+17381",
+        "U+1744D",
+        "U+17460",
+        "U+174B0",
+        "U+174E1",
+        "U+174FF",
+        "U+17544",
+        "U+17677",
+        "U+17678",
+        "U+177E7",
+        "U+17891",
+        "U+17894",
+        "U+178BA",
+        "U+17965",
+        "U+179B2",
+        "U+179C1",
+        "U+17D13",
+        "U+17D1E",
+        "U+17ED6",
+        "U+17EE8",
+        "U+17F95",
+        "U+17FBE",
+        "U+17FBF",
+        "U+1818E",
+        "U+182D9",
+        "U+1842F",
+        "U+18718"
+      ]
+    },
+    "en:rj'or-": {
+      "voice": "en",
+      "ph": "r-j'or-",
+      "target": "ɹjoɹ",
+      "ipa": "ɹjˈoɹ",
+      "issues": [],
+      "sha256": "66f25b79dafb2024d90dcdd7a3c88f4d63bc25b814d1edcf6126854e39d82e46",
+      "metrics": {
+        "samples": 12523,
+        "ms": 568,
+        "voiced": 84,
+        "start_hz": 135.02,
+        "end_hz": 135.02,
+        "mid_F1_hz": 506.3,
+        "mid_F2_hz": 1146.6,
+        "mid_pairs": 20,
+        "VOT_ms": null,
+        "peak": 0.849976
+      },
+      "recovered": [
+        "U+17124",
+        "U+17234",
+        "U+1727F",
+        "U+1741A",
+        "U+1770E",
+        "U+17D31",
+        "U+17D57",
+        "U+17D72",
+        "U+17E6F",
+        "U+17E83",
+        "U+18052",
+        "U+18238",
+        "U+18441"
+      ]
+    },
+    "en:rj'ur-": {
+      "voice": "en",
+      "ph": "r-j'ur-",
+      "target": "ɹjuɹ",
+      "ipa": "ɹjˈuɹ",
+      "issues": [],
+      "sha256": "7b919dc2da6260ea6cd5d3f319333bddfde42dd9a74c23e2ec3ca132c29b43c1",
+      "metrics": {
+        "samples": 11455,
+        "ms": 520,
+        "voiced": 76,
+        "start_hz": 134.87,
+        "end_hz": 135.07,
+        "mid_F1_hz": 351.3,
+        "mid_F2_hz": 919.4,
+        "mid_pairs": 16,
+        "VOT_ms": null,
+        "peak": 0.747345
+      },
+      "recovered": [
+        "U+17140",
+        "U+17163",
+        "U+177B5",
+        "U+17BC3",
+        "U+17BE8",
+        "U+17C55",
+        "U+17C98",
+        "U+17CC2",
+        "U+17EAA",
+        "U+17FA0",
+        "U+183D8",
+        "U+183FB",
+        "U+184C4",
+        "U+184CF",
+        "U+184D5",
+        "U+184D9",
+        "U+184DA",
+        "U+184E1",
+        "U+186E4",
+        "U+186E5"
+      ]
+    }
+  },
+  "supplementary_review": {
+    "U+17070": {
+      "forms": {
+        "nishida": "nɨ"
+      },
+      "state": "literal_match"
+    },
+    "U+17209": {
+      "forms": {
+        "kychanov": "ni"
+      },
+      "state": "literal_match"
+    },
+    "U+17252": {
+      "forms": {
+        "nishida": "ši?"
+      },
+      "state": "unmodelled"
+    },
+    "U+17266": {
+      "forms": {
+        "sofronov": "phi"
+      },
+      "state": "unmodelled"
+    },
+    "U+173CC": {
+      "forms": {
+        "sofronov": "lde"
+      },
+      "state": "unmodelled"
+    },
+    "U+173CD": {
+      "forms": {
+        "nishida": "tshị"
+      },
+      "state": "unmodelled"
+    },
+    "U+173E7": {
+      "forms": {
+        "sofronov": "ꞏụ"
+      },
+      "state": "unmodelled"
+    },
+    "U+17462": {
+      "forms": {
+        "sofronov": "li̭a"
+      },
+      "state": "unmodelled"
+    },
+    "U+1754A": {
+      "forms": {
+        "sofronov": "tshweɯ"
+      },
+      "state": "unmodelled"
+    },
+    "U+17917": {
+      "forms": {
+        "sofronov": "z̀wẹi2"
+      },
+      "state": "unmodelled"
+    },
+    "U+17A1F": {
+      "forms": {
+        "kychanov": "ndźa?"
+      },
+      "state": "unmodelled"
+    },
+    "U+17A7A": {
+      "forms": {
+        "nishida": "ʁʷɪɦ"
+      },
+      "state": "unmodelled"
+    },
+    "U+17AD8": {
+      "forms": {
+        "sofronov": "ngɪ̭ə̣"
+      },
+      "state": "unmodelled"
+    },
+    "U+17ADD": {
+      "forms": {
+        "sofronov": "ldwê"
+      },
+      "state": "unmodelled"
+    },
+    "U+17B3D": {
+      "forms": {
+        "nishida": "rǐẽ",
+        "kychanov": "ri̯ẹ"
+      },
+      "state": "unmodelled"
+    },
+    "U+17B70": {
+      "forms": {
+        "sofronov": "z̀wi̭ə̣"
+      },
+      "state": "unmodelled"
+    },
+    "U+17C36": {
+      "forms": {
+        "sofronov": "lwa"
+      },
+      "state": "literal_match"
+    },
+    "U+17D36": {
+      "forms": {
+        "nishida": "lɔɦ"
+      },
+      "state": "unmodelled"
+    },
+    "U+17DF0": {
+      "forms": {
+        "kychanov": "ndu?2"
+      },
+      "state": "unmodelled"
+    },
+    "U+17FB0": {
+      "forms": {
+        "nishida": "lo(?)"
+      },
+      "state": "unmodelled"
+    },
+    "U+18031": {
+      "forms": {
+        "sofronov": "z̀i̭ẹi"
+      },
+      "state": "unmodelled"
+    },
+    "U+18148": {
+      "forms": {
+        "sofronov": "lhə1"
+      },
+      "state": "unmodelled"
+    },
+    "U+18166": {
+      "forms": {
+        "sofronov": "nɪ̭e"
+      },
+      "state": "unmodelled"
+    },
+    "U+18382": {
+      "forms": {
+        "nishida": "ᴛu"
+      },
+      "state": "unmodelled"
+    },
+    "U+183F5": {
+      "forms": {
+        "kychanov": "śi̯a2"
+      },
+      "state": "unmodelled"
+    },
+    "U+18403": {
+      "forms": {
+        "nishida": "lɑɦ"
+      },
+      "state": "unmodelled"
+    },
+    "U+18443": {
+      "forms": {
+        "sofronov": "lhi̭ọn"
+      },
+      "state": "unmodelled"
+    },
+    "U+18477": {
+      "forms": {
+        "kychanov": "?i̯ạ2"
+      },
+      "state": "unmodelled"
+    },
+    "U+184A0": {
+      "forms": {
+        "nishida": "ʟǐʷo1",
+        "kychanov": "źi̯uo1",
+        "sofronov": "z̀i̭uo1"
+      },
+      "state": "unmodelled"
+    },
+    "U+18566": {
+      "forms": {
+        "nishida": "wa"
+      },
+      "state": "literal_match"
+    },
+    "U+185B2": {
+      "forms": {
+        "sofronov": "lde"
+      },
+      "state": "unmodelled"
+    },
+    "U+18659": {
+      "forms": {
+        "nishida": "li",
+        "sofronov": "lhi"
+      },
+      "state": "literal_match"
+    },
+    "U+18769": {
+      "forms": {
+        "nishida": "ⁿdžʷɪɦ"
+      },
+      "state": "unmodelled"
+    }
+  },
+  "source": {
+    "name": "English Wiktionary, Module:txg/data",
+    "url": "https://en.wiktionary.org/wiki/Module:txg/data",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "revisions": {
+    "li_fanwen": 79050796,
+    "miyake": 79050797,
+    "kychanov": 79050795,
+    "sofronov": 79050799,
+    "nishida": 79050798
+  },
+  "source_sha256": "91a86eddbd2158baa32a5f1f54ecc38744a6f2701e1d64fa1682d05402ee04df",
+  "totals": {
+    "legacy": 20,
+    "li": 5938,
+    "miyake": 5944,
+    "both": 5901,
+    "shared": 1113,
+    "supplemental": 5,
+    "waves": 1440,
+    "playable": 6006
+  },
+  "silent": [
+    "U+17026",
+    "U+17034",
+    "U+170D0",
+    "U+17100",
+    "U+17107",
+    "U+17185",
+    "U+171E5",
+    "U+1720E",
+    "U+17216",
+    "U+17252",
+    "U+17266",
+    "U+172B2",
+    "U+172E7",
+    "U+172F4",
+    "U+17313",
+    "U+17315",
+    "U+17316",
+    "U+17324",
+    "U+1736F",
+    "U+173AA",
+    "U+173CC",
+    "U+173CD",
+    "U+173D7",
+    "U+173E7",
+    "U+17462",
+    "U+1748A",
+    "U+174CC",
+    "U+174EF",
+    "U+17513",
+    "U+1751F",
+    "U+1754A",
+    "U+17583",
+    "U+176F3",
+    "U+176FD",
+    "U+1770C",
+    "U+1771B",
+    "U+1773A",
+    "U+17745",
+    "U+177B9",
+    "U+17847",
+    "U+1784A",
+    "U+1784C",
+    "U+17856",
+    "U+17872",
+    "U+1789C",
+    "U+17917",
+    "U+1798D",
+    "U+179A8",
+    "U+179C2",
+    "U+179C4",
+    "U+17A00",
+    "U+17A1F",
+    "U+17A43",
+    "U+17A7A",
+    "U+17AC6",
+    "U+17AD8",
+    "U+17ADD",
+    "U+17AEA",
+    "U+17B3D",
+    "U+17B59",
+    "U+17B70",
+    "U+17B9C",
+    "U+17C15",
+    "U+17C32",
+    "U+17C5F",
+    "U+17CD7",
+    "U+17CF0",
+    "U+17D36",
+    "U+17D8C",
+    "U+17D92",
+    "U+17DAC",
+    "U+17DCB",
+    "U+17DD2",
+    "U+17DD5",
+    "U+17DF0",
+    "U+17DFD",
+    "U+17E27",
+    "U+17E52",
+    "U+17E92",
+    "U+17E9B",
+    "U+17EE5",
+    "U+17FB0",
+    "U+17FB3",
+    "U+18028",
+    "U+18031",
+    "U+1804B",
+    "U+1808A",
+    "U+180B5",
+    "U+18110",
+    "U+18148",
+    "U+18166",
+    "U+1817D",
+    "U+18189",
+    "U+18190",
+    "U+181A5",
+    "U+1823F",
+    "U+182A5",
+    "U+182F7",
+    "U+1837F",
+    "U+18382",
+    "U+18385",
+    "U+183C5",
+    "U+183F5",
+    "U+18403",
+    "U+18433",
+    "U+18443",
+    "U+1845A",
+    "U+18477",
+    "U+184A0",
+    "U+184E7",
+    "U+184F4",
+    "U+18506",
+    "U+1859D",
+    "U+185A1",
+    "U+185B2",
+    "U+185BD",
+    "U+185D1",
+    "U+185E6",
+    "U+1869E",
+    "U+186A7",
+    "U+186C4",
+    "U+186E0",
+    "U+186FC",
+    "U+1873F",
+    "U+18749",
+    "U+1875D",
+    "U+18769",
+    "U+1876B",
+    "U+187ED",
+    "U+187EE",
+    "U+187EF",
+    "U+187F0",
+    "U+187F1",
+    "U+187F2",
+    "U+187F3",
+    "U+187F4",
+    "U+187F5",
+    "U+187F6",
+    "U+187F7",
+    "U+187F8",
+    "U+187F9",
+    "U+187FA",
+    "U+187FB",
+    "U+187FC",
+    "U+187FD",
+    "U+187FE",
+    "U+187FF",
+    "U+18D09",
+    "U+18D0A",
+    "U+18D0B",
+    "U+18D0C",
+    "U+18D0D",
+    "U+18D0E",
+    "U+18D0F",
+    "U+18D10",
+    "U+18D11",
+    "U+18D12",
+    "U+18D13",
+    "U+18D14",
+    "U+18D15",
+    "U+18D16",
+    "U+18D17",
+    "U+18D18",
+    "U+18D19",
+    "U+18D1A",
+    "U+18D1B",
+    "U+18D1C",
+    "U+18D1D",
+    "U+18D1E",
+    "U+18D1F",
+    "U+18D20"
+  ],
+  "index_sha256": "4a07ecba13309b7c6117436c4c873682e1b0b19e411a00b097ef36759e9fa847"
+}

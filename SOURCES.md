@@ -1,5 +1,13 @@
 # 版本和来源
 
+## 单字扩库
+
+英语 Wiktionary 贡献者的 Module:txg/data，由 mkpoli 汇编为[固定输入](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/wiktionary/txg-readings.json.gz)。原修订内容见[李范文](https://en.wiktionary.org/w/index.php?oldid=79050796)、[三宅](https://en.wiktionary.org/w/index.php?oldid=79050797)、[西田](https://en.wiktionary.org/w/index.php?oldid=79050798)、[克恰诺夫](https://en.wiktionary.org/w/index.php?oldid=79050795)和[索弗罗诺夫](https://en.wiktionary.org/w/index.php?oldid=79050799)。后面三表只用于二栏无可用样音的字头，修订号、SHA-256 与所取原串见[再检记录](reports/recheck.json)。
+
+Tangut Voice 按码位对齐、筛选和注记，另用 eSpeak NG 及 Praat 合成统一音高样音。[扩库索引](data/listening.json)、[待核表](reports/silent.tsv)、扩库与再检记录中的衍生数据及 [audio/library](audio/library) 新制样音按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 署名并以相同方式共享。没有使用批量龚煌城栏合成。探针音节和替代规则见[实验记录](docs/expansion.md)，工具版本见[依赖](synthesis/requirements.txt)。本项不改变原二十字及试诵的权利范围。
+
+## 首批材料
+
 选用既有《西夏听字》二十字离线试听包的顺序、三栏、韵调、释义提示、合成 WAV 与生成脚本。独立重排，补加汉藏文献定位、异读与核验状态。未收入影印件。以下原始材料各按其自身许可使用。
 
 - 万彬《西夏文造字谱》[五订稿](https://github.com/mangooding/tangut-atlas/tree/6c47b9902e7c345372aa11fd427be1b82140d491)和[十九订稿附表](https://github.com/mangooding/tangut-atlas/tree/3c71b5020a42d712e45be0f770949ae13aecdc03/data)。研究编排依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名并标示改编。详见[原说明](https://github.com/mangooding/tangut-atlas/blob/3c71b5020a42d712e45be0f770949ae13aecdc03/NOTICE.md)。本批从 inventory 对码位，从 early10 摘取四栏珠字位，从 ms11 取英藏位置，从 crossings、paired_words 复核样本 11 至 20 的三栏。
