@@ -40,8 +40,23 @@ def encode(raw):
     return base64.b64encode(raw).decode('ascii')
 
 
-def render(audio):
+def render(audio, site=None):
+    def asset(raw, mime, ext):
+        if site is None:
+            return 'data:' + mime + ';base64,' + encode(raw)
+        cache = site/'media'
+        cache.mkdir(parents=True, exist_ok=True)
+        name = sha256(raw).hexdigest()+'.'+ext
+        (cache/name).write_bytes(raw)
+        return 'media/'+name
+
     rows, glosses = load()
+    poem = json.loads((ROOT/'data/recitation.json').read_bytes())
+    if audio:
+        mp3 = (ROOT/poem['file']).read_bytes()
+        if sha256(mp3).hexdigest() != poem['sha256']:
+            raise ValueError('Unexpected recitation')
+        poem['url'] = asset(mp3, 'audio/mpeg', 'mp3')
     inventory = (ROOT/'data/inventory.txt').read_text('ascii').splitlines()
     if len(set(inventory)) != 6177 or len(inventory) != 6177 or not {r['code'] for r in rows} <= set(inventory):
         raise ValueError('Inventory does not match sample')
@@ -78,16 +93,26 @@ def render(audio):
     page = (ROOT/'scripts/reader.html').read_text('utf-8')
     def safe(data):
         return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
-    return (page.replace('@@FONT@@', encode((ROOT/'assets/Tangut.woff2').read_bytes()))
+    return (page.replace('@@FONT@@', asset((ROOT/'assets/Tangut.woff2').read_bytes(), 'font/woff2', 'woff2'))
             .replace('@@OFL@@', (ROOT/'assets/OFL.txt').read_text('utf-8'))
             .replace('@@INVENTORY@@', safe(inventory)).replace('@@COMPOSED@@', safe(composed))
             .replace('@@OPEN@@', safe(list(source['records'].values())))
-            .replace('@@DATA@@', safe(rows)).replace('@@AUDIO@@', safe(list(map(encode, sounds)))))
+            .replace('@@POEM@@', safe(poem))
+            .replace('@@DATA@@', safe(rows))
+            .replace('@@AUDIO@@', safe([asset(raw, 'audio/wav', 'wav') for raw in sounds])))
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--audio', type=Path, help='Directory with all 120 demonstration WAV files')
+    parser.add_argument('--audio', type=Path, help='Audio tree including candidate WAVs')
+    parser.add_argument('--site', type=Path, help='Output directory with lazy media and offline download')
     parser.add_argument('--out', type=Path, default=ROOT/'index.html')
     args = parser.parse_args()
-    args.out.write_text(render(args.audio), encoding='utf-8', newline='\n')
+    if args.site:
+        if not args.audio or args.site.resolve() == ROOT:
+            parser.error('Use --audio audio and a separate site output folder')
+        args.site.mkdir(parents=True, exist_ok=True)
+        (args.site/'index.html').write_text(render(args.audio, args.site), encoding='utf-8', newline='\n')
+        (args.site/'offline.html').write_bytes((ROOT/'index.html').read_bytes())
+    else:
+        args.out.write_text(render(args.audio), encoding='utf-8', newline='\n')

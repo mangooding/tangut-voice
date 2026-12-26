@@ -123,7 +123,18 @@ def check_audio(page):
         page.locator("#sequence").click()
         page.wait_for_function("""count => window.audioEnds.length === count &&
             document.querySelector('#status').textContent.includes('播放完毕')""", arg=count)
-    return page.evaluate("window.audioEnds")
+    page.locator("#poemBtn").click()
+    page.locator("#poemDialog").wait_for()
+    require(page.locator("#lines button").count() == 34, "Incomplete recitation")
+    require(page.evaluate("document.querySelector('#poemDialog').scrollWidth <= document.querySelector('#poemDialog').clientWidth+1"), "Recitation overflow")
+    recording = page.locator("#recitation")
+    recording.evaluate("a => a.play()")
+    page.wait_for_function("document.querySelector('#recitation').currentTime > 0.15")
+    duration = recording.evaluate("a => a.duration")
+    require(14 < duration < 15, "MP3 playback failed")
+    page.locator("#lines button").first.click()
+    page.wait_for_function("document.querySelector('#head .glyph').textContent === '𘀍'")
+    return page.evaluate("window.audioEnds"), duration
 
 
 def run(pw, profile, url, text, search_codes):
@@ -132,7 +143,7 @@ def run(pw, profile, url, text, search_codes):
     browser = pw.chromium.launch(channel=channel)
     try:
         page = browser.new_page(**options)
-        page.set_default_timeout(10000)
+        page.set_default_timeout(25000)
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
         response = page.goto(url, timeout=60000)
@@ -143,7 +154,9 @@ def run(pw, profile, url, text, search_codes):
         page.screenshot(path=ROOT / f"output/playwright/{profile}.png", full_page=True)
         for code in search_codes:
             check_search(page, code)
-        ended = check_audio(page)
+        require(not page.evaluate("performance.getEntriesByType('resource').some(r=>/\\.(mp3|wav)$/.test(r.name))"),
+                "Unexpected media preload")
+        ended, seconds = check_audio(page)
         require(not errors, f"JavaScript errors: {errors}")
         return {
             "channel": channel, "version": browser.version,
@@ -151,6 +164,7 @@ def run(pw, profile, url, text, search_codes):
             "status": response.status, "html_sha256": sha256(response.body()).hexdigest(),
             "rendered_font": font, "search_by_code_and_char": search_codes,
             "horizontal_overflow": False, "trusted_audio_ended_ms": ended,
+            "mp3_duration_s": seconds, "verse_tokens": 34, "audio_prefetch": False,
         }
     finally:
         browser.close()

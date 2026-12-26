@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>西夏语音研究 · Tangut Voice</title>
 <style>
-@font-face{font-family:Tang;src:url(data:font/woff2;base64,@@FONT@@);font-display:swap;unicode-range:U+17000-18DFF}
+@font-face{font-family:Tang;src:url(@@FONT@@) format("woff2");font-display:swap;unicode-range:U+17000-18DFF}
 *{box-sizing:border-box}body{margin:0;color:#173e40;background:#f7f4eb;font:16px/1.65 Tang,"Noto Serif CJK SC","Songti SC",serif}
 main{max-width:1100px;margin:auto;padding:24px}header,.row,nav,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header{border-bottom:2px solid #173e40;padding-bottom:14px}h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,30px);letter-spacing:.08em}
@@ -38,9 +38,22 @@ header a{text-decoration:none;font:14px system-ui,sans-serif}
 @media(max-width:760px){header .tag{width:100%;justify-content:space-between}.cols{gap:5px}
  input,select{font-size:16px}.tools button{padding:6px 8px}.cols article{padding:7px}.hero{margin:7px 0}
  #menu{margin:6px 0}header{gap:6px}#pages{gap:6px}#pages button{min-height:34px}}
+dialog{background:#fffdf7;border:1px solid #c2c8ba;color:inherit;width:min(740px,96vw);max-height:88dvh;padding:0}
+dialog::backdrop{background:#142e36a8}
+dialog header{position:sticky;top:0;background:#fffdf7;padding:12px 20px;border-bottom:1px solid #c2c8ba}
+dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
+.verse{display:flex;flex-wrap:wrap;gap:9px 15px;margin:6px 0 16px}.verse span{display:flex;gap:3px}
+.verse button{font-size:27px;line-height:1.5;padding:5px;min-width:46px;background:#f7f4eb}
+.verse button small{display:block;font:13px/1.4 "DejaVu Sans",sans-serif;color:#733425}
+#poemBtn{color:#923822;border-color:#b38774}.links{display:flex;flex-wrap:wrap;gap:10px 20px;padding-top:12px}
+@media(max-width:580px){header .tag{gap:5px;flex-wrap:wrap}#poemBtn{padding:5px 7px}.poetry{padding:10px}.verse{gap:7px}.verse button{min-width:40px;padding:4px}.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style></head>
 <body><main>
-<header><div><small>TANGUT VOICE</small><h1>西夏语音研究</h1></div><span class="tag">6,177 字检索　·　20 字合成试听 <a href="https://github.com/mangooding/tangut-voice">数据与源码 ↗</a></span></header>
+<header><div><small>TANGUT VOICE</small><h1>西夏语音研究</h1></div><span class="tag">6,177 字检索 · 20 字合成试听 <button id="poemBtn">《将进酒》试诵</button><a href="https://github.com/mangooding/tangut-voice">源码 ↗</a></span></header>
+<dialog id="poemDialog" aria-labelledby="poemTitle"><header><h2 id="poemTitle">将进酒 · 四句试译</h2><button id="closePoem">关闭</button>
+<audio id="recitation" controls preload="none"></audio></header>
+<div class="poetry"><p class="meta">李白原诗 · AI 男声试诵 14 秒。现代试译与创作性连读，非历史录音。点字查对拟音。</p>
+<div id="lines"></div><p class="meta">按原 MP3 标签分组。34 个字次的转写与 GX202411 文字栏相合，未逐音校听。末句用同一个“白”字对应“雪”的位置，译法待考。<a href="https://github.com/mangooding/tangut-voice/blob/main/docs/recitation.md">审译记录</a></p></div></dialog>
 <div class="layout"><aside>
 <div class="filters">
 <input type="search" id="query" aria-label="检索字、释义或码位" placeholder="字形、烟雾、U+18D20">
@@ -65,6 +78,7 @@ header a{text-decoration:none;font:14px system-ui,sans-serif}
 <p>本页列出的注音已查阅，仅作复核。合格的独立盲测为 0 条。未录字位表示样本索引中未列，不能推断原书没有。亲属语言、真人试读和连读声学检查待补。每项材料单独核验，不计算历史真实性百分比。</p></details>
 </div></section></div>
 <footer>拟音及韵表据五订稿试听样本。定位参照万彬《西夏文造字谱》十九订稿。所有示范音均为合成近似音，历史调值未定。
+<div class="links"><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/evidence.md">文献复核</a><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/acoustics.md">声学实验</a><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/vot.md">起声时间</a><a id="download" href="offline.html" download="Tangut-Voice.html" hidden>下载单文件离线版</a></div>
 <details><summary>资料来源与字体许可</summary>
 <p>全库读音据英语 Wiktionary 贡献者（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>），<a href="https://en.wiktionary.org/w/index.php?oldid=79050796">李范文</a>、<a href="https://en.wiktionary.org/w/index.php?oldid=79050797">三宅</a>两栏经 mkpoli 整理，按码位重排，同许可发布。二十字另引龚勋编 <a href="https://github.com/semakosa/tangut-pronunciation-db">Tangut Pronunciation Database</a> 2025-05-07 GHC 栏（Limited Public Use）。<a href="https://github.com/mangooding/tangut-voice/blob/main/SOURCES.md">版本与使用范围</a></p>
 <p>研究编排按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名。选字、重排及加注后独立呈现。<a href="https://github.com/mangooding/tangut-atlas/tree/6c47b9902e7c345372aa11fd427be1b82140d491">五订稿</a> · <a href="https://github.com/mangooding/tangut-atlas/tree/3c71b5020a42d712e45be0f770949ae13aecdc03/data">十九订稿附表</a> · <a href="https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8">原拟音栏</a> · <a href="https://github.com/nkay0/Tangut-rhyme-dictionaries-data/tree/5feb1ef399041c2749a5c007f4850c6bd53a0c65">韵表</a> · <a href="https://www.babelstone.co.uk/Tangut/TangutTibetan.html">Andrew West 藏文转录索引</a>。网页内嵌 Tangut Voice Serif 1.000，基于 Noto Serif Tangut 2.170，补排 32 字。<a href="https://github.com/mangooding/tangut-voice/blob/main/reports/font.json">字形核验</a>。</p><pre>@@OFL@@</pre></details></footer>
@@ -72,10 +86,12 @@ header a{text-decoration:none;font:14px system-ui,sans-serif}
 <script type="application/json" id="data">@@DATA@@</script><script type="application/json" id="audio">@@AUDIO@@</script>
 <script type="application/json" id="inventory">@@INVENTORY@@</script><script type="application/json" id="composed">@@COMPOSED@@</script>
 <script type="application/json" id="openreadings">@@OPEN@@</script>
+<script type="application/json" id="poem">@@POEM@@</script>
 <script>
 const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent), sounds=JSON.parse($('audio').textContent);
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const names=['李范文','龚煌城','三宅'], player=new Audio();
+const openPoemAtStart=location.hash==='#poem';
 const samples=new Map(rows.map(r=>[r.code,r])), composed=JSON.parse($('composed').textContent);
 const pairs=JSON.parse($('openreadings').textContent);
 const library=JSON.parse($('inventory').textContent).map((code,i)=>samples.get(code)||{code,x:String.fromCodePoint(parseInt(code.slice(2),16)),idx:i+1,pair:pairs[i]});
@@ -90,20 +106,21 @@ function play(ids){
   if(version!==token)return;
   if(!ids.length){$('status').textContent='播放完毕';return}
   const i=ids.shift();
-  player.src='data:audio/wav;base64,'+sounds[current.clips[i].sounds[flat]];
+  player.src=sounds[current.clips[i].sounds[flat]];
   $('status').textContent='正在播放 · '+names[i]+' · '+['原演示调','统一音高','候选调形'][flat];
   player.onended=advance;
+  player.onerror=()=>{if(version===token)$('status').textContent='声音加载失败，请检查网络或使用离线版。'};
   player.play().catch(()=>{if(version===token)$('status').textContent='浏览器未能播放，请用系统浏览器打开后重试。'});
  }
  advance();
 }
 const filters={all:r=>true,fan:r=>!!r.fan,ms:r=>r.ms.length>0,palm:r=>Object.keys(r.palm).length>0,diff:r=>r.cols[0]!==r.cols[1]};
-function search(){
+function search(first=false){
  const q=$('query').value.trim().toUpperCase();
  const key=$('filter').value;
  const base=key==='lib'||(q&&key==='all')?library:key==='extra'?library.filter(r=>composed[r.code]):rows.filter(filters[key]);
  pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:r.pair)].some(t=>t&&t.toUpperCase().includes(q))):base;
- show(pool.includes(current)?current:pool[0]);
+ show(!first&&pool.includes(current)?current:pool[0]);
 }
 function show(r){
  halt();$('body').hidden=!r;$('empty').hidden=!!r;
@@ -162,7 +179,30 @@ modes.forEach((key,i)=>$(key).onclick=()=>{
 $('sequence').onclick=()=>play([0,1,2]);$('stop').onclick=halt;
 $('prev').onclick=()=>show(pool[(pool.indexOf(current)+pool.length-1)%pool.length]);
 $('next').onclick=()=>show(pool[(pool.indexOf(current)+1)%pool.length]);
-$('filter').onchange=search;$('query').oninput=search;
+$('filter').onchange=()=>search(true);$('query').oninput=()=>search();
 $('reset').onclick=()=>{$('query').value='';$('filter').value='all';pool=rows;show(rows[0])};
+const poem=JSON.parse($('poem').textContent),dialog=$('poemDialog'),reader=$('recitation');
+$('download').hidden=!poem.url?.startsWith('media/');
+$('poemBtn').onclick=()=>{
+ halt();
+ reader.hidden=!poem.url;
+ if(poem.url&&!reader.src)reader.src=poem.url;
+ $('lines').innerHTML=poem.lines.map(line=>{
+  let group=1;
+  return '<h3>'+esc(line.original)+'</h3><div class="verse"><span>'+line.tokens.map(t=>{
+   const gap=t.group!==group?'</span><span>':'';
+   group=t.group;
+   return gap+'<button data-code="'+t.code+'" title="'+t.code+'">'+t.char+'<small>'+esc(t.label)+'</small></button>';
+  }).join('')+'</span></div>';
+ }).join('');
+ $('lines').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+   dialog.close();$('filter').value='all';$('query').value=b.dataset.code;search();$('query').focus();
+ });
+ dialog.showModal();
+ history.replaceState(null,'','#poem');
+};
+$('closePoem').onclick=()=>dialog.close();
+dialog.onclose=()=>{reader.pause();history.replaceState(null,'','#'+current.code)};
 show(current);
+if(openPoemAtStart)$('poemBtn').click();
 </script></body></html>

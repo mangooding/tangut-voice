@@ -48,4 +48,17 @@ for(const mode of ['flat','normal','candidate']){
  }
 }
 elements.sequence.onclick();elements.stop.onclick();assert.equal(run('player.onended'),null);
+elements.filter.value='lib';elements.filter.onchange();
+assert.equal(run('pool.length'),6177);
+elements.more.onclick();assert.equal(run('current.code'),'U+17014');
+elements.back.onclick();assert.equal(run('current.code'),'U+17000');
+assert.ok(elements.cols.innerHTML.includes('do1'));
+elements.query.value='𘴠';elements.query.oninput();assert.equal(run('current.code'),'U+18D20');
+assert.equal(elements.controls.style.display,'none');
+elements.reset.onclick();elements.filter.value='extra';elements.filter.onchange();
+assert.equal(run('pool.length'),32);
+elements.reset.onclick();elements.query.value='𘚢';elements.query.oninput();
+assert.ok(elements.rime.innerHTML.includes('反切注'));
+assert.equal(run('poem.lines.flatMap(l=>l.tokens).length'),34);
+assert.equal(run('poem.url'),'data:audio/mpeg;base64,'+fs.readFileSync(__dirname+'/../recordings/将进酒-西夏语男声试诵.mp3').toString('base64'));
 console.log('OK: 20 samples, filters, lookup, 180 routes, 102 unique WAV, queue and stop');
