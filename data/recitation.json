@@ -1,0 +1,249 @@
+{
+  "file": "recordings/将进酒-西夏语男声试诵.mp3",
+  "sha256": "4b592cb5e446288dc8e7bf1751203d5cba4bf80640e8cb4548124105740abd8a",
+  "seconds": 14.270833,
+  "comment": "GX202411 近似音。含现代试译和创作性连读，非历史录音。",
+  "lines": [
+    {
+      "original": "君不见黄河之水天上来",
+      "text": "𘀍𗅋𘟀𘉞　𗲌𗡴𗋽　𗹦𗀔𗄼",
+      "transcription": "na² mi¹ le² na²　ma¹ śwa¹ rzər²　mə̱¹ tśhaw¹ la¹",
+      "tokens": [
+        {
+          "group": 1,
+          "char": "𘀍",
+          "code": "U+1800D",
+          "label": "na²"
+        },
+        {
+          "group": 1,
+          "char": "𗅋",
+          "code": "U+1714B",
+          "label": "mi¹"
+        },
+        {
+          "group": 1,
+          "char": "𘟀",
+          "code": "U+187C0",
+          "label": "le²"
+        },
+        {
+          "group": 1,
+          "char": "𘉞",
+          "code": "U+1825E",
+          "label": "na²"
+        },
+        {
+          "group": 2,
+          "char": "𗲌",
+          "code": "U+17C8C",
+          "label": "ma¹"
+        },
+        {
+          "group": 2,
+          "char": "𗡴",
+          "code": "U+17874",
+          "label": "śwa¹"
+        },
+        {
+          "group": 2,
+          "char": "𗋽",
+          "code": "U+172FD",
+          "label": "rzər²"
+        },
+        {
+          "group": 3,
+          "char": "𗹦",
+          "code": "U+17E66",
+          "label": "mə̱¹"
+        },
+        {
+          "group": 3,
+          "char": "𗀔",
+          "code": "U+17014",
+          "label": "tśhaw¹"
+        },
+        {
+          "group": 3,
+          "char": "𗄼",
+          "code": "U+1713C",
+          "label": "la¹"
+        }
+      ]
+    },
+    {
+      "original": "奔流到海不复回",
+      "text": "𘚽𗋀　𗗚𗜹　𗅋𗆮",
+      "transcription": "llwəh¹ tśəh²　goṃ² llih¹　mi¹ lhow¹",
+      "tokens": [
+        {
+          "group": 1,
+          "char": "𘚽",
+          "code": "U+186BD",
+          "label": "llwəh¹"
+        },
+        {
+          "group": 1,
+          "char": "𗋀",
+          "code": "U+172C0",
+          "label": "tśəh²"
+        },
+        {
+          "group": 2,
+          "char": "𗗚",
+          "code": "U+175DA",
+          "label": "goṃ²"
+        },
+        {
+          "group": 2,
+          "char": "𗜹",
+          "code": "U+17739",
+          "label": "llih¹"
+        },
+        {
+          "group": 3,
+          "char": "𗅋",
+          "code": "U+1714B",
+          "label": "mi¹"
+        },
+        {
+          "group": 3,
+          "char": "𗆮",
+          "code": "U+171AE",
+          "label": "lhow¹"
+        }
+      ]
+    },
+    {
+      "original": "君不见高堂明镜悲白发",
+      "text": "𘀍𗅋𘟀𘉞　𗉓𘚄𗪼𗭼　𗇪𗴂𗈁",
+      "transcription": "na² mi¹ le² na²　phi¹ kə¹ teṃh² swi̱w¹　dih² phao̱ṃ¹ nvu¹",
+      "tokens": [
+        {
+          "group": 1,
+          "char": "𘀍",
+          "code": "U+1800D",
+          "label": "na²"
+        },
+        {
+          "group": 1,
+          "char": "𗅋",
+          "code": "U+1714B",
+          "label": "mi¹"
+        },
+        {
+          "group": 1,
+          "char": "𘟀",
+          "code": "U+187C0",
+          "label": "le²"
+        },
+        {
+          "group": 1,
+          "char": "𘉞",
+          "code": "U+1825E",
+          "label": "na²"
+        },
+        {
+          "group": 2,
+          "char": "𗉓",
+          "code": "U+17253",
+          "label": "phi¹"
+        },
+        {
+          "group": 2,
+          "char": "𘚄",
+          "code": "U+18684",
+          "label": "kə¹"
+        },
+        {
+          "group": 2,
+          "char": "𗪼",
+          "code": "U+17ABC",
+          "label": "teṃh²"
+        },
+        {
+          "group": 2,
+          "char": "𗭼",
+          "code": "U+17B7C",
+          "label": "swi̱w¹"
+        },
+        {
+          "group": 3,
+          "char": "𗇪",
+          "code": "U+171EA",
+          "label": "dih²"
+        },
+        {
+          "group": 3,
+          "char": "𗴂",
+          "code": "U+17D02",
+          "label": "phao̱ṃ¹"
+        },
+        {
+          "group": 3,
+          "char": "𗈁",
+          "code": "U+17201",
+          "label": "nvu¹"
+        }
+      ]
+    },
+    {
+      "original": "朝如青丝暮成雪",
+      "text": "𗅑𗬍𗍗𗕧　𗪠𗎆𗴂",
+      "transcription": "meh¹ gu² vwi̱² dwu̱²　ġhu̱¹ vih¹ phao̱ṃ¹",
+      "tokens": [
+        {
+          "group": 1,
+          "char": "𗅑",
+          "code": "U+17151",
+          "label": "meh¹"
+        },
+        {
+          "group": 1,
+          "char": "𗬍",
+          "code": "U+17B0D",
+          "label": "gu²"
+        },
+        {
+          "group": 1,
+          "char": "𗍗",
+          "code": "U+17357",
+          "label": "vwi̱²"
+        },
+        {
+          "group": 1,
+          "char": "𗕧",
+          "code": "U+17567",
+          "label": "dwu̱²"
+        },
+        {
+          "group": 2,
+          "char": "𗪠",
+          "code": "U+17AA0",
+          "label": "ġhu̱¹"
+        },
+        {
+          "group": 2,
+          "char": "𗎆",
+          "code": "U+17386",
+          "label": "vih¹"
+        },
+        {
+          "group": 2,
+          "char": "𗴂",
+          "code": "U+17D02",
+          "label": "phao̱ṃ¹"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "field": "gong_xun_202411",
+    "input_sha256": "d5136f5dafad472d1e372aa569fb1097875d294d38f2b8c6eafc45c7e8eeb3cd",
+    "comparison": "NFC, superscript 1/2 converted to ASCII, one-based token indices",
+    "tokens": 34,
+    "distinct": 28,
+    "mismatches": [],
+    "audio_aligned": false
+  }
+}
