@@ -2,9 +2,11 @@
 
 [打开研究页](https://mangooding.github.io/tangut-voice/) · [《将进酒》试诵](https://mangooding.github.io/tangut-voice/#poem) · [单文件离线版](https://mangooding.github.io/tangut-voice/offline.html) · [来源和许可](SOURCES.md)
 
-独立的西夏语音研究项目。可按字形、拟音或码位检索 6,177 字，其中 **6,006 字可试听**。扩库单字统一到 135 Hz，原来 20 字保留三栏三档。所有样音均为合成近似音，历史音值未定。
+独立的西夏语音研究项目。可按字形、拟音或码位检索 6,177 字，其中 **6,021 字可试听**。扩库单字统一到 135 Hz，原来 20 字保留三栏三档。所有样音均为合成近似音，历史音值未定。
 
-[两栏连听](https://mangooding.github.io/tangut-voice/#U+17002) · [两栏共用样音](https://mangooding.github.io/tangut-voice/#U+17000) · [补充读法](https://mangooding.github.io/tangut-voice/#U+17070) · [171 字待核表](reports/silent.tsv) · [音段检验与扩库复算](docs/expansion.md) · [真机、真人和授权事项](docs/pending.md)
+[试听 lde](https://mangooding.github.io/tangut-voice/#U+173CC) · [补区反切](https://mangooding.github.io/tangut-voice/#U+18D1F) · [紧张标记四档对比](https://mangooding.github.io/tangut-voice/#U+1732D) · [ŋ 与 g](https://mangooding.github.io/tangut-voice/#U+175DA) · [两栏连听](https://mangooding.github.io/tangut-voice/#U+17002)
+
+第三轮逐字审查 171 个缺音字，新增 [15 字试读](reports/recovered.tsv)，[156 字仍缺音](reports/silent-current.tsv)。可查看[放行与弃权依据](docs/recovery.md)、[原扩库复算](docs/expansion.md)及[真机、真人和授权事项](docs/pending.md)。
 
 ## 原三栏精听的三个例子
 
@@ -17,7 +19,8 @@
 | 研究层次 | 可用结果 | 核查入口 |
 | --- | --- | --- |
 | 字形 | 6,177 个字头，单一原生 WOFF2，32 字以开放部件补排 | [逐字覆盖](reports/coverage.tsv) · [字形版本](reports/font-history.json) |
-| 扩库试听 | 新增 5,986 字，去重后 1,440 份 WAV。其中 4,788 字有两种不同样音，1,113 字两栏共用一条 | [逐字索引](data/listening.json) · [分批结果](reports/expansion.json) · [再检](reports/recheck.json) |
+| 第二轮扩库 | 新增 5,986 字，去重后 1,440 份 WAV。其中 4,788 字有两种不同样音，1,113 字两栏共用一条 | [逐字索引](data/listening.json) · [分批结果](reports/expansion.json) · [再检](reports/recheck.json) |
+| 第三轮补音与音段 | 7 字其他体系、8 字新增文献，另设 6 组紧张标记实验和 1 组起音实验 | [补充索引](reports/recovery.json) · [ŋ/g](docs/nasal.md) · [紧张标记](docs/tense.md) |
 | 开放拟音 | 李范文 6,001 字，三宅 6,060 字，至少一栏非空 6,069 字，含原栏存疑写法 | [开放数据](data/open-readings.json) · [重号与冲突](reports/catalog-review.tsv) |
 | 三栏对读 | 20 字 × 3 栏 × 3 种调形，180 路共 102 种波形。龚煌城栏按授权范围逐例引证 | [样本](data/readings.json) · [候选档](data/candidate.json) · [李栏合辑](recordings/西夏听字-李栏20字.mp3) |
 | 文献 | 藏注 8 字次、掌中珠定位 11 字、反切 8 例，独立盲测 0 条 | [文献复核](docs/evidence.md) · [亲属语线索](docs/comparative.md) · [规程](PROTOCOL.md) |
@@ -46,6 +49,7 @@ node tests/reader.cjs
 3. 执行 `python scripts/evidence.py --fetch` 核对西夏字、藏文转录与文献位置。输入齐备后两项均可省略 `--fetch`。
 4. 用 `python scripts/acoustics.py` 从已交付 WAV 重制候选音并复测，再执行 `python scripts/vot.py` 和 `python scripts/recitation.py`。如从 eSpeak NG 重合成原 120 路，请在独立的 synthesis 副本中运行 `python render.py`，复核 kit 输出后再决定是否采用，详见[首批记录](handoff/original-notes.txt)。
 5. 按[扩库复算](docs/expansion.md)依次验证探针、重建三批音频、复验被拒项并导出缺音表。
-6. 重建网页后，在安装 Chrome 与 Edge 的 Windows 上运行 `python scripts/browser_check.py --out output/local.json`。追加 `--url https://mangooding.github.io/tangut-voice/` 可复验线上。手机视口只模拟布局和触控。
+6. 如要重做第三轮研究，按[逐字审查与复算](docs/recovery.md)、[起音复验](docs/nasal.md)、[紧张标记实验](docs/tense.md)执行。只构建播放器无需重新合成。
+7. 重建网页后，在安装 Chrome 与 Edge 的 Windows 上运行 `python scripts/browser_check.py --out output/local.json`。追加 `--url https://mangooding.github.io/tangut-voice/` 可复验线上。手机视口只模拟布局和触控。
 
 本项目只读引用万彬《西夏文造字谱》固定版本的数据字段，不依赖文字项目目录，不同步版本或回写原表。进度与限制见 [交接状态](handoff/STATUS.md) 和 [路线图](ROADMAP.md)。

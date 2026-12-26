@@ -1,5 +1,10 @@
 # 版本和来源
 
+## 第三轮补音与声学实验
+
+- 字典定位据 [Unicode 18 TangutSources](https://www.unicode.org/Public/18.0.0/ucd/TangutSources.txt)，© 2026 Unicode, Inc.，沿用 [Unicode License v3](assets/UNICODE-LICENSE.txt)。引用研究者给出的反切、拟音及字头分析，非 Unicode 对音值的认定。[逐字页码、作者与取舍](docs/recovery.md)对应 [N4724](https://unicode.org/L2/L2016/16095-n4724-tangut.pdf)、[UTN 42](https://www.unicode.org/notes/tn42/)、[N5217R](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf)、[N5286](https://www.unicode.org/wg2/docs/n5286_TwoTangutIdeographs.pdf)、[N5303](https://www.unicode.org/wg2/docs/n5303-additionalTangut.pdf) 和 [N5314](https://www.unicode.org/L2/L2025/25165-wg2-n5314.pdf)。未分发影印件。
+- [补音记录](reports/recovery.json)保留来源与指纹。外部混合索引只核查，未再发布。[三体系核对表](reports/secondary-sources.tsv)及本次新增的开放转录衍生编排与合成波形（audio/recovery、audio/nasal、audio/tense）按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 共享，署名沿用下列开放来源与 Tangut Voice，个别文献引证仍归原作者。调谱及收尾处理见[紧张标记](docs/tense.md)，起音的选择、反向和时序检验见[ŋ/g](docs/nasal.md)。
+
 ## 单字扩库
 
 英语 Wiktionary 贡献者的 Module:txg/data，由 mkpoli 汇编为[固定输入](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/wiktionary/txg-readings.json.gz)。原修订内容见[李范文](https://en.wiktionary.org/w/index.php?oldid=79050796)、[三宅](https://en.wiktionary.org/w/index.php?oldid=79050797)、[西田](https://en.wiktionary.org/w/index.php?oldid=79050798)、[克恰诺夫](https://en.wiktionary.org/w/index.php?oldid=79050795)和[索弗罗诺夫](https://en.wiktionary.org/w/index.php?oldid=79050799)。后面三表只用于二栏无可用样音的字头，修订号、SHA-256 与所取原串见[再检记录](reports/recheck.json)。

@@ -126,7 +126,7 @@ def check_audio(page, profile):
             document.querySelector('#status').textContent.includes('播放完毕')""", arg=count)
     page.locator("#reset").click()
     page.locator("#filter").select_option("playable")
-    require(page.evaluate("pool.length") == 6006, "Playable count mismatch")
+    require(page.evaluate("pool.length") == 6021, "Playable count mismatch")
     page.locator("#query").fill("U+17002")
     expect_result(page, chr(0x17002))
     page.locator("#listenBoth").click()
@@ -139,6 +139,28 @@ def check_audio(page, profile):
     page.locator("#query").fill("U+18D20")
     expect_result(page, chr(0x18D20))
     require(not page.locator("#cols button").count() and page.locator("#libraryControls").is_hidden(), "Silent entry offers audio")
+    page.locator("#recentBtn").click()
+    expect_result(page, chr(0x173CC))
+    require(page.evaluate("pool.length") == 15, "Recovery filter mismatch")
+    page.locator('[data-clip="3"]').click()
+    page.wait_for_function("audioEnds.length===13 && player.ended")
+    page.locator("#query").fill("U+18D1F")
+    expect_result(page, chr(0x18D1F))
+    require(page.locator('#notes a[href*="n5303"]').count()==1,"Missing source")
+    page.locator('[data-clip="3"]').click()
+    page.wait_for_function("audioEnds.length===14 && player.ended")
+    page.locator("#labBtn").click()
+    expect_result(page, chr(0x1732D))
+    page.locator("#labPlayers .primary").click()
+    page.wait_for_function("audioEnds.length===16 && player.ended")
+    if profile in ("chrome", "iphone"):
+        page.screenshot(path=ROOT / f"output/playwright/{profile}-lab.png",full_page=True)
+    page.locator("#labChoices button").last.click()
+    expect_result(page, chr(0x175DA))
+    page.locator("#labPlayers .primary").click()
+    page.wait_for_function("audioEnds.length===20 && player.ended")
+    page.locator("#reset").click()
+    require(page.locator("#lab").is_hidden(), "Stale study")
     page.locator("#poemBtn").click()
     page.locator("#poemDialog").wait_for()
     require(page.locator("#lines button").count() == 34, "Incomplete recitation")
@@ -187,8 +209,9 @@ def run(pw, profile, url, text, search_codes):
             "hash_source": "local file" if local else "HTTP response",
             "rendered_font": font, "search_by_code_and_char": search_codes,
             "horizontal_overflow": False, "trusted_audio_ended_ms": ended,
-            "playback_order": ["three sample modes × 3", "U+17002 × 2", "U+17070 × 1"],
-            "silent_checked": "U+18D20", "playable_filter": 6006,
+            "playback_order": ["three sample modes × 3", "U+17002 × 2", "U+17070 × 1",
+                               "U+173CC × 1", "U+18D1F × 1", "ku A/D", "ŋ/g × 4"],
+            "silent_checked": "U+18D20", "playable_filter": 6021, "recovered_filter":15,
             "mp3_duration_s": seconds, "verse_tokens": 34, "audio_prefetch": False,
         }
     finally:

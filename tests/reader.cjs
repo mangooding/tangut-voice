@@ -29,7 +29,7 @@ elements.query.value='U+17365';elements.query.oninput();assert.ok(elements.ms.in
 elements.query.value='no-match';elements.query.oninput();assert.equal(elements.body.hidden,true);
 elements.reset.onclick();
 const candidates=JSON.parse(fs.readFileSync(__dirname+'/../data/candidate.json','utf8'));
-assert.equal(run('sounds.length'),1542);
+assert.equal(run('sounds.length'),1565);
 elements.filter.value='all';elements.filter.onchange();
 for(const mode of ['flat','normal','candidate']){
  elements[mode].onclick({target:{id:mode}});
@@ -65,7 +65,7 @@ elements.reset.onclick();elements.query.value='𘚢';elements.query.oninput();
 assert.ok(elements.rime.innerHTML.includes('反切注'));
 assert.equal(run('poem.lines.flatMap(l=>l.tokens).length'),34);
 assert.equal(run('poem.url'),'data:audio/mpeg;base64,'+fs.readFileSync(__dirname+'/../recordings/将进酒-西夏语男声试诵.mp3').toString('base64'));
-for(const [key,count] of Object.entries({playable:6006,silent:171,other:5,different:4788})){
+for(const [key,count] of Object.entries({playable:6021,silent:156,other:20,different:4788,recent:15,study:13})){
  elements.reset.onclick();elements.filter.value=key;elements.filter.onchange();
  assert.equal(run('pool.length'),count,key);
 }
@@ -76,7 +76,31 @@ for(const [key,clip] of Object.entries(catalog.clips)){
  assert.ok(run('sounds[bank.clips['+JSON.stringify(key)+'][0]]')==='data:audio/wav;base64,'+raw.toString('base64'),key);
 }
 assert.deepEqual(JSON.parse(run('JSON.stringify(bank.routes)')),catalog.routes);
+const recovery=JSON.parse(fs.readFileSync(__dirname+'/../reports/recovery.json','utf8'));
+for(const code of recovery.new)catalog.other[code]=recovery.records[code].reading;
 assert.deepEqual(JSON.parse(run('JSON.stringify(bank.other)')),catalog.other);
+for(const code of recovery.new){
+ elements.query.value=code;elements.query.oninput();
+ const rec=recovery.records[code],row=recovery.releases[rec.reading[2]];
+ assert.equal(elements.cols.querySelectorAll().length,1);
+ assert.ok(elements.notes.innerHTML.includes(rec.source));
+ queue=[];run('play([3])');
+ assert.ok(queue[0]==='data:audio/wav;base64,'+fs.readFileSync(__dirname+'/../'+row.file).toString('base64'),code);
+}
+for(const code of recovery.silent){
+ elements.query.value=code;elements.query.oninput();
+ assert.equal(elements.cols.querySelectorAll().length,0,code);
+ assert.equal(elements.lab.hidden,true);
+}
+elements.labBtn.onclick();
+for(const button of elements.labChoices.children){
+ button.onclick();
+ queue=[];elements.labPlayers.children[4].onclick();
+ while(run('player.onended && !document.getElementById("status").textContent.includes("完毕")'))run('player.onended()');
+ assert.equal(queue.length,button.textContent==='ŋ / g'?4:2);
+ assert.ok(queue[0]!==queue[1]);
+}
+elements.reset.onclick();
 for(const [code,buttons] of Object.entries({'U+17002':2,'U+17070':1,'U+17000':2,'U+18D20':0})){
  elements.query.value=code;elements.query.oninput();
  assert.equal(elements.cols.querySelectorAll().length,buttons);
@@ -87,4 +111,4 @@ for(const [code,buttons] of Object.entries({'U+17002':2,'U+17070':1,'U+17000':2,
   assert.equal(queue.length,2);assert.ok(queue[0]!==queue[1]);
  }
 }
-console.log('OK: 6,006 playable heads, 171 withheld, 1,542 distinct WAVs, three sample modes, filters, queue and stop');
+console.log('OK: 6,021 playable heads, 156 withheld, 1,565 distinct WAVs, seven experiment groups, filters, queue and stop');

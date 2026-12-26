@@ -40,6 +40,45 @@ def encode(raw):
     return base64.b64encode(raw).decode('ascii')
 
 
+def add_experiments(audio, listening, sounds):
+    def verified(row):
+        path = Path(row['file']).relative_to('audio')
+        raw = (audio/path).read_bytes()
+        if sha256(raw).hexdigest() != row['sha256']:
+            raise ValueError(path)
+        return sounds.setdefault(raw, len(sounds))
+
+    change = json.loads((ROOT/'reports/recovery.json').read_bytes())
+    for path, fingerprint in change['hashes'].items():
+        if sha256((ROOT/path).read_bytes()).hexdigest() != fingerprint:
+            raise ValueError('Outdated recovery: '+path)
+    listening['trail'] = change['records']
+    for code in change['new']:
+        if any(listening['routes'][code]) or code in listening['other']:
+            raise ValueError('Attempt to overwrite a reading: '+code)
+        row = change['records'][code]
+        listening['other'][code] = row['reading']
+        listening['pending'].pop(code, None)
+        key = row['reading'][2]
+        result = change['releases'][key]
+        m = result['metrics']
+        clip = [verified(result), result['ipa'], m['ms'], m['start_hz'], m['end_hz']]
+        if listening['clips'].setdefault(key, clip) != clip:
+            raise ValueError('Unexpected source waveform: '+key)
+    tense = json.loads((ROOT/'reports/tense.json').read_bytes())
+    lab = listening['lab'] = {}
+    for name, pair in tense['pairs'].items():
+        if pair['eligible']:
+            lab[name] = dict(codes=pair['codes'], forms=pair['readings'],
+                sounds=[verified(pair['records'][key]) for key in 'ABCD'],
+                db=round(pair['comparisons']['D']['drop_dB']['50'],2),
+                shorter=round(pair['comparisons']['D']['shortening_pct'],2))
+    nasal = json.loads((ROOT/'reports/nasal.json').read_bytes())
+    lab['ng'] = dict(codes=['U+175DA'],sounds=[verified(r) for group in
+        (nasal['calibration']['es']['a'], nasal['target']) for r in group['items']])
+    return change['playable']
+
+
 def render(audio, site=None):
     def asset(raw, mime, ext):
         if site is None:
@@ -94,7 +133,7 @@ def render(audio, site=None):
                 clip['sounds'].append(sounds.setdefault(raw, len(sounds)))
             if sha256(raw).hexdigest() != variant['sha256']:
                 raise ValueError(f"Unexpected candidate: {file}")
-    listening = dict(clips={}, routes={}, other={}, withheld={}, pending={})
+    listening = dict(clips={}, routes={}, other={}, withheld={}, pending={}, lab={}, trail={})
     if audio:
         index = (ROOT/'data/listening.json').read_bytes()
         report = json.loads((ROOT/'reports/recheck.json').read_bytes())
@@ -113,6 +152,7 @@ def render(audio, site=None):
             if sha256(raw).hexdigest() != clip[0]:
                 raise ValueError('Damaged library clip: '+clip[0])
             clip[0] = sounds.setdefault(raw, len(sounds))
+        coverage = add_experiments(audio, listening, sounds)
     page = (ROOT/'scripts/reader.html').read_text('utf-8')
     def safe(data):
         return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
@@ -122,7 +162,7 @@ def render(audio, site=None):
             .replace('@@OPEN@@', safe(list(source['records'].values())))
             .replace('@@REVIEW@@', safe(review))
             .replace('@@LISTENING@@', safe(listening))
-            .replace('@@COVERAGE@@', f"{report['totals']['playable']:,} 字合成试听" if audio else "无音频版")
+            .replace('@@COVERAGE@@', f"{coverage:,} 字合成试听" if audio else "无音频版")
             .replace('@@POEM@@', safe(poem))
             .replace('@@DATA@@', safe(rows))
             .replace('@@AUDIO@@', safe([asset(raw, 'audio/wav', 'wav') for raw in sounds])))
