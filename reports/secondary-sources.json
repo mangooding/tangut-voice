@@ -1,0 +1,134 @@
+{
+  "source": {
+    "name": "English Wiktionary, Module:txg/data",
+    "url": "https://en.wiktionary.org/wiki/Module:txg/data",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "revisions": {
+    "li_fanwen": 79050796,
+    "miyake": 79050797,
+    "kychanov": 79050795,
+    "sofronov": 79050799,
+    "nishida": 79050798
+  },
+  "source_sha256": "91a86eddbd2158baa32a5f1f54ecc38744a6f2701e1d64fa1682d05402ee04df",
+  "first_review_sha256": "300b157b0ef9714d8ff9166cc90900bb48187f3fae7ad8c2ddb9888f8cd35204",
+  "script_sha256": "4344dea6613862b14dd407b33f1e35f1feb278203066f288d28d346503c8e573",
+  "tsv_sha256": "8302b8d8d7a3dc0dad3f54efa7349cf00e5479e6131ee65f4ac1c6b92c7a1444",
+  "heads": 28,
+  "forms": 31,
+  "questioned": 5,
+  "common_peers": {
+    "U+17B3D": {
+      "U+17B40": {
+        "li_fanwen": "rjɨj2",
+        "miyake": "len4",
+        "kychanov": "ri̯ẹ2",
+        "sofronov": "ldɪ̭e2",
+        "nishida": "rǐẽ2"
+      }
+    },
+    "U+184A0": {}
+  },
+  "prefixes": {
+    "nishida/ᴛ": {
+      "total": 67,
+      "miyake": {
+        "t": 18,
+        "th": 14,
+        "n": 19,
+        "d": 15,
+        "∅": 1
+      }
+    },
+    "nishida/tsh": {
+      "total": 65,
+      "miyake": {
+        "tsh": 52,
+        "s": 1,
+        "dz": 7,
+        "∅": 1,
+        "ts": 2,
+        "ch": 1,
+        "chh": 1
+      }
+    },
+    "nishida/ʟ": {
+      "total": 73,
+      "miyake": {
+        "z": 11,
+        "l": 40,
+        "r": 8,
+        "zh": 8,
+        "lh": 4,
+        "∅": 1,
+        "chh": 1
+      }
+    },
+    "sofronov/z̀": {
+      "total": 179,
+      "miyake": {
+        "z": 111,
+        "l": 11,
+        "zh": 49,
+        "∅": 4,
+        "lh": 4
+      }
+    },
+    "sofronov/ld": {
+      "total": 188,
+      "miyake": {
+        "l": 181,
+        "zh": 1,
+        "∅": 3,
+        "lh": 3
+      }
+    },
+    "sofronov/lh": {
+      "total": 142,
+      "miyake": {
+        "lh": 132,
+        "l": 5,
+        "∅": 3,
+        "zh": 1,
+        "r": 1
+      }
+    },
+    "sofronov/ph": {
+      "total": 133,
+      "miyake": {
+        "ph": 130,
+        "∅": 1,
+        "m": 1,
+        "th": 1
+      }
+    },
+    "sofronov/tsh": {
+      "total": 123,
+      "miyake": {
+        "chh": 11,
+        "tsh": 108,
+        "th": 1,
+        "∅": 1,
+        "ts": 2
+      }
+    },
+    "kychanov/śi̯": {
+      "total": 157,
+      "miyake": {
+        "sh": 156,
+        "?": 1
+      }
+    },
+    "kychanov/źi̯": {
+      "total": 86,
+      "miyake": {
+        "z": 44,
+        "zh": 40,
+        "∅": 1,
+        "l": 1
+      }
+    }
+  }
+}
