@@ -27,6 +27,7 @@ class Recovery(unittest.TestCase):
                     self.assertEqual(read("recheck")["supplementary_review"][code]["forms"][name],form)
         self.assertEqual([len(d[k]) for k in ("new","silent")],[15,156])
         self.assertEqual(d["playable"],6021)
+        self.assertTrue(d["records"]["U+187F0"]["source"].endswith("tn42-2.pdf#page=17"))
         for key in ["U+18D20","U+187FA","U+187ED","U+187EE","U+187EF","U+18403"]:
             self.assertIn(key,d["silent"])
         for name,expected in tables().items():

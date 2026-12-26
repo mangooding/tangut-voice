@@ -75,7 +75,7 @@ def evidence(ident, ref):
     if ref.startswith("L2012-"):
         return "n4724", 3
     if ref.startswith("UTN42-"):
-        return "tn42", [14,19,25,25,35,36,36,37][int(ref[-3:])-4]
+        return "tn42", [17,19,25,25,35,36,36,37][int(ref[-3:])-4]
     return {"18D1D":("n5286",3),"18D1E":("n5286",7),"18D1F":("n5303",3),"18D20":("n5314",4)}.get(ident, ("",0))
 
 

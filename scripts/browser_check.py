@@ -139,6 +139,10 @@ def check_audio(page, profile):
     page.locator("#query").fill("U+18D20")
     expect_result(page, chr(0x18D20))
     require(not page.locator("#cols button").count() and page.locator("#libraryControls").is_hidden(), "Silent entry offers audio")
+    page.locator("#query").fill("U+187F0")
+    expect_result(page, chr(0x187F0))
+    require(page.locator('#notes a[href$="tn42-2.pdf#page=17"]').count()==1 and
+            page.locator("#cols button").count()==0, "Check the vajra source and abstention")
     page.locator("#recentBtn").click()
     expect_result(page, chr(0x173CC))
     require(page.evaluate("pool.length") == 15, "Recovery filter mismatch")
@@ -211,7 +215,7 @@ def run(pw, profile, url, text, search_codes):
             "horizontal_overflow": False, "trusted_audio_ended_ms": ended,
             "playback_order": ["three sample modes × 3", "U+17002 × 2", "U+17070 × 1",
                                "U+173CC × 1", "U+18D1F × 1", "ku A/D", "ŋ/g × 4"],
-            "silent_checked": "U+18D20", "playable_filter": 6021, "recovered_filter":15,
+            "silent_checked": ["U+18D20", "U+187F0"], "playable_filter": 6021, "recovered_filter":15,
             "mp3_duration_s": seconds, "verse_tokens": 34, "audio_prefetch": False,
         }
     finally:

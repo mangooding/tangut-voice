@@ -71,9 +71,10 @@ for(const [key,count] of Object.entries({playable:6021,silent:156,other:20,diffe
 }
 elements.reset.onclick();
 const catalog=JSON.parse(fs.readFileSync(__dirname+'/../data/listening.json','utf8'));
+const samplesById=run('sounds'),indexedClips=run('bank.clips');
 for(const [key,clip] of Object.entries(catalog.clips)){
  const raw=fs.readFileSync(__dirname+'/../audio/library/'+clip[0]+'.wav');
- assert.ok(run('sounds[bank.clips['+JSON.stringify(key)+'][0]]')==='data:audio/wav;base64,'+raw.toString('base64'),key);
+ assert.ok(samplesById[indexedClips[key][0]]==='data:audio/wav;base64,'+raw.toString('base64'),key);
 }
 assert.deepEqual(JSON.parse(run('JSON.stringify(bank.routes)')),catalog.routes);
 const recovery=JSON.parse(fs.readFileSync(__dirname+'/../reports/recovery.json','utf8'));
@@ -96,7 +97,8 @@ elements.labBtn.onclick();
 for(const button of elements.labChoices.children){
  button.onclick();
  queue=[];elements.labPlayers.children[4].onclick();
- while(run('player.onended && !document.getElementById("status").textContent.includes("完毕")'))run('player.onended()');
+ for(let i=0;i<4&&elements.status.textContent!=='播放完毕';i++)run('player.onended()');
+ assert.equal(elements.status.textContent,'播放完毕');
  assert.equal(queue.length,button.textContent==='ŋ / g'?4:2);
  assert.ok(queue[0]!==queue[1]);
 }

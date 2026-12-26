@@ -34,7 +34,7 @@
     ]
   },
   "hashes": {
-    "scripts/recover.py": "3e0ba7de9552765003e02e8b2c66d22568435b20954bc6e238e4c072fe52bed5",
+    "scripts/recover.py": "0efb6a08f8de94f191e0055cd91e8abd3734f53fff6f4ac49bb16433c851d84c",
     "docs/recovery-plan.md": "4b4def03c817442124e191a3d550a3f8cd662d25c38de4917ae80f3d633636a7",
     "data/listening.json": "4a07ecba13309b7c6117436c4c873682e1b0b19e411a00b097ef36759e9fa847",
     "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f",
@@ -759,7 +759,7 @@
       "group": "寻找新来源",
       "ref": "UTN42-004",
       "reason": "梵语合写，不能指定单音节",
-      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=14"
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=17"
     },
     "U+187F1": {
       "group": "寻找新来源",
