@@ -1,0 +1,16 @@
+code	字	来源索引	原分组	李栏	三宅栏	克	西	索	补音来源	采用转写	控制码	说明	定位
+U+17266	𗉦	S1968-5520	核其他体系转写					phi	sofronov	phi	es:ph'i	ph 以 p+h 近似。10 个同式字三宅均为 phi4，未从李栏补入 j。	https://en.wiktionary.org/w/index.php?oldid=79050799
+U+173CC	𗏌	S1968-5596	核其他体系转写					lde	sofronov	lde	en:ld'e	保留 ld 两段。es 音库读成 lð，复验改用 en。未按其他体系简化为 l。	https://en.wiktionary.org/w/index.php?oldid=79050799
+U+17462	𗑢	H2004-A-1015	核其他体系转写					li̭a	sofronov	li̭a	es:lj'a	介音 i̭ 暂用 j。10 个同式字的李栏均见 lja 骨架。	https://en.wiktionary.org/w/index.php?oldid=79050799
+U+1754A	𗕊	S1968-2868	核其他体系转写					tshweɯ	sofronov	tshweɯ	es:tshw'ew	4 个同式字两栏均见 tshwew 骨架。末 ɯ 用 w、送气用 h 近似，两项仍有损失。	https://en.wiktionary.org/w/index.php?oldid=79050799
+U+18148	𘅈	L1997-5997	核其他体系转写					lhə1	sofronov	lhə1	es:hl'@	5 个同式字均见 lhə 骨架。用 hl 近似 lh，未判定边音性质。	https://en.wiktionary.org/w/index.php?oldid=79050799
+U+183F5	𘏵	L2008-5759	核其他体系转写	-ja2	?a3	śi̯a2			kychanov	śi̯a2	es:S;j'a	ś 用 ɕ，i̯ 用 j。5 个完全同串的例字。保留李栏和三宅栏缺首的原串。	https://en.wiktionary.org/w/index.php?oldid=79050795
+U+185B2	𘖲	S1968-2556	核其他体系转写					lde	sofronov	lde	en:ld'e	与 U+173CC 同串。保留 ld 两段，采用通过复验的 en 音库。	https://en.wiktionary.org/w/index.php?oldid=79050799
+U+187F1	𘟱	UTN42-005	寻找新来源						tn42	ku	es:k'u	据 UTN 42 第 19–23 页分字讨论，试读 𘟱 的 ku。另有克氏不同构拟。勿和 𘌇 混同。	https://www.unicode.org/notes/tn42/tn42-2.pdf#page=19
+U+187FB	𘟻	N5217-04	寻找新来源						n5217	nja²	es:nj'a	《金光明最胜王经》卷四，图 10。West 按 𘔚𘁂 反切。	https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=16
+U+187FC	𘟼	N5217-05	寻找新来源						n5217	sja²	es:sj'a	《金光明最胜王经》卷六，图 11。West 按 𗡱𘁂 反切。	https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=17
+U+18D0C	𘴌	N5217-12	寻找新来源						n5217	phji¹ / phji²	es:phj'i	图 21，同音组只取共同音段，调类未决。作者另提形误可能，疑似字的读法与本组不合。送气用 h 近似。	https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=26
+U+18D0D	𘴍	N5217-13	寻找新来源						n5217	lu¹ / lu²	es:l'u	图 22，同音组支持共同音段 lu，未在两个调类间作选择。	https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=27
+U+18D1C	𘴜	N5217-28	寻找新来源						n5217	xo	es:x'o	图 39，West 明指碑文咒语末字为 𗦀 的分编码异体。仅演示该处读法。	https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=44
+U+18D1E	𘴞	H2021-834001	寻找新来源						n5286	tjị	es:tj'i	韩小忙《西夏文词典》卷八，图 6 标为拟测。仅演示该反切方案，未实现下点。	https://www.unicode.org/wg2/docs/n5286_TwoTangutIdeographs.pdf#page=7
+U+18D1F	𘴟	H2021-509604	寻找新来源						n5303	tśia̱²	es:tS;'ia	《五音切韵》第 23 韵，表 1、2。韩小忙拟 𗶃𗓍 切，与 𗨑 同音，保留不同字头。下划未实现。	https://www.unicode.org/wg2/docs/n5303-additionalTangut.pdf#page=3

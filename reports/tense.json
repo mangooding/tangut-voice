@@ -1,0 +1,2471 @@
+{
+  "inputs": {
+    "docs/tense-plan.md": "49b910e4658528e4ade4c8d6c30a74827704816eaced7ea75b8394fa758fae4d",
+    "scripts/tense.py": "d4944d1cbd66fa2f8aca3c53952e5cab636813624bd23a450f1568b80e83f73b",
+    "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+    "scripts/segments.py": "8f6c77bbf9c4425082ea5e1a7fd55594ca883374b007a47a7851a61a67c36082",
+    "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f"
+  },
+  "python": "3.12.13",
+  "platform": "Windows",
+  "packages": {
+    "praat-parselmouth": "0.4.7",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5"
+  },
+  "praat": "6.1.38",
+  "pitch": [
+    0.005,
+    70,
+    300
+  ],
+  "sample_rate": 22050,
+  "windows_ms": [
+    40,
+    50,
+    60
+  ],
+  "positions": [
+    0.4,
+    0.5,
+    0.6
+  ],
+  "pairs": {
+    "ku": {
+      "codes": [
+        "U+1732D",
+        "U+173E1"
+      ],
+      "readings": [
+        [
+          "ku1",
+          "ku1"
+        ],
+        [
+          "kụ1",
+          "kuq1"
+        ]
+      ],
+      "control": "es:k'u",
+      "bounds": {
+        "first_sample": 2572,
+        "last_sample": 8526,
+        "cut_sample": 7454,
+        "gain": 1.3747518066367501,
+        "taper_samples": 265
+      },
+      "records": {
+        "A": {
+          "sha256": "c69036ce338b696476724b79e0c1ae8d17c0a1f9853c66b7d209503585e47ef0",
+          "metrics": {
+            "samples": 10657,
+            "ms": 483,
+            "voiced": 55,
+            "start_hz": 135.03,
+            "end_hz": 135.16,
+            "mid_F1_hz": 386.6,
+            "mid_F2_hz": 780.1,
+            "mid_pairs": 11,
+            "VOT_ms": null,
+            "peak": 0.728668
+          },
+          "gate": [],
+          "centers": [
+            4954,
+            5549,
+            6144
+          ],
+          "median_F0_hz": 135.0475,
+          "local_F0_hz": [
+            134.8765,
+            135.1863,
+            135.0776
+          ],
+          "span_ms": 270.0,
+          "rms_dbfs": -14.4429,
+          "H1_H2_dB": {
+            "40": [
+              -11.4476,
+              -11.5705,
+              -11.5286
+            ],
+            "50": [
+              -11.4999,
+              -11.5061,
+              -11.5747
+            ],
+            "60": [
+              -11.4843,
+              -11.5269,
+              -11.5679
+            ]
+          },
+          "median_dB": {
+            "40": -11.5286,
+            "50": -11.5061,
+            "60": -11.5269
+          },
+          "file": "audio/library/c69036ce338b696476724b79e0c1ae8d17c0a1f9853c66b7d209503585e47ef0.wav"
+        },
+        "B": {
+          "sha256": "61ffa2e2d502b033dfa757dc85fc7927069882344d09a0bc85d82d49a89f3009",
+          "metrics": {
+            "samples": 10657,
+            "ms": 483,
+            "voiced": 55,
+            "start_hz": 135.02,
+            "end_hz": 135.16,
+            "mid_F1_hz": 434.2,
+            "mid_F2_hz": 708.9,
+            "mid_pairs": 11,
+            "VOT_ms": null,
+            "peak": 0.728668
+          },
+          "gate": [],
+          "centers": [
+            4954,
+            5549,
+            6144
+          ],
+          "median_F0_hz": 135.0475,
+          "local_F0_hz": [
+            134.8865,
+            135.1874,
+            135.0784
+          ],
+          "span_ms": 270.0,
+          "rms_dbfs": -14.4466,
+          "H1_H2_dB": {
+            "40": [
+              -17.3837,
+              -17.6189,
+              -17.4889
+            ],
+            "50": [
+              -17.4641,
+              -17.4661,
+              -17.5818
+            ],
+            "60": [
+              -17.3572,
+              -17.513,
+              -17.56
+            ]
+          },
+          "median_dB": {
+            "40": -17.4889,
+            "50": -17.4661,
+            "60": -17.513
+          },
+          "file": "audio/tense/ku-B.wav"
+        },
+        "C": {
+          "sha256": "1abd0aedd9960c75cefba473892a1f5ebb83bd57769368eb21ad201acbd66667",
+          "metrics": {
+            "samples": 9585,
+            "ms": 435,
+            "voiced": 44,
+            "start_hz": 135.04,
+            "end_hz": 135.09,
+            "mid_F1_hz": 386.9,
+            "mid_F2_hz": 794.7,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.728668
+          },
+          "gate": [],
+          "centers": [
+            4954,
+            5549,
+            6144
+          ],
+          "median_F0_hz": 135.047,
+          "local_F0_hz": [
+            134.6411,
+            135.1992,
+            135.0773
+          ],
+          "span_ms": 215.0,
+          "rms_dbfs": -14.4429,
+          "H1_H2_dB": {
+            "40": [
+              -11.4478,
+              -11.5704,
+              -11.5286
+            ],
+            "50": [
+              -11.4975,
+              -11.5059,
+              -11.5747
+            ],
+            "60": [
+              -11.4806,
+              -11.5267,
+              -11.5679
+            ]
+          },
+          "median_dB": {
+            "40": -11.5286,
+            "50": -11.5059,
+            "60": -11.5267
+          },
+          "file": "audio/tense/ku-C.wav"
+        },
+        "D": {
+          "sha256": "72628db20a9a1feeceb317cd622e16cac57243d2d2911235b8d828f6659b7cf4",
+          "metrics": {
+            "samples": 9585,
+            "ms": 435,
+            "voiced": 44,
+            "start_hz": 135.04,
+            "end_hz": 135.09,
+            "mid_F1_hz": 436.7,
+            "mid_F2_hz": 719.0,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.728668
+          },
+          "gate": [],
+          "centers": [
+            4954,
+            5549,
+            6144
+          ],
+          "median_F0_hz": 135.0541,
+          "local_F0_hz": [
+            134.6372,
+            135.2003,
+            135.0784
+          ],
+          "span_ms": 215.0,
+          "rms_dbfs": -14.4466,
+          "H1_H2_dB": {
+            "40": [
+              -17.3846,
+              -17.6188,
+              -17.4889
+            ],
+            "50": [
+              -17.461,
+              -17.4659,
+              -17.5818
+            ],
+            "60": [
+              -17.3538,
+              -17.5129,
+              -17.56
+            ]
+          },
+          "median_dB": {
+            "40": -17.4889,
+            "50": -17.4659,
+            "60": -17.5129
+          },
+          "file": "audio/tense/ku-D.wav"
+        },
+        "gain_only": {
+          "sha256": "d3bbf010be0d5a80171750553cb763dc07b79794a492ad6bd3f03d9a19b7dfc7",
+          "metrics": {
+            "samples": 10657,
+            "ms": 483,
+            "voiced": 55,
+            "start_hz": 135.03,
+            "end_hz": 135.16,
+            "mid_F1_hz": 386.5,
+            "mid_F2_hz": 780.2,
+            "mid_pairs": 11,
+            "VOT_ms": null,
+            "peak": 0.365204
+          },
+          "gate": [],
+          "centers": [
+            4954,
+            5549,
+            6144
+          ],
+          "median_F0_hz": 135.0475,
+          "local_F0_hz": [
+            134.8766,
+            135.1863,
+            135.0776
+          ],
+          "span_ms": 270.0,
+          "rms_dbfs": -20.4429,
+          "H1_H2_dB": {
+            "40": [
+              -11.4474,
+              -11.5706,
+              -11.5285
+            ],
+            "50": [
+              -11.4997,
+              -11.5062,
+              -11.5746
+            ],
+            "60": [
+              -11.4841,
+              -11.527,
+              -11.5678
+            ]
+          },
+          "median_dB": {
+            "40": -11.5285,
+            "50": -11.5062,
+            "60": -11.527
+          }
+        }
+      },
+      "comparisons": {
+        "A": {
+          "drop_dB": {
+            "40": 0.0,
+            "50": 0.0,
+            "60": 0.0
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "B": {
+          "drop_dB": {
+            "40": 5.9603,
+            "50": 5.96,
+            "60": 5.9861
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": -0.0037,
+          "delta_F1_hz": 47.6,
+          "delta_F2_hz": -71.2,
+          "spectral": true,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "C": {
+          "drop_dB": {
+            "40": 0.0,
+            "50": -0.0002,
+            "60": -0.0002
+          },
+          "shortening_pct": 20.37,
+          "delta_F0_hz": -0.0005,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 0.3,
+          "delta_F2_hz": 14.6,
+          "spectral": false,
+          "duration": true,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "D": {
+          "drop_dB": {
+            "40": 5.9603,
+            "50": 5.9598,
+            "60": 5.986
+          },
+          "shortening_pct": 20.37,
+          "delta_F0_hz": 0.0066,
+          "delta_rms_dB": -0.0037,
+          "delta_F1_hz": 50.1,
+          "delta_F2_hz": -61.1,
+          "spectral": true,
+          "duration": true,
+          "joint": true,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "gain_only": {
+          "drop_dB": {
+            "40": -0.0001,
+            "50": 0.0001,
+            "60": 0.0001
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": -6.0,
+          "delta_F1_hz": -0.1,
+          "delta_F2_hz": 0.1,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": false
+        },
+        "reverse": {
+          "drop_dB": {
+            "40": -5.9603,
+            "50": -5.9598,
+            "60": -5.986
+          },
+          "shortening_pct": -25.581,
+          "delta_F0_hz": -0.0066,
+          "delta_rms_dB": 0.0037,
+          "delta_F1_hz": -50.1,
+          "delta_F2_hz": 61.1,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        }
+      },
+      "checks": {
+        "base": true,
+        "unchanged_onset": true,
+        "quality": true,
+        "spectrum_only": true,
+        "time_only": true,
+        "joint": true,
+        "gain_invariant": true,
+        "reject_negatives": true
+      },
+      "eligible": true
+    },
+    "ka": {
+      "codes": [
+        "U+177F8",
+        "U+1760B"
+      ],
+      "readings": [
+        [
+          "ka1",
+          "ka1"
+        ],
+        [
+          "kạ1",
+          "kaq1"
+        ]
+      ],
+      "control": "es:k'a",
+      "bounds": {
+        "first_sample": 2290,
+        "last_sample": 8354,
+        "cut_sample": 7262,
+        "gain": 1.0606857573060153,
+        "taper_samples": 265
+      },
+      "records": {
+        "A": {
+          "sha256": "5b9be5e4f66e0b3566261a260c41519eb0116960fdeb1894c60e1aa74dc9fa41",
+          "metrics": {
+            "samples": 10423,
+            "ms": 473,
+            "voiced": 56,
+            "start_hz": 135.09,
+            "end_hz": 135.01,
+            "mid_F1_hz": 804.8,
+            "mid_F2_hz": 1395.6,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.731476
+          },
+          "gate": [],
+          "centers": [
+            4716,
+            5322,
+            5928
+          ],
+          "median_F0_hz": 135.0124,
+          "local_F0_hz": [
+            135.1434,
+            134.9146,
+            134.8528
+          ],
+          "span_ms": 275.0,
+          "rms_dbfs": -13.6332,
+          "H1_H2_dB": {
+            "40": [
+              -3.992,
+              -4.0441,
+              -4.12
+            ],
+            "50": [
+              -3.9852,
+              -4.0466,
+              -4.1126
+            ],
+            "60": [
+              -3.9689,
+              -4.049,
+              -4.1149
+            ]
+          },
+          "median_dB": {
+            "40": -4.0441,
+            "50": -4.0466,
+            "60": -4.049
+          },
+          "file": "audio/library/5b9be5e4f66e0b3566261a260c41519eb0116960fdeb1894c60e1aa74dc9fa41.wav"
+        },
+        "B": {
+          "sha256": "d5fb0b67c470a7de5c8db525469d25063095ece077c0990f4be10fa4387f1c28",
+          "metrics": {
+            "samples": 10423,
+            "ms": 473,
+            "voiced": 56,
+            "start_hz": 135.09,
+            "end_hz": 135.02,
+            "mid_F1_hz": 818.5,
+            "mid_F2_hz": 1400.8,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.722565
+          },
+          "gate": [],
+          "centers": [
+            4716,
+            5322,
+            5928
+          ],
+          "median_F0_hz": 135.0142,
+          "local_F0_hz": [
+            135.1451,
+            134.9143,
+            134.8535
+          ],
+          "span_ms": 275.0,
+          "rms_dbfs": -13.6262,
+          "H1_H2_dB": {
+            "40": [
+              -9.981,
+              -10.0235,
+              -10.1056
+            ],
+            "50": [
+              -9.9047,
+              -10.0468,
+              -10.1119
+            ],
+            "60": [
+              -9.8058,
+              -10.0444,
+              -10.1115
+            ]
+          },
+          "median_dB": {
+            "40": -10.0235,
+            "50": -10.0468,
+            "60": -10.0444
+          },
+          "file": "audio/tense/ka-B.wav"
+        },
+        "C": {
+          "sha256": "7717b96b1a0536b29d817ae1b3e9d67d638c60f699786755df2c18c5561d054d",
+          "metrics": {
+            "samples": 9331,
+            "ms": 423,
+            "voiced": 45,
+            "start_hz": 135.08,
+            "end_hz": 135.05,
+            "mid_F1_hz": 804.0,
+            "mid_F2_hz": 1391.4,
+            "mid_pairs": 9,
+            "VOT_ms": null,
+            "peak": 0.731476
+          },
+          "gate": [],
+          "centers": [
+            4716,
+            5322,
+            5928
+          ],
+          "median_F0_hz": 135.0113,
+          "local_F0_hz": [
+            135.1954,
+            134.9516,
+            134.7833
+          ],
+          "span_ms": 220.0,
+          "rms_dbfs": -13.6332,
+          "H1_H2_dB": {
+            "40": [
+              -3.9918,
+              -4.0442,
+              -4.1195
+            ],
+            "50": [
+              -3.9848,
+              -4.0468,
+              -4.1118
+            ],
+            "60": [
+              -3.9682,
+              -4.0494,
+              -4.1134
+            ]
+          },
+          "median_dB": {
+            "40": -4.0442,
+            "50": -4.0468,
+            "60": -4.0494
+          },
+          "file": "audio/tense/ka-C.wav"
+        },
+        "D": {
+          "sha256": "8357f56861856f0c4f697dd26512867b2e9b860a17a903b441dabf4f99a6ee22",
+          "metrics": {
+            "samples": 9331,
+            "ms": 423,
+            "voiced": 45,
+            "start_hz": 135.08,
+            "end_hz": 135.05,
+            "mid_F1_hz": 817.3,
+            "mid_F2_hz": 1396.8,
+            "mid_pairs": 9,
+            "VOT_ms": null,
+            "peak": 0.722565
+          },
+          "gate": [],
+          "centers": [
+            4716,
+            5322,
+            5928
+          ],
+          "median_F0_hz": 135.0113,
+          "local_F0_hz": [
+            135.1976,
+            134.9514,
+            134.7834
+          ],
+          "span_ms": 220.0,
+          "rms_dbfs": -13.6262,
+          "H1_H2_dB": {
+            "40": [
+              -9.9808,
+              -10.0237,
+              -10.1053
+            ],
+            "50": [
+              -9.9043,
+              -10.0471,
+              -10.1111
+            ],
+            "60": [
+              -9.8051,
+              -10.0447,
+              -10.1099
+            ]
+          },
+          "median_dB": {
+            "40": -10.0237,
+            "50": -10.0471,
+            "60": -10.0447
+          },
+          "file": "audio/tense/ka-D.wav"
+        },
+        "gain_only": {
+          "sha256": "09edc4d464a391bc23aae7f134bd971a765638ec409ecf5f1448a7a6ce0a3385",
+          "metrics": {
+            "samples": 10423,
+            "ms": 473,
+            "voiced": 56,
+            "start_hz": 135.09,
+            "end_hz": 135.01,
+            "mid_F1_hz": 804.8,
+            "mid_F2_hz": 1395.6,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.366608
+          },
+          "gate": [],
+          "centers": [
+            4716,
+            5322,
+            5928
+          ],
+          "median_F0_hz": 135.0124,
+          "local_F0_hz": [
+            135.1434,
+            134.9146,
+            134.8528
+          ],
+          "span_ms": 275.0,
+          "rms_dbfs": -19.6332,
+          "H1_H2_dB": {
+            "40": [
+              -3.9926,
+              -4.0444,
+              -4.1201
+            ],
+            "50": [
+              -3.9858,
+              -4.047,
+              -4.1127
+            ],
+            "60": [
+              -3.9694,
+              -4.0494,
+              -4.1149
+            ]
+          },
+          "median_dB": {
+            "40": -4.0444,
+            "50": -4.047,
+            "60": -4.0494
+          }
+        }
+      },
+      "comparisons": {
+        "A": {
+          "drop_dB": {
+            "40": 0.0,
+            "50": 0.0,
+            "60": 0.0
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "B": {
+          "drop_dB": {
+            "40": 5.9794,
+            "50": 6.0002,
+            "60": 5.9954
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0018,
+          "delta_rms_dB": 0.007,
+          "delta_F1_hz": 13.7,
+          "delta_F2_hz": 5.2,
+          "spectral": true,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "C": {
+          "drop_dB": {
+            "40": 0.0001,
+            "50": 0.0002,
+            "60": 0.0004
+          },
+          "shortening_pct": 20.0,
+          "delta_F0_hz": -0.0011,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": -0.8,
+          "delta_F2_hz": -4.2,
+          "spectral": false,
+          "duration": true,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "D": {
+          "drop_dB": {
+            "40": 5.9796,
+            "50": 6.0005,
+            "60": 5.9957
+          },
+          "shortening_pct": 20.0,
+          "delta_F0_hz": -0.0011,
+          "delta_rms_dB": 0.007,
+          "delta_F1_hz": 12.5,
+          "delta_F2_hz": 1.2,
+          "spectral": true,
+          "duration": true,
+          "joint": true,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "gain_only": {
+          "drop_dB": {
+            "40": 0.0003,
+            "50": 0.0004,
+            "60": 0.0004
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": -6.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": false
+        },
+        "reverse": {
+          "drop_dB": {
+            "40": -5.9796,
+            "50": -6.0005,
+            "60": -5.9957
+          },
+          "shortening_pct": -25.0,
+          "delta_F0_hz": 0.0011,
+          "delta_rms_dB": -0.007,
+          "delta_F1_hz": -12.5,
+          "delta_F2_hz": -1.2,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        }
+      },
+      "checks": {
+        "base": true,
+        "unchanged_onset": true,
+        "quality": true,
+        "spectrum_only": true,
+        "time_only": true,
+        "joint": true,
+        "gain_invariant": true,
+        "reject_negatives": true
+      },
+      "eligible": true
+    },
+    "tu": {
+      "codes": [
+        "U+176ED",
+        "U+1785E"
+      ],
+      "readings": [
+        [
+          "tu1",
+          "tu1"
+        ],
+        [
+          "tụ1",
+          "tuq1"
+        ]
+      ],
+      "control": "es:t'u",
+      "bounds": {
+        "first_sample": 1703,
+        "last_sample": 7988,
+        "cut_sample": 6857,
+        "gain": 1.3754048728263784,
+        "taper_samples": 265
+      },
+      "records": {
+        "A": {
+          "sha256": "9614a0ca88fb08024c4ca794e60c07581a21ac9f6033005abab7eeb9a5f4da5f",
+          "metrics": {
+            "samples": 10022,
+            "ms": 455,
+            "voiced": 58,
+            "start_hz": 135.01,
+            "end_hz": 134.99,
+            "mid_F1_hz": 388.5,
+            "mid_F2_hz": 774.8,
+            "mid_pairs": 14,
+            "VOT_ms": null,
+            "peak": 0.708221
+          },
+          "gate": [],
+          "centers": [
+            4217,
+            4845,
+            5474
+          ],
+          "median_F0_hz": 134.992,
+          "local_F0_hz": [
+            135.3331,
+            134.8255,
+            134.8954
+          ],
+          "span_ms": 285.0,
+          "rms_dbfs": -14.8633,
+          "H1_H2_dB": {
+            "40": [
+              -11.4545,
+              -11.5067,
+              -11.5313
+            ],
+            "50": [
+              -11.408,
+              -11.5478,
+              -11.5828
+            ],
+            "60": [
+              -11.4114,
+              -11.5205,
+              -11.578
+            ]
+          },
+          "median_dB": {
+            "40": -11.5067,
+            "50": -11.5478,
+            "60": -11.5205
+          },
+          "file": "audio/library/9614a0ca88fb08024c4ca794e60c07581a21ac9f6033005abab7eeb9a5f4da5f.wav"
+        },
+        "B": {
+          "sha256": "781623794d7ee67338cd3f79c23bd50f14de47870972752b03eda875fe25e736",
+          "metrics": {
+            "samples": 10022,
+            "ms": 455,
+            "voiced": 58,
+            "start_hz": 135.01,
+            "end_hz": 134.99,
+            "mid_F1_hz": 436.6,
+            "mid_F2_hz": 708.8,
+            "mid_pairs": 14,
+            "VOT_ms": null,
+            "peak": 0.708527
+          },
+          "gate": [],
+          "centers": [
+            4217,
+            4845,
+            5474
+          ],
+          "median_F0_hz": 134.9937,
+          "local_F0_hz": [
+            135.3339,
+            134.8252,
+            134.8931
+          ],
+          "span_ms": 285.0,
+          "rms_dbfs": -14.8465,
+          "H1_H2_dB": {
+            "40": [
+              -17.4725,
+              -17.4629,
+              -17.4807
+            ],
+            "50": [
+              -17.3392,
+              -17.5632,
+              -17.5936
+            ],
+            "60": [
+              -17.2887,
+              -17.5154,
+              -17.5785
+            ]
+          },
+          "median_dB": {
+            "40": -17.4725,
+            "50": -17.5632,
+            "60": -17.5154
+          },
+          "file": "audio/tense/tu-B.wav"
+        },
+        "C": {
+          "sha256": "fa80a68db5e98e3b8b46d3e52be9184b45ec24ff18eef904bd10e7665dcfcc8b",
+          "metrics": {
+            "samples": 8891,
+            "ms": 403,
+            "voiced": 47,
+            "start_hz": 135.07,
+            "end_hz": 135.22,
+            "mid_F1_hz": 390.2,
+            "mid_F2_hz": 780.0,
+            "mid_pairs": 11,
+            "VOT_ms": null,
+            "peak": 0.708221
+          },
+          "gate": [],
+          "centers": [
+            4217,
+            4845,
+            5474
+          ],
+          "median_F0_hz": 135.0419,
+          "local_F0_hz": [
+            135.3379,
+            134.7368,
+            134.8659
+          ],
+          "span_ms": 230.0,
+          "rms_dbfs": -14.8633,
+          "H1_H2_dB": {
+            "40": [
+              -11.4544,
+              -11.5069,
+              -11.531
+            ],
+            "50": [
+              -11.4079,
+              -11.5471,
+              -11.5824
+            ],
+            "60": [
+              -11.4113,
+              -11.5193,
+              -11.5776
+            ]
+          },
+          "median_dB": {
+            "40": -11.5069,
+            "50": -11.5471,
+            "60": -11.5193
+          },
+          "file": "audio/tense/tu-C.wav"
+        },
+        "D": {
+          "sha256": "fcaf9afffe17909a45753162a59e953f9694c3afdd0ca0dbded65c4d6c39bdd2",
+          "metrics": {
+            "samples": 8891,
+            "ms": 403,
+            "voiced": 47,
+            "start_hz": 135.07,
+            "end_hz": 135.23,
+            "mid_F1_hz": 446.7,
+            "mid_F2_hz": 697.2,
+            "mid_pairs": 11,
+            "VOT_ms": null,
+            "peak": 0.708527
+          },
+          "gate": [],
+          "centers": [
+            4217,
+            4845,
+            5474
+          ],
+          "median_F0_hz": 135.0428,
+          "local_F0_hz": [
+            135.3395,
+            134.7356,
+            134.863
+          ],
+          "span_ms": 230.0,
+          "rms_dbfs": -14.8465,
+          "H1_H2_dB": {
+            "40": [
+              -17.4725,
+              -17.4633,
+              -17.4802
+            ],
+            "50": [
+              -17.3391,
+              -17.5624,
+              -17.593
+            ],
+            "60": [
+              -17.2886,
+              -17.5141,
+              -17.5781
+            ]
+          },
+          "median_dB": {
+            "40": -17.4725,
+            "50": -17.5624,
+            "60": -17.5141
+          },
+          "file": "audio/tense/tu-D.wav"
+        },
+        "gain_only": {
+          "sha256": "dc394b46f94dc29bfe9d406f618bbd10eb2c323137d359e5273ca0d9924e379b",
+          "metrics": {
+            "samples": 10022,
+            "ms": 455,
+            "voiced": 58,
+            "start_hz": 135.01,
+            "end_hz": 134.99,
+            "mid_F1_hz": 388.5,
+            "mid_F2_hz": 774.8,
+            "mid_pairs": 14,
+            "VOT_ms": null,
+            "peak": 0.35495
+          },
+          "gate": [],
+          "centers": [
+            4217,
+            4845,
+            5474
+          ],
+          "median_F0_hz": 134.9919,
+          "local_F0_hz": [
+            135.3331,
+            134.8255,
+            134.8954
+          ],
+          "span_ms": 285.0,
+          "rms_dbfs": -20.8633,
+          "H1_H2_dB": {
+            "40": [
+              -11.4545,
+              -11.5064,
+              -11.531
+            ],
+            "50": [
+              -11.408,
+              -11.5475,
+              -11.5826
+            ],
+            "60": [
+              -11.4114,
+              -11.5203,
+              -11.5778
+            ]
+          },
+          "median_dB": {
+            "40": -11.5064,
+            "50": -11.5475,
+            "60": -11.5203
+          }
+        }
+      },
+      "comparisons": {
+        "A": {
+          "drop_dB": {
+            "40": 0.0,
+            "50": 0.0,
+            "60": 0.0
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "B": {
+          "drop_dB": {
+            "40": 5.9658,
+            "50": 6.0154,
+            "60": 5.9949
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0017,
+          "delta_rms_dB": 0.0168,
+          "delta_F1_hz": 48.1,
+          "delta_F2_hz": -66.0,
+          "spectral": true,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "C": {
+          "drop_dB": {
+            "40": 0.0002,
+            "50": -0.0007,
+            "60": -0.0012
+          },
+          "shortening_pct": 19.298,
+          "delta_F0_hz": 0.0499,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 1.7,
+          "delta_F2_hz": 5.2,
+          "spectral": false,
+          "duration": true,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "D": {
+          "drop_dB": {
+            "40": 5.9658,
+            "50": 6.0146,
+            "60": 5.9936
+          },
+          "shortening_pct": 19.298,
+          "delta_F0_hz": 0.0508,
+          "delta_rms_dB": 0.0168,
+          "delta_F1_hz": 58.2,
+          "delta_F2_hz": -77.6,
+          "spectral": true,
+          "duration": true,
+          "joint": true,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "gain_only": {
+          "drop_dB": {
+            "40": -0.0003,
+            "50": -0.0003,
+            "60": -0.0002
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": -0.0001,
+          "delta_rms_dB": -6.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": false
+        },
+        "reverse": {
+          "drop_dB": {
+            "40": -5.9658,
+            "50": -6.0146,
+            "60": -5.9936
+          },
+          "shortening_pct": -23.913,
+          "delta_F0_hz": -0.0508,
+          "delta_rms_dB": -0.0168,
+          "delta_F1_hz": -58.2,
+          "delta_F2_hz": 77.6,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        }
+      },
+      "checks": {
+        "base": true,
+        "unchanged_onset": true,
+        "quality": true,
+        "spectrum_only": true,
+        "time_only": true,
+        "joint": true,
+        "gain_invariant": true,
+        "reject_negatives": true
+      },
+      "eligible": true
+    },
+    "ta": {
+      "codes": [
+        "U+175FF",
+        "U+17054"
+      ],
+      "readings": [
+        [
+          "ta1",
+          "ta1"
+        ],
+        [
+          "tạ1",
+          "taq1"
+        ]
+      ],
+      "control": "es:t'a",
+      "bounds": {
+        "first_sample": 1911,
+        "last_sample": 7975,
+        "cut_sample": 6883,
+        "gain": 1.0603499358322988,
+        "taper_samples": 265
+      },
+      "records": {
+        "A": {
+          "sha256": "0a207f06cb1fba198701392f7ea1295ce6c7872f45015e162ab9279bd3e3629a",
+          "metrics": {
+            "samples": 9776,
+            "ms": 443,
+            "voiced": 56,
+            "start_hz": 134.99,
+            "end_hz": 134.98,
+            "mid_F1_hz": 804.6,
+            "mid_F2_hz": 1393.7,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.677155
+          },
+          "gate": [],
+          "centers": [
+            4337,
+            4943,
+            5549
+          ],
+          "median_F0_hz": 135.0092,
+          "local_F0_hz": [
+            135.0618,
+            134.8545,
+            135.0435
+          ],
+          "span_ms": 275.0,
+          "rms_dbfs": -13.8536,
+          "H1_H2_dB": {
+            "40": [
+              -3.8659,
+              -3.9733,
+              -4.1658
+            ],
+            "50": [
+              -3.8737,
+              -3.966,
+              -4.1538
+            ],
+            "60": [
+              -3.873,
+              -3.9711,
+              -4.1487
+            ]
+          },
+          "median_dB": {
+            "40": -3.9733,
+            "50": -3.966,
+            "60": -3.9711
+          },
+          "file": "audio/library/0a207f06cb1fba198701392f7ea1295ce6c7872f45015e162ab9279bd3e3629a.wav"
+        },
+        "B": {
+          "sha256": "d1ed116a2354cb925bf3c733a5f26bf0eebb2eb27ba2ac9441d2d5a38cf21aa5",
+          "metrics": {
+            "samples": 9776,
+            "ms": 443,
+            "voiced": 56,
+            "start_hz": 134.99,
+            "end_hz": 134.98,
+            "mid_F1_hz": 817.5,
+            "mid_F2_hz": 1399.2,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.666809
+          },
+          "gate": [],
+          "centers": [
+            4337,
+            4943,
+            5549
+          ],
+          "median_F0_hz": 135.0099,
+          "local_F0_hz": [
+            135.0635,
+            134.8566,
+            135.0452
+          ],
+          "span_ms": 275.0,
+          "rms_dbfs": -13.8441,
+          "H1_H2_dB": {
+            "40": [
+              -9.8225,
+              -9.9675,
+              -10.1851
+            ],
+            "50": [
+              -9.8165,
+              -9.9657,
+              -10.1357
+            ],
+            "60": [
+              -9.7346,
+              -9.9682,
+              -10.1425
+            ]
+          },
+          "median_dB": {
+            "40": -9.9675,
+            "50": -9.9657,
+            "60": -9.9682
+          },
+          "file": "audio/tense/ta-B.wav"
+        },
+        "C": {
+          "sha256": "089fdb34e00b187c711e110ff3b708dabf3c86c5ff9590f58aa0298b73e8d3c1",
+          "metrics": {
+            "samples": 8684,
+            "ms": 394,
+            "voiced": 46,
+            "start_hz": 135.02,
+            "end_hz": 135.08,
+            "mid_F1_hz": 803.3,
+            "mid_F2_hz": 1393.7,
+            "mid_pairs": 10,
+            "VOT_ms": null,
+            "peak": 0.677155
+          },
+          "gate": [],
+          "centers": [
+            4337,
+            4943,
+            5549
+          ],
+          "median_F0_hz": 135.0473,
+          "local_F0_hz": [
+            135.0614,
+            134.8525,
+            135.053
+          ],
+          "span_ms": 225.0,
+          "rms_dbfs": -13.8536,
+          "H1_H2_dB": {
+            "40": [
+              -3.866,
+              -3.9733,
+              -4.1658
+            ],
+            "50": [
+              -3.8737,
+              -3.966,
+              -4.1538
+            ],
+            "60": [
+              -3.873,
+              -3.9711,
+              -4.1486
+            ]
+          },
+          "median_dB": {
+            "40": -3.9733,
+            "50": -3.966,
+            "60": -3.9711
+          },
+          "file": "audio/tense/ta-C.wav"
+        },
+        "D": {
+          "sha256": "d3b5704a3635b02081acddf96665d6eba39aa6609954f43e16896e1c98571791",
+          "metrics": {
+            "samples": 8684,
+            "ms": 394,
+            "voiced": 46,
+            "start_hz": 135.02,
+            "end_hz": 135.08,
+            "mid_F1_hz": 820.4,
+            "mid_F2_hz": 1399.2,
+            "mid_pairs": 10,
+            "VOT_ms": null,
+            "peak": 0.666809
+          },
+          "gate": [],
+          "centers": [
+            4337,
+            4943,
+            5549
+          ],
+          "median_F0_hz": 135.0482,
+          "local_F0_hz": [
+            135.063,
+            134.8546,
+            135.0547
+          ],
+          "span_ms": 225.0,
+          "rms_dbfs": -13.8441,
+          "H1_H2_dB": {
+            "40": [
+              -9.8225,
+              -9.9674,
+              -10.1851
+            ],
+            "50": [
+              -9.8165,
+              -9.9657,
+              -10.1356
+            ],
+            "60": [
+              -9.7346,
+              -9.9681,
+              -10.1424
+            ]
+          },
+          "median_dB": {
+            "40": -9.9674,
+            "50": -9.9657,
+            "60": -9.9681
+          },
+          "file": "audio/tense/ta-D.wav"
+        },
+        "gain_only": {
+          "sha256": "5839c2aa569ac880d5af1724e6cf208287ac6168b4c64a6d2e54ed5c92f2534e",
+          "metrics": {
+            "samples": 9776,
+            "ms": 443,
+            "voiced": 56,
+            "start_hz": 134.99,
+            "end_hz": 134.98,
+            "mid_F1_hz": 804.6,
+            "mid_F2_hz": 1393.7,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.339386
+          },
+          "gate": [],
+          "centers": [
+            4337,
+            4943,
+            5549
+          ],
+          "median_F0_hz": 135.0092,
+          "local_F0_hz": [
+            135.0618,
+            134.8545,
+            135.0435
+          ],
+          "span_ms": 275.0,
+          "rms_dbfs": -19.8536,
+          "H1_H2_dB": {
+            "40": [
+              -3.8654,
+              -3.9728,
+              -4.1654
+            ],
+            "50": [
+              -3.8732,
+              -3.9655,
+              -4.1536
+            ],
+            "60": [
+              -3.8725,
+              -3.9707,
+              -4.1485
+            ]
+          },
+          "median_dB": {
+            "40": -3.9728,
+            "50": -3.9655,
+            "60": -3.9707
+          }
+        }
+      },
+      "comparisons": {
+        "A": {
+          "drop_dB": {
+            "40": 0.0,
+            "50": 0.0,
+            "60": 0.0
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "B": {
+          "drop_dB": {
+            "40": 5.9942,
+            "50": 5.9997,
+            "60": 5.9971
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0007,
+          "delta_rms_dB": 0.0095,
+          "delta_F1_hz": 12.9,
+          "delta_F2_hz": 5.5,
+          "spectral": true,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "C": {
+          "drop_dB": {
+            "40": 0.0,
+            "50": 0.0,
+            "60": 0.0
+          },
+          "shortening_pct": 18.182,
+          "delta_F0_hz": 0.0381,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": -1.3,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": true,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "D": {
+          "drop_dB": {
+            "40": 5.9941,
+            "50": 5.9997,
+            "60": 5.997
+          },
+          "shortening_pct": 18.182,
+          "delta_F0_hz": 0.039,
+          "delta_rms_dB": 0.0095,
+          "delta_F1_hz": 15.8,
+          "delta_F2_hz": 5.5,
+          "spectral": true,
+          "duration": true,
+          "joint": true,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "gain_only": {
+          "drop_dB": {
+            "40": -0.0005,
+            "50": -0.0005,
+            "60": -0.0004
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": -6.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": false
+        },
+        "reverse": {
+          "drop_dB": {
+            "40": -5.9941,
+            "50": -5.9997,
+            "60": -5.997
+          },
+          "shortening_pct": -22.222,
+          "delta_F0_hz": -0.039,
+          "delta_rms_dB": -0.0095,
+          "delta_F1_hz": -15.8,
+          "delta_F2_hz": -5.5,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        }
+      },
+      "checks": {
+        "base": true,
+        "unchanged_onset": true,
+        "quality": true,
+        "spectrum_only": true,
+        "time_only": true,
+        "joint": true,
+        "gain_invariant": true,
+        "reject_negatives": true
+      },
+      "eligible": true
+    },
+    "lu": {
+      "codes": [
+        "U+174BF",
+        "U+171F2"
+      ],
+      "readings": [
+        [
+          "lu1",
+          "lu1"
+        ],
+        [
+          "lụ1",
+          "luq1"
+        ]
+      ],
+      "control": "es:l'u",
+      "bounds": {
+        "first_sample": 1277,
+        "last_sample": 9546,
+        "cut_sample": 8058,
+        "gain": 1.3456178631113191,
+        "taper_samples": 265
+      },
+      "records": {
+        "A": {
+          "sha256": "fa3cd18a30405efdde0c384dd3558429e46f33287823dc5e1ba473851f08189f",
+          "metrics": {
+            "samples": 11705,
+            "ms": 531,
+            "voiced": 76,
+            "start_hz": 134.98,
+            "end_hz": 135.03,
+            "mid_F1_hz": 361.5,
+            "mid_F2_hz": 765.7,
+            "mid_pairs": 16,
+            "VOT_ms": null,
+            "peak": 0.708038
+          },
+          "gate": [],
+          "centers": [
+            4585,
+            5411,
+            6238
+          ],
+          "median_F0_hz": 134.9752,
+          "local_F0_hz": [
+            135.0341,
+            134.9152,
+            134.8653
+          ],
+          "span_ms": 375.0,
+          "rms_dbfs": -13.2064,
+          "H1_H2_dB": {
+            "40": [
+              -10.824,
+              -11.3183,
+              -11.4201
+            ],
+            "50": [
+              -10.761,
+              -11.2582,
+              -11.4033
+            ],
+            "60": [
+              -10.7504,
+              -11.2598,
+              -11.4066
+            ]
+          },
+          "median_dB": {
+            "40": -11.3183,
+            "50": -11.2582,
+            "60": -11.2598
+          },
+          "file": "audio/library/fa3cd18a30405efdde0c384dd3558429e46f33287823dc5e1ba473851f08189f.wav"
+        },
+        "B": {
+          "sha256": "efa56496f47a252613d9927c4e2711e15223c924a50c88b3e0c415da2b4e38ef",
+          "metrics": {
+            "samples": 11705,
+            "ms": 531,
+            "voiced": 76,
+            "start_hz": 134.98,
+            "end_hz": 135.03,
+            "mid_F1_hz": 329.9,
+            "mid_F2_hz": 732.5,
+            "mid_pairs": 16,
+            "VOT_ms": null,
+            "peak": 0.707794
+          },
+          "gate": [],
+          "centers": [
+            4585,
+            5411,
+            6238
+          ],
+          "median_F0_hz": 134.9752,
+          "local_F0_hz": [
+            135.0363,
+            134.9158,
+            134.8649
+          ],
+          "span_ms": 375.0,
+          "rms_dbfs": -13.346,
+          "H1_H2_dB": {
+            "40": [
+              -16.8701,
+              -17.3535,
+              -17.4358
+            ],
+            "50": [
+              -16.7417,
+              -17.2388,
+              -17.4018
+            ],
+            "60": [
+              -16.7333,
+              -17.2502,
+              -17.4006
+            ]
+          },
+          "median_dB": {
+            "40": -17.3535,
+            "50": -17.2388,
+            "60": -17.2502
+          },
+          "file": "audio/tense/lu-B.wav"
+        },
+        "C": {
+          "sha256": "2259660ffa375d66ee214350e650402de4df8711c5a985f25580bf8a9675df55",
+          "metrics": {
+            "samples": 10217,
+            "ms": 463,
+            "voiced": 63,
+            "start_hz": 135.0,
+            "end_hz": 135.0,
+            "mid_F1_hz": 362.3,
+            "mid_F2_hz": 803.8,
+            "mid_pairs": 15,
+            "VOT_ms": null,
+            "peak": 0.708038
+          },
+          "gate": [],
+          "centers": [
+            4585,
+            5411,
+            6238
+          ],
+          "median_F0_hz": 134.991,
+          "local_F0_hz": [
+            135.0132,
+            134.952,
+            134.8916
+          ],
+          "span_ms": 310.0,
+          "rms_dbfs": -13.2064,
+          "H1_H2_dB": {
+            "40": [
+              -10.8241,
+              -11.3182,
+              -11.4201
+            ],
+            "50": [
+              -10.7611,
+              -11.2583,
+              -11.4034
+            ],
+            "60": [
+              -10.7505,
+              -11.2603,
+              -11.4069
+            ]
+          },
+          "median_dB": {
+            "40": -11.3182,
+            "50": -11.2583,
+            "60": -11.2603
+          },
+          "file": "audio/tense/lu-C.wav"
+        },
+        "D": {
+          "sha256": "ee02b5574cbc7d1bb67936b7c798987ea726bcbdeaecb29a3c06ac4c643aca14",
+          "metrics": {
+            "samples": 10217,
+            "ms": 463,
+            "voiced": 63,
+            "start_hz": 135.0,
+            "end_hz": 134.95,
+            "mid_F1_hz": 360.5,
+            "mid_F2_hz": 767.8,
+            "mid_pairs": 15,
+            "VOT_ms": null,
+            "peak": 0.707794
+          },
+          "gate": [],
+          "centers": [
+            4585,
+            5411,
+            6238
+          ],
+          "median_F0_hz": 134.9751,
+          "local_F0_hz": [
+            135.0162,
+            134.9527,
+            134.8908
+          ],
+          "span_ms": 310.0,
+          "rms_dbfs": -13.346,
+          "H1_H2_dB": {
+            "40": [
+              -16.8703,
+              -17.3533,
+              -17.4357
+            ],
+            "50": [
+              -16.7419,
+              -17.2389,
+              -17.4019
+            ],
+            "60": [
+              -16.7333,
+              -17.2508,
+              -17.401
+            ]
+          },
+          "median_dB": {
+            "40": -17.3533,
+            "50": -17.2389,
+            "60": -17.2508
+          },
+          "file": "audio/tense/lu-D.wav"
+        },
+        "gain_only": {
+          "sha256": "10ef0879fbc905ab6da68307d04133d526d73658ba3724828fa8e4f96f72eb7f",
+          "metrics": {
+            "samples": 11705,
+            "ms": 531,
+            "voiced": 76,
+            "start_hz": 134.98,
+            "end_hz": 135.03,
+            "mid_F1_hz": 361.5,
+            "mid_F2_hz": 765.7,
+            "mid_pairs": 16,
+            "VOT_ms": null,
+            "peak": 0.354858
+          },
+          "gate": [],
+          "centers": [
+            4585,
+            5411,
+            6238
+          ],
+          "median_F0_hz": 134.9753,
+          "local_F0_hz": [
+            135.0341,
+            134.9152,
+            134.8653
+          ],
+          "span_ms": 375.0,
+          "rms_dbfs": -19.2064,
+          "H1_H2_dB": {
+            "40": [
+              -10.8239,
+              -11.3182,
+              -11.4201
+            ],
+            "50": [
+              -10.7609,
+              -11.2581,
+              -11.4032
+            ],
+            "60": [
+              -10.7504,
+              -11.2597,
+              -11.4066
+            ]
+          },
+          "median_dB": {
+            "40": -11.3182,
+            "50": -11.2581,
+            "60": -11.2597
+          }
+        }
+      },
+      "comparisons": {
+        "A": {
+          "drop_dB": {
+            "40": 0.0,
+            "50": 0.0,
+            "60": 0.0
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "B": {
+          "drop_dB": {
+            "40": 6.0352,
+            "50": 5.9806,
+            "60": 5.9904
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": -0.1396,
+          "delta_F1_hz": -31.6,
+          "delta_F2_hz": -33.2,
+          "spectral": true,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "C": {
+          "drop_dB": {
+            "40": -0.0001,
+            "50": 0.0001,
+            "60": 0.0005
+          },
+          "shortening_pct": 17.333,
+          "delta_F0_hz": 0.0158,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 0.8,
+          "delta_F2_hz": 38.1,
+          "spectral": false,
+          "duration": true,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "D": {
+          "drop_dB": {
+            "40": 6.035,
+            "50": 5.9807,
+            "60": 5.991
+          },
+          "shortening_pct": 17.333,
+          "delta_F0_hz": -0.0001,
+          "delta_rms_dB": -0.1396,
+          "delta_F1_hz": -1.0,
+          "delta_F2_hz": 2.1,
+          "spectral": true,
+          "duration": true,
+          "joint": true,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "gain_only": {
+          "drop_dB": {
+            "40": -0.0001,
+            "50": -0.0001,
+            "60": -0.0001
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0001,
+          "delta_rms_dB": -6.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": false
+        },
+        "reverse": {
+          "drop_dB": {
+            "40": -6.035,
+            "50": -5.9807,
+            "60": -5.991
+          },
+          "shortening_pct": -20.968,
+          "delta_F0_hz": 0.0001,
+          "delta_rms_dB": 0.1396,
+          "delta_F1_hz": 1.0,
+          "delta_F2_hz": -2.1,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        }
+      },
+      "checks": {
+        "base": true,
+        "unchanged_onset": true,
+        "quality": true,
+        "spectrum_only": true,
+        "time_only": true,
+        "joint": true,
+        "gain_invariant": true,
+        "reject_negatives": true
+      },
+      "eligible": true
+    },
+    "la": {
+      "codes": [
+        "U+171B4",
+        "U+17045"
+      ],
+      "readings": [
+        [
+          "la1",
+          "la1"
+        ],
+        [
+          "lạ1",
+          "laq1"
+        ]
+      ],
+      "control": "es:l'a",
+      "bounds": {
+        "first_sample": 1163,
+        "last_sample": 9322,
+        "cut_sample": 7853,
+        "gain": 1.0796350465965585,
+        "taper_samples": 265
+      },
+      "records": {
+        "A": {
+          "sha256": "9877be5b0f08199f7831847b4406e9daae52cc28a1ea3cf0a67e135edf4e6655",
+          "metrics": {
+            "samples": 11257,
+            "ms": 511,
+            "voiced": 75,
+            "start_hz": 135.04,
+            "end_hz": 135.15,
+            "mid_F1_hz": 779.7,
+            "mid_F2_hz": 1402.0,
+            "mid_pairs": 15,
+            "VOT_ms": null,
+            "peak": 0.755157
+          },
+          "gate": [],
+          "centers": [
+            4427,
+            5243,
+            6058
+          ],
+          "median_F0_hz": 134.9904,
+          "local_F0_hz": [
+            134.8973,
+            134.796,
+            135.0954
+          ],
+          "span_ms": 370.0,
+          "rms_dbfs": -12.0798,
+          "H1_H2_dB": {
+            "40": [
+              -3.4953,
+              -3.7357,
+              -3.8081
+            ],
+            "50": [
+              -3.4948,
+              -3.7153,
+              -3.808
+            ],
+            "60": [
+              -3.5119,
+              -3.7063,
+              -3.8077
+            ]
+          },
+          "median_dB": {
+            "40": -3.7357,
+            "50": -3.7153,
+            "60": -3.7063
+          },
+          "file": "audio/library/9877be5b0f08199f7831847b4406e9daae52cc28a1ea3cf0a67e135edf4e6655.wav"
+        },
+        "B": {
+          "sha256": "13ec8438efd5a94763fce2206737846270591dd5a3f57f775afbd12015ad01be",
+          "metrics": {
+            "samples": 11257,
+            "ms": 511,
+            "voiced": 75,
+            "start_hz": 135.04,
+            "end_hz": 135.15,
+            "mid_F1_hz": 789.0,
+            "mid_F2_hz": 1406.4,
+            "mid_pairs": 15,
+            "VOT_ms": null,
+            "peak": 0.764557
+          },
+          "gate": [],
+          "centers": [
+            4427,
+            5243,
+            6058
+          ],
+          "median_F0_hz": 134.9903,
+          "local_F0_hz": [
+            134.8973,
+            134.7957,
+            135.0957
+          ],
+          "span_ms": 370.0,
+          "rms_dbfs": -11.9328,
+          "H1_H2_dB": {
+            "40": [
+              -9.5116,
+              -9.7503,
+              -9.8072
+            ],
+            "50": [
+              -9.4757,
+              -9.7025,
+              -9.779
+            ],
+            "60": [
+              -9.4814,
+              -9.7017,
+              -9.7915
+            ]
+          },
+          "median_dB": {
+            "40": -9.7503,
+            "50": -9.7025,
+            "60": -9.7017
+          },
+          "file": "audio/tense/la-B.wav"
+        },
+        "C": {
+          "sha256": "2eded33ababf9afe7b38f5a0a25e1fbb9963b461f87a3cd5b3499267fc7a31f0",
+          "metrics": {
+            "samples": 9788,
+            "ms": 444,
+            "voiced": 61,
+            "start_hz": 135.05,
+            "end_hz": 135.0,
+            "mid_F1_hz": 783.4,
+            "mid_F2_hz": 1397.5,
+            "mid_pairs": 13,
+            "VOT_ms": null,
+            "peak": 0.755157
+          },
+          "gate": [],
+          "centers": [
+            4427,
+            5243,
+            6058
+          ],
+          "median_F0_hz": 134.9971,
+          "local_F0_hz": [
+            134.8624,
+            134.8321,
+            135.3002
+          ],
+          "span_ms": 300.0,
+          "rms_dbfs": -12.0798,
+          "H1_H2_dB": {
+            "40": [
+              -3.4954,
+              -3.7358,
+              -3.8086
+            ],
+            "50": [
+              -3.4948,
+              -3.7155,
+              -3.8067
+            ],
+            "60": [
+              -3.5117,
+              -3.7068,
+              -3.8054
+            ]
+          },
+          "median_dB": {
+            "40": -3.7358,
+            "50": -3.7155,
+            "60": -3.7068
+          },
+          "file": "audio/tense/la-C.wav"
+        },
+        "D": {
+          "sha256": "a5d6eedc9eeb0971c6b97cc4939b7b507d0993b0c6809f50fd4d8a12214c7605",
+          "metrics": {
+            "samples": 9788,
+            "ms": 444,
+            "voiced": 61,
+            "start_hz": 135.05,
+            "end_hz": 135.0,
+            "mid_F1_hz": 792.7,
+            "mid_F2_hz": 1402.3,
+            "mid_pairs": 13,
+            "VOT_ms": null,
+            "peak": 0.764557
+          },
+          "gate": [],
+          "centers": [
+            4427,
+            5243,
+            6058
+          ],
+          "median_F0_hz": 134.9971,
+          "local_F0_hz": [
+            134.8622,
+            134.8318,
+            135.3012
+          ],
+          "span_ms": 300.0,
+          "rms_dbfs": -11.9328,
+          "H1_H2_dB": {
+            "40": [
+              -9.5117,
+              -9.7504,
+              -9.8074
+            ],
+            "50": [
+              -9.4758,
+              -9.7026,
+              -9.777
+            ],
+            "60": [
+              -9.4813,
+              -9.7021,
+              -9.7889
+            ]
+          },
+          "median_dB": {
+            "40": -9.7504,
+            "50": -9.7026,
+            "60": -9.7021
+          },
+          "file": "audio/tense/la-D.wav"
+        },
+        "gain_only": {
+          "sha256": "6ca95ad100caabbb3e5701705219bfc564c0802f4fefab6195de3c386c64da4c",
+          "metrics": {
+            "samples": 11257,
+            "ms": 511,
+            "voiced": 75,
+            "start_hz": 135.04,
+            "end_hz": 135.15,
+            "mid_F1_hz": 779.7,
+            "mid_F2_hz": 1402.0,
+            "mid_pairs": 15,
+            "VOT_ms": null,
+            "peak": 0.378479
+          },
+          "gate": [],
+          "centers": [
+            4427,
+            5243,
+            6058
+          ],
+          "median_F0_hz": 134.9904,
+          "local_F0_hz": [
+            134.8973,
+            134.796,
+            135.0954
+          ],
+          "span_ms": 370.0,
+          "rms_dbfs": -18.0799,
+          "H1_H2_dB": {
+            "40": [
+              -3.495,
+              -3.7359,
+              -3.808
+            ],
+            "50": [
+              -3.4945,
+              -3.7155,
+              -3.808
+            ],
+            "60": [
+              -3.5116,
+              -3.7065,
+              -3.8076
+            ]
+          },
+          "median_dB": {
+            "40": -3.7359,
+            "50": -3.7155,
+            "60": -3.7065
+          }
+        }
+      },
+      "comparisons": {
+        "A": {
+          "drop_dB": {
+            "40": 0.0,
+            "50": 0.0,
+            "60": 0.0
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "B": {
+          "drop_dB": {
+            "40": 6.0146,
+            "50": 5.9872,
+            "60": 5.9954
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": -0.0001,
+          "delta_rms_dB": 0.147,
+          "delta_F1_hz": 9.3,
+          "delta_F2_hz": 4.4,
+          "spectral": true,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": true,
+          "matched": true
+        },
+        "C": {
+          "drop_dB": {
+            "40": 0.0001,
+            "50": 0.0002,
+            "60": 0.0005
+          },
+          "shortening_pct": 18.919,
+          "delta_F0_hz": 0.0067,
+          "delta_rms_dB": 0.0,
+          "delta_F1_hz": 3.7,
+          "delta_F2_hz": -4.5,
+          "spectral": false,
+          "duration": true,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "D": {
+          "drop_dB": {
+            "40": 6.0147,
+            "50": 5.9873,
+            "60": 5.9958
+          },
+          "shortening_pct": 18.919,
+          "delta_F0_hz": 0.0067,
+          "delta_rms_dB": 0.147,
+          "delta_F1_hz": 13.0,
+          "delta_F2_hz": 0.3,
+          "spectral": true,
+          "duration": true,
+          "joint": true,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        },
+        "gain_only": {
+          "drop_dB": {
+            "40": 0.0002,
+            "50": 0.0002,
+            "60": 0.0002
+          },
+          "shortening_pct": 0.0,
+          "delta_F0_hz": 0.0,
+          "delta_rms_dB": -6.0001,
+          "delta_F1_hz": 0.0,
+          "delta_F2_hz": 0.0,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": true,
+          "duration_unchanged": true,
+          "matched": false
+        },
+        "reverse": {
+          "drop_dB": {
+            "40": -6.0147,
+            "50": -5.9873,
+            "60": -5.9958
+          },
+          "shortening_pct": -23.333,
+          "delta_F0_hz": -0.0067,
+          "delta_rms_dB": -0.147,
+          "delta_F1_hz": -13.0,
+          "delta_F2_hz": -0.3,
+          "spectral": false,
+          "duration": false,
+          "joint": false,
+          "spectrum_unchanged": false,
+          "duration_unchanged": false,
+          "matched": true
+        }
+      },
+      "checks": {
+        "base": true,
+        "unchanged_onset": true,
+        "quality": true,
+        "spectrum_only": true,
+        "time_only": true,
+        "joint": true,
+        "gain_invariant": true,
+        "reject_negatives": true
+      },
+      "eligible": true
+    }
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "parameters": {
+    "eSpeak_NG": "1.52.0",
+    "seed": 1729,
+    "speed": 108,
+    "pitch_parameter": 53,
+    "target_Hz": 135,
+    "sampling_Hz": 22050,
+    "filter": "Butterworth order 2, 68–7800 Hz, causal",
+    "trim": 0.002,
+    "pad": [
+      1000,
+      1700
+    ],
+    "praat": "6.1.38",
+    "python": "3.12.13",
+    "os": "Windows",
+    "dependencies": {
+      "espeakng-loader": "0.2.4",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "praat-parselmouth": "0.4.7"
+    },
+    "source_sha256": {
+      "scripts/segments.py": "8f6c77bbf9c4425082ea5e1a7fd55594ca883374b007a47a7851a61a67c36082",
+      "scripts/phonemes.py": "f4ba3477a333b46d6bc26b96f71734830e412519221cefd175681fa55e545c58",
+      "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+      "synthesis/engine.py": "a8a5186e79ac8877eff32ab4d93b9e63fd758464f4da9864ab1ca2bd995a71ca",
+      "docs/segment-plan.md": "b9e2961d065717aa7f67fa00dbb0806221211f5b2e6288c92d29437f975142ea",
+      "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f"
+    }
+  },
+  "voices": {
+    "en": {
+      "eligible": true,
+      "cases": {
+        "e": {
+          "pair": {
+            "ld": {
+              "voice": "en",
+              "ph": "ld'e",
+              "target": "lde",
+              "ipa": "ldˈe",
+              "issues": [],
+              "sha256": "171fed12d16503adaa809b3229559ed609c14ce211f16bf2f8f5c8a9b057caeb",
+              "metrics": {
+                "samples": 13363,
+                "ms": 606,
+                "voiced": 90,
+                "start_hz": 134.71,
+                "end_hz": 135.11,
+                "mid_F1_hz": 447.3,
+                "mid_F2_hz": 1971.9,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.737976
+              },
+              "score": 59.0225,
+              "location_ms": 75.828
+            },
+            "l": {
+              "voice": "en",
+              "ph": "l'e",
+              "target": "le",
+              "ipa": "lˈe",
+              "issues": [],
+              "sha256": "0bd0121af5651575ed20a08e7f4f408703c9e0f795d0caa56465e9fe9cc194db",
+              "metrics": {
+                "samples": 13371,
+                "ms": 606,
+                "voiced": 94,
+                "start_hz": 134.95,
+                "end_hz": 134.88,
+                "mid_F1_hz": 446.9,
+                "mid_F2_hz": 1972.5,
+                "mid_pairs": 22,
+                "VOT_ms": null,
+                "peak": 0.733398
+              },
+              "score": -0.8786,
+              "location_ms": 137.687
+            }
+          },
+          "delta": 59.9011,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        },
+        "a": {
+          "pair": {
+            "ld": {
+              "voice": "en",
+              "ph": "ld'a",
+              "target": "lda",
+              "ipa": "ldˈa",
+              "issues": [],
+              "sha256": "e409f0a95f0a514c9d03386c142db02497a6906c4e64d17905848569434b4494",
+              "metrics": {
+                "samples": 12910,
+                "ms": 585,
+                "voiced": 83,
+                "start_hz": 134.88,
+                "end_hz": 135.06,
+                "mid_F1_hz": 819.9,
+                "mid_F2_hz": 1291.5,
+                "mid_pairs": 19,
+                "VOT_ms": null,
+                "peak": 0.693268
+              },
+              "score": 53.9097,
+              "location_ms": 75.828
+            },
+            "l": {
+              "voice": "en",
+              "ph": "l'a",
+              "target": "la",
+              "ipa": "lˈa",
+              "issues": [],
+              "sha256": "6b82d6bddaf4603fac6b3df94d7f6761b833bf6e97445123bb905ed1a2763d11",
+              "metrics": {
+                "samples": 12864,
+                "ms": 583,
+                "voiced": 87,
+                "start_hz": 134.98,
+                "end_hz": 134.99,
+                "mid_F1_hz": 804.8,
+                "mid_F2_hz": 1290.6,
+                "mid_pairs": 19,
+                "VOT_ms": null,
+                "peak": 0.633057
+              },
+              "score": -1.5472,
+              "location_ms": 188.571
+            }
+          },
+          "delta": 55.4569,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        },
+        "u": {
+          "pair": {
+            "ld": {
+              "voice": "en",
+              "ph": "ld'u",
+              "target": "ldu",
+              "ipa": "ldˈu",
+              "issues": [],
+              "sha256": "c2c384502c7407cd8c3e00bdca73505764a1c9b4a643deda7f25cc3242cd099f",
+              "metrics": {
+                "samples": 13364,
+                "ms": 606,
+                "voiced": 90,
+                "start_hz": 134.83,
+                "end_hz": 135.02,
+                "mid_F1_hz": 356.6,
+                "mid_F2_hz": 803.8,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.655396
+              },
+              "score": 57.1614,
+              "location_ms": 75.828
+            },
+            "l": {
+              "voice": "en",
+              "ph": "l'u",
+              "target": "lu",
+              "ipa": "lˈu",
+              "issues": [],
+              "sha256": "95e75f71493669969ba28f1d4fead43b0d1895551be8ed7f5269e230b5da2b28",
+              "metrics": {
+                "samples": 13575,
+                "ms": 616,
+                "voiced": 95,
+                "start_hz": 134.98,
+                "end_hz": 135.02,
+                "mid_F1_hz": 354.7,
+                "mid_F2_hz": 867.9,
+                "mid_pairs": 19,
+                "VOT_ms": null,
+                "peak": 0.708099
+              },
+              "score": 0.3801,
+              "location_ms": 195.556
+            }
+          },
+          "delta": 56.7813,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        }
+      }
+    },
+    "de": {
+      "eligible": true,
+      "cases": {
+        "e": {
+          "pair": {
+            "ld": {
+              "voice": "de",
+              "ph": "ld'e",
+              "target": "lde",
+              "ipa": "ldˈe",
+              "issues": [],
+              "sha256": "2807daec1eca4f4793bb74629be0471d3df6d647ac01a4cec20dbd9eb13e1fbb",
+              "metrics": {
+                "samples": 13143,
+                "ms": 596,
+                "voiced": 87,
+                "start_hz": 135.05,
+                "end_hz": 134.97,
+                "mid_F1_hz": 448.3,
+                "mid_F2_hz": 1971.1,
+                "mid_pairs": 19,
+                "VOT_ms": null,
+                "peak": 0.75238
+              },
+              "score": 53.323,
+              "location_ms": 75.828
+            },
+            "l": {
+              "voice": "de",
+              "ph": "l'e",
+              "target": "le",
+              "ipa": "lˈe",
+              "issues": [],
+              "sha256": "cba45a33f06ebe61f297f7c06054e5ea6d95038c40b3f3751ad3017eb0dfbdf7",
+              "metrics": {
+                "samples": 13131,
+                "ms": 596,
+                "voiced": 90,
+                "start_hz": 134.91,
+                "end_hz": 135.02,
+                "mid_F1_hz": 446.6,
+                "mid_F2_hz": 1970.8,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.731506
+              },
+              "score": -0.7344,
+              "location_ms": 129.705
+            }
+          },
+          "delta": 54.0574,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        },
+        "a": {
+          "pair": {
+            "ld": {
+              "voice": "de",
+              "ph": "ld'a",
+              "target": "lda",
+              "ipa": "ldˈa",
+              "issues": [],
+              "sha256": "821f8d5e067a171b09892e1002cbe0f56f3ea63a442279f7d178926159d8ba7f",
+              "metrics": {
+                "samples": 10250,
+                "ms": 465,
+                "voiced": 61,
+                "start_hz": 134.82,
+                "end_hz": 135.08,
+                "mid_F1_hz": 792.8,
+                "mid_F2_hz": 1337.5,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.771637
+              },
+              "score": 53.9923,
+              "location_ms": 75.828
+            },
+            "l": {
+              "voice": "de",
+              "ph": "l'a",
+              "target": "la",
+              "ipa": "lˈa",
+              "issues": [],
+              "sha256": "0b978ee8fe6612939909738a2e09b0bcd84aab9c7da5906cb1f92edacc6dd961",
+              "metrics": {
+                "samples": 10470,
+                "ms": 475,
+                "voiced": 66,
+                "start_hz": 135.08,
+                "end_hz": 134.94,
+                "mid_F1_hz": 700.5,
+                "mid_F2_hz": 1313.7,
+                "mid_pairs": 14,
+                "VOT_ms": null,
+                "peak": 0.702423
+              },
+              "score": -0.9594,
+              "location_ms": 158.639
+            }
+          },
+          "delta": 54.9517,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        },
+        "u": {
+          "pair": {
+            "ld": {
+              "voice": "de",
+              "ph": "ld'u",
+              "target": "ldu",
+              "ipa": "ldˈu",
+              "issues": [],
+              "sha256": "d3783e219eb817bcd14ddf9b3daa8691c79d198b70bcbd323d0f0de098862bcb",
+              "metrics": {
+                "samples": 13130,
+                "ms": 595,
+                "voiced": 87,
+                "start_hz": 134.95,
+                "end_hz": 134.95,
+                "mid_F1_hz": 356.2,
+                "mid_F2_hz": 791.2,
+                "mid_pairs": 19,
+                "VOT_ms": null,
+                "peak": 0.667755
+              },
+              "score": 53.9627,
+              "location_ms": 75.828
+            },
+            "l": {
+              "voice": "de",
+              "ph": "l'u",
+              "target": "lu",
+              "ipa": "lˈu",
+              "issues": [],
+              "sha256": "60aa962fbdbebb4d215dd14d87361508e08002acc89c17df8998012288f04609",
+              "metrics": {
+                "samples": 13324,
+                "ms": 604,
+                "voiced": 92,
+                "start_hz": 134.97,
+                "end_hz": 135.03,
+                "mid_F1_hz": 354.7,
+                "mid_F2_hz": 876.1,
+                "mid_pairs": 20,
+                "VOT_ms": null,
+                "peak": 0.692078
+              },
+              "score": 0.5126,
+              "location_ms": 195.556
+            }
+          },
+          "delta": 53.4501,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        }
+      }
+    },
+    "pl": {
+      "eligible": true,
+      "cases": {
+        "e": {
+          "pair": {
+            "ld": {
+              "voice": "pl",
+              "ph": "ld'e",
+              "target": "lde",
+              "ipa": "ldˈe",
+              "issues": [],
+              "sha256": "2dfad0afb5b8c98bfef3ed93cc51090e110a4c312b43d1bb9ec66440fdfc79cb",
+              "metrics": {
+                "samples": 11266,
+                "ms": 511,
+                "voiced": 68,
+                "start_hz": 134.7,
+                "end_hz": 135.05,
+                "mid_F1_hz": 447.5,
+                "mid_F2_hz": 1971.5,
+                "mid_pairs": 16,
+                "VOT_ms": null,
+                "peak": 0.778595
+              },
+              "score": 69.1731,
+              "location_ms": 68.844
+            },
+            "l": {
+              "voice": "pl",
+              "ph": "l'e",
+              "target": "le",
+              "ipa": "lˈe",
+              "issues": [],
+              "sha256": "ff888ff2c328ad58219984d6bfb24d3465f4b29e3ae9dabacafbfd796140de89",
+              "metrics": {
+                "samples": 11076,
+                "ms": 502,
+                "voiced": 73,
+                "start_hz": 135.04,
+                "end_hz": 135.04,
+                "mid_F1_hz": 447.2,
+                "mid_F2_hz": 1970.4,
+                "mid_pairs": 17,
+                "VOT_ms": null,
+                "peak": 0.772705
+              },
+              "score": 1.0554,
+              "location_ms": 195.556
+            }
+          },
+          "delta": 68.1177,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        },
+        "a": {
+          "pair": {
+            "ld": {
+              "voice": "pl",
+              "ph": "ld'a",
+              "target": "lda",
+              "ipa": "ldˈa",
+              "issues": [],
+              "sha256": "b7a75b9711651295e5e397dba3eadc5afd745c0d0f442095a3a0c71a71f7f69a",
+              "metrics": {
+                "samples": 11746,
+                "ms": 533,
+                "voiced": 75,
+                "start_hz": 134.7,
+                "end_hz": 135.15,
+                "mid_F1_hz": 824.4,
+                "mid_F2_hz": 1290.3,
+                "mid_pairs": 15,
+                "VOT_ms": null,
+                "peak": 0.671783
+              },
+              "score": 66.0973,
+              "location_ms": 67.846
+            },
+            "l": {
+              "voice": "pl",
+              "ph": "l'a",
+              "target": "la",
+              "ipa": "lˈa",
+              "issues": [],
+              "sha256": "03b3297b23283d2f8ad80bd801aa90c326ad9864c525c755a63bcca2f0ce7605",
+              "metrics": {
+                "samples": 11580,
+                "ms": 525,
+                "voiced": 76,
+                "start_hz": 134.93,
+                "end_hz": 135.06,
+                "mid_F1_hz": 813.6,
+                "mid_F2_hz": 1294.1,
+                "mid_pairs": 16,
+                "VOT_ms": null,
+                "peak": 0.645538
+              },
+              "score": 1.1187,
+              "location_ms": 195.556
+            }
+          },
+          "delta": 64.9786,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        },
+        "u": {
+          "pair": {
+            "ld": {
+              "voice": "pl",
+              "ph": "ld'u",
+              "target": "ldu",
+              "ipa": "ldˈu",
+              "issues": [],
+              "sha256": "6d02a174c44ae4eedf3b17c2fadf9a5f9e59406d16390d0359ecdc9d6da226cc",
+              "metrics": {
+                "samples": 11730,
+                "ms": 532,
+                "voiced": 74,
+                "start_hz": 134.64,
+                "end_hz": 135.08,
+                "mid_F1_hz": 363.2,
+                "mid_F2_hz": 745.7,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.660858
+              },
+              "score": 55.9351,
+              "location_ms": 75.828
+            },
+            "l": {
+              "voice": "pl",
+              "ph": "l'u",
+              "target": "lu",
+              "ipa": "lˈu",
+              "issues": [],
+              "sha256": "623858f21af5d2c3ca6d050d779714337b8bce8a8ba1c852cb5e6aeb71276059",
+              "metrics": {
+                "samples": 11563,
+                "ms": 524,
+                "voiced": 75,
+                "start_hz": 135.0,
+                "end_hz": 134.93,
+                "mid_F1_hz": 364.8,
+                "mid_F2_hz": 740.5,
+                "mid_pairs": 15,
+                "VOT_ms": null,
+                "peak": 0.617981
+              },
+              "score": 1.0399,
+              "location_ms": 195.556
+            }
+          },
+          "delta": 54.8952,
+          "passed": true,
+          "reverse_passed": false,
+          "copy_passed": false
+        }
+      }
+    }
+  },
+  "selected": "en",
+  "hashes": {
+    "docs/ld-retest.md": "1d88ebc09efbaf02ae00a07e503ae7ec57f156fb89258197cfa87c0ec4f44140",
+    "reports/recovery-probes.json": "429c2df6aec9d4a67e6fefd16b155921b1d54905bbf6a1397da3c903b9eb14bd",
+    "scripts/recovery_probes.py": "bb937ab8eae967e760893b8343b8219a6a834ab2abb9a982fb68a99097b8f0ab",
+    "scripts/ld_retest.py": "58886216ca0877a2a252965f80bc2ce4f1f40da21bb4ae4fc1246cc9a062d26b"
+  }
+}

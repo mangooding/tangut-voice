@@ -1,0 +1,853 @@
+{
+  "parameters": {
+    "eSpeak_NG": "1.52.0",
+    "seed": 1729,
+    "speed": 108,
+    "pitch_parameter": 53,
+    "target_Hz": 135,
+    "sampling_Hz": 22050,
+    "filter": "Butterworth order 2, 68–7800 Hz, causal",
+    "trim": 0.002,
+    "pad": [
+      1000,
+      1700
+    ],
+    "praat": "6.1.38",
+    "python": "3.12.13",
+    "os": "Windows",
+    "dependencies": {
+      "espeakng-loader": "0.2.4",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "praat-parselmouth": "0.4.7"
+    },
+    "source_sha256": {
+      "scripts/segments.py": "8f6c77bbf9c4425082ea5e1a7fd55594ca883374b007a47a7851a61a67c36082",
+      "scripts/phonemes.py": "f4ba3477a333b46d6bc26b96f71734830e412519221cefd175681fa55e545c58",
+      "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+      "synthesis/engine.py": "a8a5186e79ac8877eff32ab4d93b9e63fd758464f4da9864ab1ca2bd995a71ca",
+      "docs/segment-plan.md": "b9e2961d065717aa7f67fa00dbb0806221211f5b2e6288c92d29437f975142ea",
+      "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f"
+    }
+  },
+  "hashes": {
+    "docs/nasal-timing-plan.md": "c58e8b2913992d4bf6ac096ffd0e009241f86ea68b15198f5d272ace8c0b6be6",
+    "scripts/nasal.py": "1f0b25496b687c8ea4998786b906bfbc70c6cb19c6c1b772932472a7da31560d",
+    "scripts/nasal_timing.py": "0ac575f2a9471f38a7a956ebda6f21e97ea79549977926a3081fe86453f316fb",
+    "reports/nasal.json": "f91b6f9abfff3b5dcf18f0342df3aa40c425a4e19bfd1b58d12a77f9ecbdc187"
+  },
+  "pairs": {
+    "ŋ/ɡ-je": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "Nj'e",
+          "target": "ŋje",
+          "ipa": "ŋjˈe",
+          "issues": [],
+          "sha256": "160a7da70555349c6ae982bc311273892da8b4006e865ba06f627256b284c7d5",
+          "metrics": {
+            "samples": 12705,
+            "ms": 576,
+            "voiced": 86,
+            "start_hz": 135.12,
+            "end_hz": 135.04,
+            "mid_F1_hz": 495.3,
+            "mid_F2_hz": 1890.2,
+            "mid_pairs": 18,
+            "VOT_ms": null,
+            "peak": 0.815826
+          },
+          "file": "audio/nasal/160a7da70555349c6ae982bc311273892da8b4006e865ba06f627256b284c7d5.wav"
+        },
+        {
+          "voice": "es",
+          "ph": "gj'e",
+          "target": "ɡje",
+          "ipa": "ɡjˈe",
+          "issues": [],
+          "sha256": "9ccd2c26d043fad8aa3636a3ccba0cf8343f48067f741c5fe2788a2f8cbc4534",
+          "metrics": {
+            "samples": 11664,
+            "ms": 529,
+            "voiced": 76,
+            "start_hz": 135.04,
+            "end_hz": 135.07,
+            "mid_F1_hz": 496.8,
+            "mid_F2_hz": 1887.6,
+            "mid_pairs": 16,
+            "VOT_ms": null,
+            "peak": 0.772278
+          },
+          "file": "audio/nasal/9ccd2c26d043fad8aa3636a3ccba0cf8343f48067f741c5fe2788a2f8cbc4534.wav"
+        }
+      ],
+      "features": [
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 507.5057,
+            "low_db": -16.855228,
+            "rise_db": 21.212524,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 502.4717,
+            "low_db": -16.855228,
+            "rise_db": 21.212524,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 507.5057,
+            "low_db": -16.855228,
+            "rise_db": 21.212524,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          }
+        },
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 457.483,
+            "low_db": -18.12598,
+            "rise_db": 16.110396,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 457.483,
+            "low_db": -18.12598,
+            "rise_db": 16.110396,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 457.483,
+            "low_db": -18.12598,
+            "rise_db": 16.110396,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          }
+        }
+      ],
+      "result": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      },
+      "reverse": {
+        "delta_ms": [
+          -45.034,
+          -45.034,
+          -45.034
+        ],
+        "status": "below"
+      },
+      "copy": {
+        "delta_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "below"
+      },
+      "gain_minus_6": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      }
+    },
+    "ŋ/ɡ-ji": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "Nj'i",
+          "target": "ŋji",
+          "ipa": "ŋjˈi",
+          "issues": [],
+          "sha256": "69497861624d4bf1173911ddebc2b9cbf42ef4dbf704ad8669f815825b32acbd",
+          "metrics": {
+            "samples": 12301,
+            "ms": 558,
+            "voiced": 82,
+            "start_hz": 135.02,
+            "end_hz": 135.06,
+            "mid_F1_hz": 290.2,
+            "mid_F2_hz": 2274.9,
+            "mid_pairs": 18,
+            "VOT_ms": null,
+            "peak": 0.769501
+          },
+          "file": "audio/nasal/69497861624d4bf1173911ddebc2b9cbf42ef4dbf704ad8669f815825b32acbd.wav"
+        },
+        {
+          "voice": "es",
+          "ph": "gj'i",
+          "target": "ɡji",
+          "ipa": "ɡjˈi",
+          "issues": [],
+          "sha256": "b05e11c181f01cea8cb2aa4b7435cb38358214719de26dbb45e1e444d52b5a73",
+          "metrics": {
+            "samples": 11254,
+            "ms": 510,
+            "voiced": 74,
+            "start_hz": 134.98,
+            "end_hz": 134.95,
+            "mid_F1_hz": 287.3,
+            "mid_F2_hz": 2273.7,
+            "mid_pairs": 18,
+            "VOT_ms": null,
+            "peak": 0.746979
+          },
+          "file": "audio/nasal/b05e11c181f01cea8cb2aa4b7435cb38358214719de26dbb45e1e444d52b5a73.wav"
+        }
+      ],
+      "features": [
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 487.5057,
+            "low_db": -14.534843,
+            "rise_db": 19.863697,
+            "rise_at_ms": 77.5283,
+            "candidates": 88
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 487.5057,
+            "low_db": -14.534843,
+            "rise_db": 19.863697,
+            "rise_at_ms": 77.5283,
+            "candidates": 88
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 487.5057,
+            "low_db": -14.534843,
+            "rise_db": 19.863697,
+            "rise_at_ms": 77.5283,
+            "candidates": 88
+          }
+        },
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 437.483,
+            "low_db": -17.306259,
+            "rise_db": 14.84058,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 437.483,
+            "low_db": -17.306259,
+            "rise_db": 14.84058,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 442.517,
+            "low_db": -17.306259,
+            "rise_db": 14.84058,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          }
+        }
+      ],
+      "result": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      },
+      "reverse": {
+        "delta_ms": [
+          -45.034,
+          -45.034,
+          -45.034
+        ],
+        "status": "below"
+      },
+      "copy": {
+        "delta_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "below"
+      },
+      "gain_minus_6": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      }
+    },
+    "ŋ/ɡ-ju": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "Nj'u",
+          "target": "ŋju",
+          "ipa": "ŋjˈu",
+          "issues": [],
+          "sha256": "5171c9dcc9a4e2ffbebf295b5c30c72f587b2e093e5c11f3f5e41cc5d649699e",
+          "metrics": {
+            "samples": 12310,
+            "ms": 558,
+            "voiced": 82,
+            "start_hz": 135.12,
+            "end_hz": 135.07,
+            "mid_F1_hz": 371.9,
+            "mid_F2_hz": 775.4,
+            "mid_pairs": 18,
+            "VOT_ms": null,
+            "peak": 0.736755
+          },
+          "file": "audio/nasal/5171c9dcc9a4e2ffbebf295b5c30c72f587b2e093e5c11f3f5e41cc5d649699e.wav"
+        },
+        {
+          "voice": "es",
+          "ph": "gj'u",
+          "target": "ɡju",
+          "ipa": "ɡjˈu",
+          "issues": [],
+          "sha256": "59a3f913db5ada7068958cdfb39361370ca0dcfc532aab37d0bae03e4f1778b5",
+          "metrics": {
+            "samples": 11261,
+            "ms": 511,
+            "voiced": 71,
+            "start_hz": 135.05,
+            "end_hz": 134.95,
+            "mid_F1_hz": 362.5,
+            "mid_F2_hz": 748.6,
+            "mid_pairs": 15,
+            "VOT_ms": null,
+            "peak": 0.733612
+          },
+          "file": "audio/nasal/59a3f913db5ada7068958cdfb39361370ca0dcfc532aab37d0bae03e4f1778b5.wav"
+        }
+      ],
+      "features": [
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 487.5057,
+            "low_db": -14.057267,
+            "rise_db": 21.629328,
+            "rise_at_ms": 77.5283,
+            "candidates": 90
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 487.5057,
+            "low_db": -14.057267,
+            "rise_db": 21.629328,
+            "rise_at_ms": 77.5283,
+            "candidates": 90
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 487.5057,
+            "low_db": -14.057267,
+            "rise_db": 21.629328,
+            "rise_at_ms": 77.5283,
+            "candidates": 90
+          }
+        },
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 442.517,
+            "low_db": -16.587018,
+            "rise_db": 15.75832,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 437.483,
+            "low_db": -16.587018,
+            "rise_db": 15.75832,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 442.517,
+            "low_db": -16.587018,
+            "rise_db": 15.75832,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          }
+        }
+      ],
+      "result": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      },
+      "reverse": {
+        "delta_ms": [
+          -45.034,
+          -45.034,
+          -45.034
+        ],
+        "status": "below"
+      },
+      "copy": {
+        "delta_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "below"
+      },
+      "gain_minus_6": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      }
+    },
+    "ŋ/ɡ-jə": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "Nj'@",
+          "target": "ŋjə",
+          "ipa": "ŋjˈə",
+          "issues": [],
+          "sha256": "1ca3da2a27546a72bf0b142411409096010e16bf981245bd45c7fb23a46c63fa",
+          "metrics": {
+            "samples": 11609,
+            "ms": 526,
+            "voiced": 74,
+            "start_hz": 135.03,
+            "end_hz": 135.03,
+            "mid_F1_hz": 459.4,
+            "mid_F2_hz": 1675.8,
+            "mid_pairs": 18,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/nasal/1ca3da2a27546a72bf0b142411409096010e16bf981245bd45c7fb23a46c63fa.wav"
+        },
+        {
+          "voice": "es",
+          "ph": "gj'@",
+          "target": "ɡjə",
+          "ipa": "ɡjˈə",
+          "issues": [],
+          "sha256": "3590ae9ca425c9477b20fb1d2352b074d29db6ac337231d6128fa43d5c3c3120",
+          "metrics": {
+            "samples": 10556,
+            "ms": 479,
+            "voiced": 64,
+            "start_hz": 134.97,
+            "end_hz": 135.04,
+            "mid_F1_hz": 495.1,
+            "mid_F2_hz": 1533.4,
+            "mid_pairs": 16,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/nasal/3590ae9ca425c9477b20fb1d2352b074d29db6ac337231d6128fa43d5c3c3120.wav"
+        }
+      ],
+      "features": [
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 452.4943,
+            "low_db": -17.677197,
+            "rise_db": 21.92725,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 447.5057,
+            "low_db": -17.677197,
+            "rise_db": 21.92725,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 452.4943,
+            "low_db": -17.677197,
+            "rise_db": 21.92725,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          }
+        },
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 402.517,
+            "low_db": -18.147752,
+            "rise_db": 15.413006,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 402.517,
+            "low_db": -18.147752,
+            "rise_db": 15.413006,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 402.517,
+            "low_db": -18.147752,
+            "rise_db": 15.413006,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          }
+        }
+      ],
+      "result": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      },
+      "reverse": {
+        "delta_ms": [
+          -45.034,
+          -45.034,
+          -45.034
+        ],
+        "status": "below"
+      },
+      "copy": {
+        "delta_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "below"
+      },
+      "gain_minus_6": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      }
+    },
+    "m/b-je": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "mj'e",
+          "target": "mje",
+          "ipa": "mjˈe",
+          "issues": [],
+          "sha256": "aa23d3cff025eddac627eb72751c5e1ddc0270e41af6deb4f178859f3f26fa85",
+          "metrics": {
+            "samples": 12721,
+            "ms": 577,
+            "voiced": 88,
+            "start_hz": 135.04,
+            "end_hz": 134.98,
+            "mid_F1_hz": 495.7,
+            "mid_F2_hz": 1890.5,
+            "mid_pairs": 20,
+            "VOT_ms": null,
+            "peak": 0.786377
+          },
+          "file": "audio/nasal/aa23d3cff025eddac627eb72751c5e1ddc0270e41af6deb4f178859f3f26fa85.wav"
+        },
+        {
+          "voice": "es",
+          "ph": "bj'e",
+          "target": "bje",
+          "ipa": "bjˈe",
+          "issues": [],
+          "sha256": "de596693da51d3f9dbe608f9020d81d23e4a319140a1d819c26da71b3ffdd8a0",
+          "metrics": {
+            "samples": 12156,
+            "ms": 551,
+            "voiced": 81,
+            "start_hz": 135.04,
+            "end_hz": 135.07,
+            "mid_F1_hz": 496.5,
+            "mid_F2_hz": 1887.9,
+            "mid_pairs": 17,
+            "VOT_ms": null,
+            "peak": 0.772491
+          },
+          "file": "audio/nasal/de596693da51d3f9dbe608f9020d81d23e4a319140a1d819c26da71b3ffdd8a0.wav"
+        }
+      ],
+      "features": [
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 507.5057,
+            "low_db": -14.43805,
+            "rise_db": 21.766032,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 507.5057,
+            "low_db": -14.43805,
+            "rise_db": 21.766032,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 507.5057,
+            "low_db": -14.43805,
+            "rise_db": 21.766032,
+            "rise_at_ms": 77.5283,
+            "candidates": 72
+          }
+        },
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 482.517,
+            "low_db": -15.699956,
+            "rise_db": 10.962959,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 477.483,
+            "low_db": -15.699956,
+            "rise_db": 10.962959,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 482.517,
+            "low_db": -15.699956,
+            "rise_db": 10.962959,
+            "rise_at_ms": 32.4943,
+            "candidates": 115
+          }
+        }
+      ],
+      "result": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      },
+      "reverse": {
+        "delta_ms": [
+          -45.034,
+          -45.034,
+          -45.034
+        ],
+        "status": "below"
+      },
+      "copy": {
+        "delta_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "below"
+      },
+      "gain_minus_6": {
+        "delta_ms": [
+          45.034,
+          45.034,
+          45.034
+        ],
+        "status": "met"
+      }
+    },
+    "n/d-je": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "nj'e",
+          "target": "nje",
+          "ipa": "njˈe",
+          "issues": [],
+          "sha256": "01d013418a713d6cdb0a00fbedc4462241ac5b8c5cba89ae1c60a43b6d667ce2",
+          "metrics": {
+            "samples": 12789,
+            "ms": 580,
+            "voiced": 87,
+            "start_hz": 134.96,
+            "end_hz": 135.07,
+            "mid_F1_hz": 497.1,
+            "mid_F2_hz": 1889.2,
+            "mid_pairs": 19,
+            "VOT_ms": null,
+            "peak": 0.805817
+          },
+          "file": "audio/nasal/01d013418a713d6cdb0a00fbedc4462241ac5b8c5cba89ae1c60a43b6d667ce2.wav"
+        },
+        {
+          "voice": "es",
+          "ph": "dj'e",
+          "target": "dje",
+          "ipa": "djˈe",
+          "issues": [],
+          "sha256": "663cd19ad9522336252ee0a416df3cb67cb68e2031411e27b9dad74752fb0ce4",
+          "metrics": {
+            "samples": 11683,
+            "ms": 530,
+            "voiced": 75,
+            "start_hz": 134.98,
+            "end_hz": 135.03,
+            "mid_F1_hz": 497.0,
+            "mid_F2_hz": 1887.9,
+            "mid_pairs": 15,
+            "VOT_ms": null,
+            "peak": 0.768097
+          },
+          "file": "audio/nasal/663cd19ad9522336252ee0a416df3cb67cb68e2031411e27b9dad74752fb0ce4.wav"
+        }
+      ],
+      "features": [
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 507.5057,
+            "low_db": -15.746487,
+            "rise_db": 17.091552,
+            "rise_at_ms": 77.5283,
+            "candidates": 100
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 507.5057,
+            "low_db": -15.746487,
+            "rise_db": 17.091552,
+            "rise_at_ms": 77.5283,
+            "candidates": 100
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 507.5057,
+            "low_db": -15.746487,
+            "rise_db": 17.091552,
+            "rise_at_ms": 77.5283,
+            "candidates": 100
+          }
+        },
+        {
+          "-32": {
+            "start_ms": 37.483,
+            "end_ms": 457.483,
+            "low_db": -17.443205,
+            "rise_db": 9.779831,
+            "rise_at_ms": 40.5215,
+            "candidates": 115
+          },
+          "-28": {
+            "start_ms": 37.483,
+            "end_ms": 457.483,
+            "low_db": -17.443205,
+            "rise_db": 9.779831,
+            "rise_at_ms": 40.5215,
+            "candidates": 115
+          },
+          "-36": {
+            "start_ms": 37.483,
+            "end_ms": 457.483,
+            "low_db": -17.443205,
+            "rise_db": 9.779831,
+            "rise_at_ms": 40.5215,
+            "candidates": 115
+          }
+        }
+      ],
+      "result": {
+        "delta_ms": [
+          37.0068,
+          37.0068,
+          37.0068
+        ],
+        "status": "met"
+      },
+      "reverse": {
+        "delta_ms": [
+          -37.0068,
+          -37.0068,
+          -37.0068
+        ],
+        "status": "below"
+      },
+      "copy": {
+        "delta_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "below"
+      },
+      "gain_minus_6": {
+        "delta_ms": [
+          37.0068,
+          37.0068,
+          37.0068
+        ],
+        "status": "met"
+      }
+    }
+  },
+  "controls": {
+    "identical": {
+      "delta_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": "below"
+    },
+    "delayed": {
+      "delta_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": "below"
+    }
+  },
+  "controls_ok": true,
+  "all_four_met": true
+}

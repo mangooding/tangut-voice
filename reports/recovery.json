@@ -1,0 +1,1503 @@
+{
+  "inputs": {
+    "TangutSources-18.txt": [
+      "https://www.unicode.org/Public/18.0.0/ucd/TangutSources.txt",
+      "ae440bd9bba89b2610cfe6b498ac462d2763dd32bfead8ac30d32988b5b67a27"
+    ],
+    "character-info.json.gz": [
+      "https://raw.githubusercontent.com/mkpoli/ids-input/e6973384cf9ffc838ab0fb329521494bd340dffd/data/character-info.json.gz",
+      "2c202bc9603614eb8a9ab359cb4f4f5e7ef9161111d88bf403626b76b7cb5c02"
+    ],
+    "n4724.pdf": [
+      "https://unicode.org/L2/L2016/16095-n4724-tangut.pdf",
+      "4c5a7f3eab9e8032432b0a1a61f71c05395a9d2c0444ee221dce429f1ed737b9"
+    ],
+    "tn42.pdf": [
+      "https://www.unicode.org/notes/tn42/tn42-2.pdf",
+      "da5b91b0f1963e131bc1743e07ae87405a2083c5d493babb834bea6013e78539"
+    ],
+    "n5217.pdf": [
+      "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf",
+      "0b05192c5d68e7a4be0fa64fd0d0e0ffadfc5584b09a35a87f8609a290ccd2f8"
+    ],
+    "n5286.pdf": [
+      "https://www.unicode.org/wg2/docs/n5286_TwoTangutIdeographs.pdf",
+      "38d47b4182e626ea77fefc7451473927a42245a389bc8fff389e04060fd19979"
+    ],
+    "n5303.pdf": [
+      "https://www.unicode.org/wg2/docs/n5303-additionalTangut.pdf",
+      "5abc963208d4df35f2555c155fd79586bc33f0efc4bf234843f73d40c0eeaa5c"
+    ],
+    "n5314.pdf": [
+      "https://www.unicode.org/L2/L2025/25165-wg2-n5314.pdf",
+      "e36f695b69f20936e703f141be72e9328402c7347d6ecec67717fb41c84b1ddf"
+    ]
+  },
+  "hashes": {
+    "scripts/recover.py": "3e0ba7de9552765003e02e8b2c66d22568435b20954bc6e238e4c072fe52bed5",
+    "docs/recovery-plan.md": "4b4def03c817442124e191a3d550a3f8cd662d25c38de4917ae80f3d633636a7",
+    "data/listening.json": "4a07ecba13309b7c6117436c4c873682e1b0b19e411a00b097ef36759e9fa847",
+    "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f",
+    "reports/recheck.json": "300b157b0ef9714d8ff9166cc90900bb48187f3fae7ad8c2ddb9888f8cd35204",
+    "reports/ld-retest.json": "093e1032deb675289462e2e26d0d19c5f00313d71be44e5a212e94c65f55033f",
+    "reports/secondary-sources.tsv": "8302b8d8d7a3dc0dad3f54efa7349cf00e5479e6131ee65f4ac1c6b92c7a1444",
+    "scripts/gaps.py": "d661d5c88efb91b662306382d2bd203e835bad700e27d3342bf23264e1f12a97"
+  },
+  "audit": {
+    "mixed_index_hits": 147,
+    "unmarked_leads": 10
+  },
+  "records": {
+    "U+17026": {
+      "group": "寻找新来源",
+      "ref": "S1968-0077",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17034": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-2955",
+      "reason": "仅余调等或问号"
+    },
+    "U+170D0": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1885",
+      "reason": "仅余调等或问号"
+    },
+    "U+17100": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-0061",
+      "reason": "仅余调等或问号"
+    },
+    "U+17107": {
+      "group": "寻找新来源",
+      "ref": "L2006-6027",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17185": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1911",
+      "reason": "仅余调等或问号"
+    },
+    "U+171E5": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1159",
+      "reason": "仅余调等或问号"
+    },
+    "U+1720E": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1187",
+      "reason": "仅余调等或问号"
+    },
+    "U+17216": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1555",
+      "reason": "仅余调等或问号"
+    },
+    "U+17252": {
+      "group": "核其他体系转写",
+      "ref": "N1966-185-065",
+      "reason": "疑标"
+    },
+    "U+17266": {
+      "group": "核其他体系转写",
+      "ref": "S1968-5520",
+      "reason": "ph 以 p+h 近似。10 个同式字三宅均为 phi4，未从李栏补入 j。",
+      "source": "https://en.wiktionary.org/w/index.php?oldid=79050799",
+      "reading": [
+        "sofronov",
+        "phi",
+        "es:ph'i",
+        79050799
+      ]
+    },
+    "U+172B2": {
+      "group": "寻找新来源",
+      "ref": "S1968-4313",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+172E7": {
+      "group": "寻找新来源",
+      "ref": "S1968-4266",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+172F4": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3548",
+      "reason": "仅余调等或问号"
+    },
+    "U+17313": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-2729",
+      "reason": "仅余调等或问号"
+    },
+    "U+17315": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3007A",
+      "reason": "缺声母或韵母，不能拼合补足"
+    },
+    "U+17316": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3007B",
+      "reason": "仅余调等或问号"
+    },
+    "U+17324": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3034",
+      "reason": "仅余调等或问号"
+    },
+    "U+1736F": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4086",
+      "reason": "仅余调等或问号"
+    },
+    "U+173AA": {
+      "group": "寻找新来源",
+      "ref": "H2004-A-5829",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+173CC": {
+      "group": "核其他体系转写",
+      "ref": "S1968-5596",
+      "reason": "保留 ld 两段。es 音库读成 lð，复验改用 en。未按其他体系简化为 l。",
+      "source": "https://en.wiktionary.org/w/index.php?oldid=79050799",
+      "reading": [
+        "sofronov",
+        "lde",
+        "en:ld'e",
+        79050799
+      ]
+    },
+    "U+173CD": {
+      "group": "核其他体系转写",
+      "ref": "N1966-202-051",
+      "reason": "下点未辨"
+    },
+    "U+173D7": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3104",
+      "reason": "缺声母或韵母，不能拼合补足"
+    },
+    "U+173E7": {
+      "group": "核其他体系转写",
+      "ref": "S1968-5574",
+      "reason": "同式分歧"
+    },
+    "U+17462": {
+      "group": "核其他体系转写",
+      "ref": "H2004-A-1015",
+      "reason": "介音 i̭ 暂用 j。10 个同式字的李栏均见 lja 骨架。",
+      "source": "https://en.wiktionary.org/w/index.php?oldid=79050799",
+      "reading": [
+        "sofronov",
+        "li̭a",
+        "es:lj'a",
+        79050799
+      ]
+    },
+    "U+1748A": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4673",
+      "reason": "仅余调等或问号"
+    },
+    "U+174CC": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5032",
+      "reason": "仅余调等或问号"
+    },
+    "U+174EF": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5027",
+      "reason": "仅余调等或问号"
+    },
+    "U+17513": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4961",
+      "reason": "仅余调等或问号"
+    },
+    "U+1751F": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4701",
+      "reason": "缺声母或韵母，不能拼合补足"
+    },
+    "U+1754A": {
+      "group": "核其他体系转写",
+      "ref": "S1968-2868",
+      "reason": "4 个同式字两栏均见 tshwew 骨架。末 ɯ 用 w、送气用 h 近似，两项仍有损失。",
+      "source": "https://en.wiktionary.org/w/index.php?oldid=79050799",
+      "reading": [
+        "sofronov",
+        "tshweɯ",
+        "es:tshw'ew",
+        79050799
+      ]
+    },
+    "U+17583": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-0627",
+      "reason": "仅余调等或问号"
+    },
+    "U+176F3": {
+      "group": "寻找新来源",
+      "ref": "N1966-017-09K",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+176FD": {
+      "group": "寻找新来源",
+      "ref": "N1966-017-10D",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+1770C": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4386",
+      "reason": "仅余调等或问号"
+    },
+    "U+1771B": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4285",
+      "reason": "仅余调等或问号"
+    },
+    "U+1773A": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4221",
+      "reason": "仅余调等或问号"
+    },
+    "U+17745": {
+      "group": "寻找新来源",
+      "ref": "L2006-6051",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+177B9": {
+      "group": "寻找新来源",
+      "ref": "H2004-A-1805",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17847": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4610",
+      "reason": "仅余调等或问号"
+    },
+    "U+1784A": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4540",
+      "reason": "仅余调等或问号"
+    },
+    "U+1784C": {
+      "group": "寻找新来源",
+      "ref": "N1966-255-107",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17856": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4599",
+      "reason": "仅余调等或问号"
+    },
+    "U+17872": {
+      "group": "寻找新来源",
+      "ref": "L1997-5996",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+1789C": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-2728",
+      "reason": "仅余调等或问号"
+    },
+    "U+17917": {
+      "group": "核其他体系转写",
+      "ref": "L1997-5998",
+      "reason": "声母多解"
+    },
+    "U+1798D": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3693",
+      "reason": "仅余调等或问号"
+    },
+    "U+179A8": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-2119",
+      "reason": "仅余调等或问号"
+    },
+    "U+179C2": {
+      "group": "寻找新来源",
+      "ref": "S1968-3624",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+179C4": {
+      "group": "寻找新来源",
+      "ref": "L1997-5999",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17A00": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-2652",
+      "reason": "缺声母或韵母，不能拼合补足"
+    },
+    "U+17A1F": {
+      "group": "核其他体系转写",
+      "ref": "L2008-2494",
+      "reason": "疑标"
+    },
+    "U+17A43": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-2875",
+      "reason": "仅余调等或问号"
+    },
+    "U+17A7A": {
+      "group": "核其他体系转写",
+      "ref": "N1966-204-10GG",
+      "reason": "无同式例"
+    },
+    "U+17AC6": {
+      "group": "寻找新来源",
+      "ref": "L2006-6054",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17AD8": {
+      "group": "核其他体系转写",
+      "ref": "S1968-3449",
+      "reason": "ng 对应不明"
+    },
+    "U+17ADD": {
+      "group": "核其他体系转写",
+      "ref": "S1968-3641",
+      "reason": "ê 未核"
+    },
+    "U+17AEA": {
+      "group": "寻找新来源",
+      "ref": "N1966-204-13B",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17B3D": {
+      "group": "核其他体系转写",
+      "ref": "L2006-6006",
+      "reason": "两体系的同式字交集不足"
+    },
+    "U+17B59": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3863",
+      "reason": "仅余调等或问号"
+    },
+    "U+17B70": {
+      "group": "核其他体系转写",
+      "ref": "L1997-6000",
+      "reason": "声母多解"
+    },
+    "U+17B9C": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5431",
+      "reason": "仅余调等或问号"
+    },
+    "U+17C15": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-6020",
+      "reason": "仅余调等或问号"
+    },
+    "U+17C32": {
+      "group": "寻找新来源",
+      "ref": "N1966-190-053",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17C5F": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1226",
+      "reason": "仅余调等或问号"
+    },
+    "U+17CD7": {
+      "group": "寻找新来源",
+      "ref": "S1968-5379",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17CF0": {
+      "group": "寻找新来源",
+      "ref": "S1968-5397",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17D36": {
+      "group": "核其他体系转写",
+      "ref": "N1966-018-083",
+      "reason": "同式分歧"
+    },
+    "U+17D8C": {
+      "group": "寻找新来源",
+      "ref": "L2006-6014",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17D92": {
+      "group": "寻找新来源",
+      "ref": "H2004-A-5841",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17DAC": {
+      "group": "寻找新来源",
+      "ref": "N1966-319-114",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17DCB": {
+      "group": "寻找新来源",
+      "ref": "H2004-A-5844",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17DD2": {
+      "group": "寻找新来源",
+      "ref": "H2004-A-5845",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17DD5": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4476",
+      "reason": "仅余调等或问号"
+    },
+    "U+17DF0": {
+      "group": "核其他体系转写",
+      "ref": "L2008-0613",
+      "reason": "疑标"
+    },
+    "U+17DFD": {
+      "group": "寻找新来源",
+      "ref": "S1968-0333",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+17E27": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1415",
+      "reason": "仅余调等或问号"
+    },
+    "U+17E52": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1562",
+      "reason": "仅余调等或问号"
+    },
+    "U+17E92": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-2591",
+      "reason": "仅余调等或问号"
+    },
+    "U+17E9B": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3244",
+      "reason": "仅余调等或问号"
+    },
+    "U+17EE5": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-6033",
+      "reason": "仅余调等或问号"
+    },
+    "U+17FB0": {
+      "group": "核其他体系转写",
+      "ref": "N1966-211-078",
+      "reason": "疑标"
+    },
+    "U+17FB3": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-2760",
+      "reason": "仅余调等或问号"
+    },
+    "U+18028": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3880",
+      "reason": "仅余调等或问号"
+    },
+    "U+18031": {
+      "group": "核其他体系转写",
+      "ref": "S1968-3063",
+      "reason": "声母多解"
+    },
+    "U+1804B": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5624",
+      "reason": "仅余调等或问号"
+    },
+    "U+1808A": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5857",
+      "reason": "仅余调等或问号"
+    },
+    "U+180B5": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5740",
+      "reason": "仅余调等或问号"
+    },
+    "U+18110": {
+      "group": "寻找新来源",
+      "ref": "L1986-3906",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+18148": {
+      "group": "核其他体系转写",
+      "ref": "L1997-5997",
+      "reason": "5 个同式字均见 lhə 骨架。用 hl 近似 lh，未判定边音性质。",
+      "source": "https://en.wiktionary.org/w/index.php?oldid=79050799",
+      "reading": [
+        "sofronov",
+        "lhə1",
+        "es:hl'@",
+        79050799
+      ]
+    },
+    "U+18166": {
+      "group": "核其他体系转写",
+      "ref": "S1968-4780",
+      "reason": "介音对应分歧"
+    },
+    "U+1817D": {
+      "group": "寻找新来源",
+      "ref": "H2004-A-5854",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+18189": {
+      "group": "寻找新来源",
+      "ref": "N1966-059-111",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+18190": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-0994",
+      "reason": "仅余调等或问号"
+    },
+    "U+181A5": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-0768",
+      "reason": "仅余调等或问号"
+    },
+    "U+1823F": {
+      "group": "寻找新来源",
+      "ref": "N1966-136-052",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+182A5": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3915",
+      "reason": "缺声母或韵母，不能拼合补足"
+    },
+    "U+182F7": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5651",
+      "reason": "仅余调等或问号"
+    },
+    "U+1837F": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5420",
+      "reason": "仅余调等或问号"
+    },
+    "U+18382": {
+      "group": "核其他体系转写",
+      "ref": "N1966-111-081",
+      "reason": "ᴛ 不唯一"
+    },
+    "U+18385": {
+      "group": "寻找新来源",
+      "ref": "H2004-A-5796",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+183C5": {
+      "group": "寻找新来源",
+      "ref": "S1968-2650",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+183F5": {
+      "group": "核其他体系转写",
+      "ref": "L2008-5759",
+      "reason": "ś 用 ɕ，i̯ 用 j。5 个完全同串的例字。保留李栏和三宅栏缺首的原串。",
+      "source": "https://en.wiktionary.org/w/index.php?oldid=79050795",
+      "reading": [
+        "kychanov",
+        "śi̯a2",
+        "es:S;j'a",
+        79050795
+      ]
+    },
+    "U+18403": {
+      "group": "核其他体系转写",
+      "ref": "N1966-236-07G",
+      "reason": "lɑɦ 三个音库均未实现目标，不删尾换成 la"
+    },
+    "U+18433": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5302",
+      "reason": "仅余调等或问号"
+    },
+    "U+18443": {
+      "group": "核其他体系转写",
+      "ref": "L1986-4840",
+      "reason": "下点及末 n 未辨"
+    },
+    "U+1845A": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1016",
+      "reason": "仅余调等或问号"
+    },
+    "U+18477": {
+      "group": "核其他体系转写",
+      "ref": "L2008-0814",
+      "reason": "疑标"
+    },
+    "U+184A0": {
+      "group": "核其他体系转写",
+      "ref": "L2006-1186",
+      "reason": "三体系对照无共同例字"
+    },
+    "U+184E7": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1334",
+      "reason": "仅余调等或问号"
+    },
+    "U+184F4": {
+      "group": "寻找新来源",
+      "ref": "L1986-5541",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+18506": {
+      "group": "寻找新来源",
+      "ref": "N1966-256-113",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+1859D": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4715",
+      "reason": "仅余调等或问号"
+    },
+    "U+185A1": {
+      "group": "寻找新来源",
+      "ref": "S1968-2589",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+185B2": {
+      "group": "核其他体系转写",
+      "ref": "S1968-2556",
+      "reason": "与 U+173CC 同串。保留 ld 两段，采用通过复验的 en 音库。",
+      "source": "https://en.wiktionary.org/w/index.php?oldid=79050799",
+      "reading": [
+        "sofronov",
+        "lde",
+        "en:ld'e",
+        79050799
+      ]
+    },
+    "U+185BD": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4816",
+      "reason": "仅余调等或问号"
+    },
+    "U+185D1": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-6057",
+      "reason": "缺声母或韵母，不能拼合补足"
+    },
+    "U+185E6": {
+      "group": "寻找新来源",
+      "ref": "N1966-172-041",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+1869E": {
+      "group": "寻找新来源",
+      "ref": "L1997-5995",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+186A7": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-4654",
+      "reason": "仅余调等或问号"
+    },
+    "U+186C4": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-3847",
+      "reason": "仅余调等或问号"
+    },
+    "U+186E0": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5844",
+      "reason": "仅余调等或问号"
+    },
+    "U+186FC": {
+      "group": "寻找新来源",
+      "ref": "H2004-A-5647",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+1873F": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1406",
+      "reason": "仅余调等或问号"
+    },
+    "U+18749": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-1860",
+      "reason": "仅余调等或问号"
+    },
+    "U+1875D": {
+      "group": "寻找新来源",
+      "ref": "L2006-5998",
+      "reason": "待核字典原条，来源编号不能推出读音"
+    },
+    "U+18769": {
+      "group": "核其他体系转写",
+      "ref": "N1966-299-021",
+      "reason": "起首及尾音未核"
+    },
+    "U+1876B": {
+      "group": "校订残缺原栏",
+      "ref": "L2008-5219",
+      "reason": "仅余调等或问号"
+    },
+    "U+187ED": {
+      "group": "寻找新来源",
+      "ref": "L2012-6075",
+      "reason": "N4724 图 1、2 起音不一致，图 2 编号另有勘误",
+      "source": "https://unicode.org/L2/L2016/16095-n4724-tangut.pdf#page=3"
+    },
+    "U+187EE": {
+      "group": "寻找新来源",
+      "ref": "L2012-6076",
+      "reason": "N4724 图 1、2 的起音记号不同，另有字形争议",
+      "source": "https://unicode.org/L2/L2016/16095-n4724-tangut.pdf#page=3"
+    },
+    "U+187EF": {
+      "group": "寻找新来源",
+      "ref": "L2012-6077",
+      "reason": "N4724 图 1、2 的元音不同，末 k 实验不能解决该冲突",
+      "source": "https://unicode.org/L2/L2016/16095-n4724-tangut.pdf#page=3"
+    },
+    "U+187F0": {
+      "group": "寻找新来源",
+      "ref": "UTN42-004",
+      "reason": "梵语合写，不能指定单音节",
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=14"
+    },
+    "U+187F1": {
+      "group": "寻找新来源",
+      "ref": "UTN42-005",
+      "reason": "据 UTN 42 第 19–23 页分字讨论，试读 𘟱 的 ku。另有克氏不同构拟。勿和 𘌇 混同。",
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=19",
+      "anchors": {},
+      "reading": [
+        "tn42",
+        "ku",
+        "es:k'u",
+        null
+      ]
+    },
+    "U+187F2": {
+      "group": "寻找新来源",
+      "ref": "UTN42-006",
+      "reason": "梵语缩合，不按单字直读",
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=25"
+    },
+    "U+187F3": {
+      "group": "寻找新来源",
+      "ref": "UTN42-007",
+      "reason": "梵语缩合，不按单字直读",
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=25"
+    },
+    "U+187F4": {
+      "group": "寻找新来源",
+      "ref": "UTN42-008",
+      "reason": "孤例，语境不定音",
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=35"
+    },
+    "U+187F5": {
+      "group": "寻找新来源",
+      "ref": "UTN42-009",
+      "reason": "孤例，部件不定音",
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=36"
+    },
+    "U+187F6": {
+      "group": "寻找新来源",
+      "ref": "UTN42-010",
+      "reason": "疑为误字",
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=36"
+    },
+    "U+187F7": {
+      "group": "寻找新来源",
+      "ref": "UTN42-011",
+      "reason": "原作者明确读音不详",
+      "source": "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=37"
+    },
+    "U+187F8": {
+      "group": "寻找新来源",
+      "ref": "N5217-01",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=10"
+    },
+    "U+187F9": {
+      "group": "寻找新来源",
+      "ref": "N5217-02",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=12"
+    },
+    "U+187FA": {
+      "group": "寻找新来源",
+      "ref": "N5217-03",
+      "reason": "经文反切与同音组冲突，不选一读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=14"
+    },
+    "U+187FB": {
+      "group": "寻找新来源",
+      "ref": "N5217-04",
+      "reason": "《金光明最胜王经》卷四，图 10。West 按 𘔚𘁂 反切。",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=16",
+      "anchors": {
+        "𘔚": "njij1",
+        "𘁂": "ꞏja2"
+      },
+      "reading": [
+        "n5217",
+        "nja²",
+        "es:nj'a",
+        null
+      ]
+    },
+    "U+187FC": {
+      "group": "寻找新来源",
+      "ref": "N5217-05",
+      "reason": "《金光明最胜王经》卷六，图 11。West 按 𗡱𘁂 反切。",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=17",
+      "anchors": {
+        "𗡱": "sjij1",
+        "𘁂": "ꞏja2"
+      },
+      "reading": [
+        "n5217",
+        "sja²",
+        "es:sj'a",
+        null
+      ]
+    },
+    "U+187FD": {
+      "group": "寻找新来源",
+      "ref": "N5217-06",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=18"
+    },
+    "U+187FE": {
+      "group": "寻找新来源",
+      "ref": "N5217-07",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=19"
+    },
+    "U+187FF": {
+      "group": "寻找新来源",
+      "ref": "N5217-08",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=21"
+    },
+    "U+18D09": {
+      "group": "寻找新来源",
+      "ref": "N5217-09",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=23"
+    },
+    "U+18D0A": {
+      "group": "寻找新来源",
+      "ref": "N5217-10",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=24"
+    },
+    "U+18D0B": {
+      "group": "寻找新来源",
+      "ref": "N5217-11",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=25"
+    },
+    "U+18D0C": {
+      "group": "寻找新来源",
+      "ref": "N5217-12",
+      "reason": "图 21，同音组只取共同音段，调类未决。作者另提形误可能，疑似字的读法与本组不合。送气用 h 近似。",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=26",
+      "anchors": {
+        "𗉣": "phji1"
+      },
+      "reading": [
+        "n5217",
+        "phji¹ / phji²",
+        "es:phj'i",
+        null
+      ]
+    },
+    "U+18D0D": {
+      "group": "寻找新来源",
+      "ref": "N5217-13",
+      "reason": "图 22，同音组支持共同音段 lu，未在两个调类间作选择。",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=27",
+      "anchors": {
+        "𘛃": "lu2"
+      },
+      "reading": [
+        "n5217",
+        "lu¹ / lu²",
+        "es:l'u",
+        null
+      ]
+    },
+    "U+18D0E": {
+      "group": "寻找新来源",
+      "ref": "N5217-14",
+      "reason": "只有组内位置，字形局部不清",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=28"
+    },
+    "U+18D0F": {
+      "group": "寻找新来源",
+      "ref": "N5217-15",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=29"
+    },
+    "U+18D10": {
+      "group": "寻找新来源",
+      "ref": "N5217-16",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=30"
+    },
+    "U+18D11": {
+      "group": "寻找新来源",
+      "ref": "N5217-17",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=31"
+    },
+    "U+18D12": {
+      "group": "寻找新来源",
+      "ref": "N5217-18",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=33"
+    },
+    "U+18D13": {
+      "group": "寻找新来源",
+      "ref": "N5217-19",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=34"
+    },
+    "U+18D14": {
+      "group": "寻找新来源",
+      "ref": "N5217-20",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=35"
+    },
+    "U+18D15": {
+      "group": "寻找新来源",
+      "ref": "N5217-21",
+      "reason": "切字难辨",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=36"
+    },
+    "U+18D16": {
+      "group": "寻找新来源",
+      "ref": "N5217-22",
+      "reason": "不同本字形与构拟待核",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=38"
+    },
+    "U+18D17": {
+      "group": "寻找新来源",
+      "ref": "N5217-23",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=39"
+    },
+    "U+18D18": {
+      "group": "寻找新来源",
+      "ref": "N5217-24",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=40"
+    },
+    "U+18D19": {
+      "group": "寻找新来源",
+      "ref": "N5217-25",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=41"
+    },
+    "U+18D1A": {
+      "group": "寻找新来源",
+      "ref": "N5217-26",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=42"
+    },
+    "U+18D1B": {
+      "group": "寻找新来源",
+      "ref": "N5217-27",
+      "reason": "文献只给出语境或疑似异体，不据形借读",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=43"
+    },
+    "U+18D1C": {
+      "group": "寻找新来源",
+      "ref": "N5217-28",
+      "reason": "图 39，West 明指碑文咒语末字为 𗦀 的分编码异体。仅演示该处读法。",
+      "source": "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=44",
+      "anchors": {
+        "𗦀": "xo"
+      },
+      "reading": [
+        "n5217",
+        "xo",
+        "es:x'o",
+        null
+      ]
+    },
+    "U+18D1D": {
+      "group": "寻找新来源",
+      "ref": "H2021-309801",
+      "reason": "两处释文识字分歧",
+      "source": "https://www.unicode.org/wg2/docs/n5286_TwoTangutIdeographs.pdf#page=3"
+    },
+    "U+18D1E": {
+      "group": "寻找新来源",
+      "ref": "H2021-834001",
+      "reason": "韩小忙《西夏文词典》卷八，图 6 标为拟测。仅演示该反切方案，未实现下点。",
+      "source": "https://www.unicode.org/wg2/docs/n5286_TwoTangutIdeographs.pdf#page=7",
+      "anchors": {
+        "𘚈": "tjụ2",
+        "𗊏": "njị2"
+      },
+      "reading": [
+        "n5286",
+        "tjị",
+        "es:tj'i",
+        null
+      ]
+    },
+    "U+18D1F": {
+      "group": "寻找新来源",
+      "ref": "H2021-509604",
+      "reason": "《五音切韵》第 23 韵，表 1、2。韩小忙拟 𗶃𗓍 切，与 𗨑 同音，保留不同字头。下划未实现。",
+      "source": "https://www.unicode.org/wg2/docs/n5303-additionalTangut.pdf#page=3",
+      "anchors": {
+        "𗶃": "tśji2",
+        "𗓍": "śia̱2"
+      },
+      "reading": [
+        "n5303",
+        "tśia̱²",
+        "es:tS;'ia",
+        null
+      ]
+    },
+    "U+18D20": {
+      "group": "寻找新来源",
+      "ref": "N5314-01",
+      "reason": "《同音》56B28，N5314 所拟 rên¹ 的反切上字残损，暂不合成",
+      "source": "https://www.unicode.org/L2/L2025/25165-wg2-n5314.pdf#page=4"
+    }
+  },
+  "releases": {
+    "es:ph'i": {
+      "file": "audio/library/4af5e048ff37beb2256a06293e4dc12b7b9c4ee28b7c3ba58b4d08916cad35a5.wav",
+      "sha256": "4af5e048ff37beb2256a06293e4dc12b7b9c4ee28b7c3ba58b4d08916cad35a5",
+      "ipa": "phˈi",
+      "target": "phi",
+      "metrics": {
+        "samples": 11592,
+        "ms": 526,
+        "voiced": 59,
+        "start_hz": 135.05,
+        "end_hz": 134.91,
+        "mid_F1_hz": 288.8,
+        "mid_F2_hz": 2272.8,
+        "mid_pairs": 15,
+        "VOT_ms": null,
+        "peak": 0.753693
+      }
+    },
+    "en:ld'e": {
+      "file": "audio/recovery/171fed12d16503adaa809b3229559ed609c14ce211f16bf2f8f5c8a9b057caeb.wav",
+      "sha256": "171fed12d16503adaa809b3229559ed609c14ce211f16bf2f8f5c8a9b057caeb",
+      "ipa": "ldˈe",
+      "target": "lde",
+      "metrics": {
+        "samples": 13363,
+        "ms": 606,
+        "voiced": 90,
+        "start_hz": 134.71,
+        "end_hz": 135.11,
+        "mid_F1_hz": 447.3,
+        "mid_F2_hz": 1971.9,
+        "mid_pairs": 18,
+        "VOT_ms": null,
+        "peak": 0.737976
+      }
+    },
+    "es:lj'a": {
+      "file": "audio/library/d75d9e200a8ba69993470805e227911a14e2771afbe6d93b7b2419b54d9871c5.wav",
+      "sha256": "d75d9e200a8ba69993470805e227911a14e2771afbe6d93b7b2419b54d9871c5",
+      "ipa": "ljˈa",
+      "target": "lja",
+      "metrics": {
+        "samples": 12111,
+        "ms": 549,
+        "voiced": 82,
+        "start_hz": 134.99,
+        "end_hz": 134.98,
+        "mid_F1_hz": 799.0,
+        "mid_F2_hz": 1395.5,
+        "mid_pairs": 18,
+        "VOT_ms": null,
+        "peak": 0.765778
+      }
+    },
+    "es:tshw'ew": {
+      "file": "audio/library/c0caf19394f8bd3579979f032ebcfb539c15f407c09eeea7c09fce1c17fbce86.wav",
+      "sha256": "c0caf19394f8bd3579979f032ebcfb539c15f407c09eeea7c09fce1c17fbce86",
+      "ipa": "tshwˈew",
+      "target": "tshwew",
+      "metrics": {
+        "samples": 16426,
+        "ms": 745,
+        "voiced": 80,
+        "start_hz": 135.06,
+        "end_hz": 135.01,
+        "mid_F1_hz": 495.8,
+        "mid_F2_hz": 1887.8,
+        "mid_pairs": 16,
+        "VOT_ms": null,
+        "peak": 0.849976
+      }
+    },
+    "es:hl'@": {
+      "file": "audio/library/9a941a75b072f89b2813f8562a9ede0441a167033fca45bad8c5a2ca817c07e4.wav",
+      "sha256": "9a941a75b072f89b2813f8562a9ede0441a167033fca45bad8c5a2ca817c07e4",
+      "ipa": "hlˈə",
+      "target": "hlə",
+      "metrics": {
+        "samples": 11540,
+        "ms": 523,
+        "voiced": 56,
+        "start_hz": 134.92,
+        "end_hz": 134.92,
+        "mid_F1_hz": 513.1,
+        "mid_F2_hz": 1440.9,
+        "mid_pairs": 12,
+        "VOT_ms": null,
+        "peak": 0.849976
+      }
+    },
+    "es:S;j'a": {
+      "file": "audio/library/8fe21d7e86d52e493542da2b9acd424fbc019733e21af7a3670347b3b0cd3df7.wav",
+      "sha256": "8fe21d7e86d52e493542da2b9acd424fbc019733e21af7a3670347b3b0cd3df7",
+      "ipa": "ɕjˈa",
+      "target": "ɕja",
+      "metrics": {
+        "samples": 13640,
+        "ms": 619,
+        "voiced": 68,
+        "start_hz": 134.94,
+        "end_hz": 134.99,
+        "mid_F1_hz": 787.6,
+        "mid_F2_hz": 1400.7,
+        "mid_pairs": 16,
+        "VOT_ms": null,
+        "peak": 0.834961
+      }
+    },
+    "es:k'u": {
+      "file": "audio/library/c69036ce338b696476724b79e0c1ae8d17c0a1f9853c66b7d209503585e47ef0.wav",
+      "sha256": "c69036ce338b696476724b79e0c1ae8d17c0a1f9853c66b7d209503585e47ef0",
+      "ipa": "kˈu",
+      "target": "ku",
+      "metrics": {
+        "samples": 10657,
+        "ms": 483,
+        "voiced": 55,
+        "start_hz": 135.03,
+        "end_hz": 135.16,
+        "mid_F1_hz": 386.6,
+        "mid_F2_hz": 780.1,
+        "mid_pairs": 11,
+        "VOT_ms": null,
+        "peak": 0.728668
+      }
+    },
+    "es:nj'a": {
+      "file": "audio/library/4e321c152989c66e1c163cf80353051d4fe9e7b3bff386b8dae65840360c325f.wav",
+      "sha256": "4e321c152989c66e1c163cf80353051d4fe9e7b3bff386b8dae65840360c325f",
+      "ipa": "njˈa",
+      "target": "nja",
+      "metrics": {
+        "samples": 12309,
+        "ms": 558,
+        "voiced": 83,
+        "start_hz": 134.99,
+        "end_hz": 135.03,
+        "mid_F1_hz": 791.3,
+        "mid_F2_hz": 1400.9,
+        "mid_pairs": 19,
+        "VOT_ms": null,
+        "peak": 0.757538
+      }
+    },
+    "es:sj'a": {
+      "file": "audio/library/abe96ddc338444648418a9d962ea62f8a59717355b242e862db1ed69fc2b0719.wav",
+      "sha256": "abe96ddc338444648418a9d962ea62f8a59717355b242e862db1ed69fc2b0719",
+      "ipa": "sjˈa",
+      "target": "sja",
+      "metrics": {
+        "samples": 13414,
+        "ms": 608,
+        "voiced": 70,
+        "start_hz": 134.99,
+        "end_hz": 135.01,
+        "mid_F1_hz": 780.0,
+        "mid_F2_hz": 1401.6,
+        "mid_pairs": 14,
+        "VOT_ms": null,
+        "peak": 0.832031
+      }
+    },
+    "es:phj'i": {
+      "file": "audio/library/ca0cb6674f77a55940003868adc7c928f94823b59a8120313d6cd0d5fb884028.wav",
+      "sha256": "ca0cb6674f77a55940003868adc7c928f94823b59a8120313d6cd0d5fb884028",
+      "ipa": "phjˈi",
+      "target": "phji",
+      "metrics": {
+        "samples": 12992,
+        "ms": 589,
+        "voiced": 71,
+        "start_hz": 135.06,
+        "end_hz": 135.02,
+        "mid_F1_hz": 287.1,
+        "mid_F2_hz": 2273.2,
+        "mid_pairs": 15,
+        "VOT_ms": null,
+        "peak": 0.79538
+      }
+    },
+    "es:l'u": {
+      "file": "audio/library/fa3cd18a30405efdde0c384dd3558429e46f33287823dc5e1ba473851f08189f.wav",
+      "sha256": "fa3cd18a30405efdde0c384dd3558429e46f33287823dc5e1ba473851f08189f",
+      "ipa": "lˈu",
+      "target": "lu",
+      "metrics": {
+        "samples": 11705,
+        "ms": 531,
+        "voiced": 76,
+        "start_hz": 134.98,
+        "end_hz": 135.03,
+        "mid_F1_hz": 361.5,
+        "mid_F2_hz": 765.7,
+        "mid_pairs": 16,
+        "VOT_ms": null,
+        "peak": 0.708038
+      }
+    },
+    "es:x'o": {
+      "file": "audio/library/aad727b6e9043a07773727a8e93d31aab26cbc8fa0f302c723e6d667571dafd1.wav",
+      "sha256": "aad727b6e9043a07773727a8e93d31aab26cbc8fa0f302c723e6d667571dafd1",
+      "ipa": "xˈo",
+      "target": "xo",
+      "metrics": {
+        "samples": 12205,
+        "ms": 554,
+        "voiced": 59,
+        "start_hz": 134.87,
+        "end_hz": 134.83,
+        "mid_F1_hz": 558.6,
+        "mid_F2_hz": 902.0,
+        "mid_pairs": 15,
+        "VOT_ms": null,
+        "peak": 0.761658
+      }
+    },
+    "es:tj'i": {
+      "file": "audio/library/6de8636407df91798c510282d4b173b7642075fbc5ed90af02db1e232c6e8aed.wav",
+      "sha256": "6de8636407df91798c510282d4b173b7642075fbc5ed90af02db1e232c6e8aed",
+      "ipa": "tjˈi",
+      "target": "tji",
+      "metrics": {
+        "samples": 11421,
+        "ms": 518,
+        "voiced": 71,
+        "start_hz": 134.94,
+        "end_hz": 135.04,
+        "mid_F1_hz": 286.4,
+        "mid_F2_hz": 2272.0,
+        "mid_pairs": 15,
+        "VOT_ms": null,
+        "peak": 0.743286
+      }
+    },
+    "es:tS;'ia": {
+      "file": "audio/library/d906c9d519a09365afbb7870a67c26e20e33c28472b9c63c67a28d7a96e1427a.wav",
+      "sha256": "d906c9d519a09365afbb7870a67c26e20e33c28472b9c63c67a28d7a96e1427a",
+      "ipa": "tɕˈia",
+      "target": "tɕia",
+      "metrics": {
+        "samples": 13817,
+        "ms": 627,
+        "voiced": 80,
+        "start_hz": 134.98,
+        "end_hz": 135.03,
+        "mid_F1_hz": 339.8,
+        "mid_F2_hz": 2102.5,
+        "mid_pairs": 16,
+        "VOT_ms": null,
+        "peak": 0.749359
+      }
+    }
+  },
+  "new": [
+    "U+17266",
+    "U+173CC",
+    "U+17462",
+    "U+1754A",
+    "U+18148",
+    "U+183F5",
+    "U+185B2",
+    "U+187F1",
+    "U+187FB",
+    "U+187FC",
+    "U+18D0C",
+    "U+18D0D",
+    "U+18D1C",
+    "U+18D1E",
+    "U+18D1F"
+  ],
+  "silent": [
+    "U+17026",
+    "U+17034",
+    "U+170D0",
+    "U+17100",
+    "U+17107",
+    "U+17185",
+    "U+171E5",
+    "U+1720E",
+    "U+17216",
+    "U+17252",
+    "U+172B2",
+    "U+172E7",
+    "U+172F4",
+    "U+17313",
+    "U+17315",
+    "U+17316",
+    "U+17324",
+    "U+1736F",
+    "U+173AA",
+    "U+173CD",
+    "U+173D7",
+    "U+173E7",
+    "U+1748A",
+    "U+174CC",
+    "U+174EF",
+    "U+17513",
+    "U+1751F",
+    "U+17583",
+    "U+176F3",
+    "U+176FD",
+    "U+1770C",
+    "U+1771B",
+    "U+1773A",
+    "U+17745",
+    "U+177B9",
+    "U+17847",
+    "U+1784A",
+    "U+1784C",
+    "U+17856",
+    "U+17872",
+    "U+1789C",
+    "U+17917",
+    "U+1798D",
+    "U+179A8",
+    "U+179C2",
+    "U+179C4",
+    "U+17A00",
+    "U+17A1F",
+    "U+17A43",
+    "U+17A7A",
+    "U+17AC6",
+    "U+17AD8",
+    "U+17ADD",
+    "U+17AEA",
+    "U+17B3D",
+    "U+17B59",
+    "U+17B70",
+    "U+17B9C",
+    "U+17C15",
+    "U+17C32",
+    "U+17C5F",
+    "U+17CD7",
+    "U+17CF0",
+    "U+17D36",
+    "U+17D8C",
+    "U+17D92",
+    "U+17DAC",
+    "U+17DCB",
+    "U+17DD2",
+    "U+17DD5",
+    "U+17DF0",
+    "U+17DFD",
+    "U+17E27",
+    "U+17E52",
+    "U+17E92",
+    "U+17E9B",
+    "U+17EE5",
+    "U+17FB0",
+    "U+17FB3",
+    "U+18028",
+    "U+18031",
+    "U+1804B",
+    "U+1808A",
+    "U+180B5",
+    "U+18110",
+    "U+18166",
+    "U+1817D",
+    "U+18189",
+    "U+18190",
+    "U+181A5",
+    "U+1823F",
+    "U+182A5",
+    "U+182F7",
+    "U+1837F",
+    "U+18382",
+    "U+18385",
+    "U+183C5",
+    "U+18403",
+    "U+18433",
+    "U+18443",
+    "U+1845A",
+    "U+18477",
+    "U+184A0",
+    "U+184E7",
+    "U+184F4",
+    "U+18506",
+    "U+1859D",
+    "U+185A1",
+    "U+185BD",
+    "U+185D1",
+    "U+185E6",
+    "U+1869E",
+    "U+186A7",
+    "U+186C4",
+    "U+186E0",
+    "U+186FC",
+    "U+1873F",
+    "U+18749",
+    "U+1875D",
+    "U+18769",
+    "U+1876B",
+    "U+187ED",
+    "U+187EE",
+    "U+187EF",
+    "U+187F0",
+    "U+187F2",
+    "U+187F3",
+    "U+187F4",
+    "U+187F5",
+    "U+187F6",
+    "U+187F7",
+    "U+187F8",
+    "U+187F9",
+    "U+187FA",
+    "U+187FD",
+    "U+187FE",
+    "U+187FF",
+    "U+18D09",
+    "U+18D0A",
+    "U+18D0B",
+    "U+18D0E",
+    "U+18D0F",
+    "U+18D10",
+    "U+18D11",
+    "U+18D12",
+    "U+18D13",
+    "U+18D14",
+    "U+18D15",
+    "U+18D16",
+    "U+18D17",
+    "U+18D18",
+    "U+18D19",
+    "U+18D1A",
+    "U+18D1B",
+    "U+18D1D",
+    "U+18D20"
+  ],
+  "playable": 6021
+}
