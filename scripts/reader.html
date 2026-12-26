@@ -52,7 +52,7 @@ header a{text-decoration:none;font:14px system-ui,sans-serif}
 <section><div id="empty" hidden>未找到匹配字，请调整检索词或筛选条件。</div><div id="body">
 <nav><button id="prev">‹ 上一字</button><span class="meta" id="number"></span><button id="next">下一字 ›</button></nav>
 <div id="head"></div>
-<div id="controls" class="tools"><button id="normal" aria-pressed="true">原演示调</button><button id="flat" aria-pressed="false">统一音高</button><button id="sequence">▶ 三栏连听</button><button id="stop">停止</button></div>
+<div id="controls" class="tools"><button id="normal" aria-pressed="true">原演示调</button><button id="flat" aria-pressed="false">统一音高</button><button id="candidate" aria-pressed="false">龚勋调形假说</button><button id="sequence">▶ 三栏连听</button><button id="stop">停止</button></div>
 <div id="cols" class="cols"></div>
 <div id="status" role="status" class="meta"></div>
 <div id="notes"></div>
@@ -60,7 +60,7 @@ header a{text-decoration:none;font:14px system-ui,sans-serif}
 <h3>英藏写本 · 藏文注音</h3><div id="ms"></div>
 <h3>《番汉合时掌中珠》</h3><div id="positions"></div></div>
 <details><summary>单字调值与连读的限度</summary>
-<p>调类 1、2 对应平、上。龚勋（2025）提出单字平声高降、上声中平的假说，<a href="https://doi.org/10.30184/BCL.202506_18(1).0002">见论文</a>。龚煌城拟音另列，两位学者须区分。原演示调沿用试听包的人为曲线，没有实现这套新假说。统一模式的目标是 135 Hz。单字调不能直接推定句调。</p></details>
+<p>调类 1、2 对应平、上。龚勋（2025）提出单字平声高降、上声中平的假说，<a href="https://doi.org/10.30184/BCL.202506_18(1).0002">见论文</a>。龚煌城音段构拟另列。候选调形使用项目设定的高降或 135 Hz 中平，原演示调沿用试听包曲线。单字调不能直接推定句调。<a href="https://github.com/mangooding/tangut-voice/blob/main/docs/acoustics.md">声学实验</a></p></details>
 <details><summary>盲测资格与证据边界</summary>
 <p>本页列出的注音已查阅，仅作复核。合格的独立盲测为 0 条。未录字位表示样本索引中未列，不能推断原书没有。亲属语言、真人试读和连读声学检查待补。每项材料单独核验，不计算历史真实性百分比。</p></details>
 </div></section></div>
@@ -91,7 +91,7 @@ function play(ids){
   if(!ids.length){$('status').textContent='播放完毕';return}
   const i=ids.shift();
   player.src='data:audio/wav;base64,'+sounds[current.clips[i].sounds[flat]];
-  $('status').textContent='正在播放 · '+names[i]+(flat?' · 统一音高':' · 原演示调');
+  $('status').textContent='正在播放 · '+names[i]+' · '+['原演示调','统一音高','候选调形'][flat];
   player.onended=advance;
   player.play().catch(()=>{if(version===token)$('status').textContent='浏览器未能播放，请用系统浏览器打开后重试。'});
  }
@@ -140,11 +140,13 @@ function show(r){
  $('head').innerHTML='<div class="hero"><div class="glyph">'+esc(r.x)+'</div><div><h2>'+esc(r.name)+'</h2><div class="meta">'+esc(r.code)+'　'+esc(r.lfw)+'　综合韵 '+r.rime+'　调类 '+r.tone+'</div></div></div>';
  $('controls').style.display=sounds.length?'flex':'none';
  $('cols').innerHTML=r.cols.map((v,i)=>{
-  const c=r.clips[i], f=flat?c.ff:c.f;
+  const c=r.clips[i], f=[c.f,c.ff,c.candidate][flat];
   return '<article><small>'+names[i]+'</small><div class="ipa">'+esc(v)+'</div>'+(sounds.length?'<button data-clip="'+i+'">▶ '+(i===2?'简读':'试听')+'</button><small>'+f[0]+' → '+f[1]+' Hz<br>'+c.ms+' ms</small>':'')+'</article>';
  }).join('');
  $('cols').querySelectorAll('button').forEach(btn=>btn.onclick=()=>play([+btn.dataset.clip]));
  $('notes').innerHTML='<p class="meta">'+(sounds.length?'基频为合成有声段首尾各五分之一的中位数。':'当前为无音频版。')+'三宅末数不作声调。</p><div class="note"><b>'+(filters.diff(r)?'李、龚写法有异':'李、龚写法相同')+'</b>　'+esc(r.note)+'</div>';
+ if(flat===2)$('notes').innerHTML='<p class="accent">'+(r.tone===1?'平声高降 · 目标 172 → 105 Hz':'上声中平 · 复用统一档 135 Hz')+'。绝对频率由本项目设定，历史调值未定。</p>'+$('notes').innerHTML;
+ $('notes').innerHTML+='<details><summary>音素替代与控制码</summary><p class="meta">eSpeak NG 的控制码及引擎转写，未作人工音标鉴定。三宅栏为演示简读。</p>'+r.clips.map((c,i)=>'<p>'+names[i]+'　'+esc(c.voice)+'　<code>'+esc(c.ph)+'</code>　'+esc(c.ipa)+'</p>').join('')+'<a href="https://github.com/mangooding/tangut-voice/blob/main/reports/acoustics.tsv">声学测量与文件哈希</a></details>';
  $('rime').innerHTML='韵表序号 '+esc(r.seq)+(r.fan?'　《文海》'+esc(r.wen)+'　反切 <strong>'+esc(r.fan)+'</strong>':'　样本未列反切')+(r.check.length?'<p class="meta">三栏已经逐项对照十九订稿 '+esc(r.check.join('、'))+' 表。</p>':'');
  $('ms').innerHTML=r.sources.length?'<table><tr><th>馆号 · 行位</th><th>West</th><th>Tai</th><th>Stein</th></tr>'+r.sources.map(g=>'<tr><td><a href="https://www.babelstone.co.uk/Tangut/Or_12380_'+Number(g.position.split('·')[0])+'.html">'+esc(g.position)+'</a></td><td>'+esc(g.West)+'</td><td>'+esc(g.Tai)+'</td><td>'+esc(g.Stein1928)+'</td></tr>').join('')+'</table><p class="meta">据 West 对读表复核，未校原件。横线表示未列。多次出现不能算作多份独立证据。</p>':'本批未列藏文注音。';
  if(r.code==='U+17365')$('ms').innerHTML+='<b>11:11 存在异读，保留 rgo 与 rgi 两种转录。</b>';
@@ -153,9 +155,10 @@ function show(r){
  $('positions').innerHTML=Object.entries(r.palm).map(([k,v])=>'<p>'+esc(k)+'　'+esc(v.join('、'))+'</p>').join('')||'本批未列相关字位。';
  if(filters.palm(r))$('positions').innerHTML+='<p class="meta">夏词是词条，左注为注汉字音的西夏字。这里仅定位，不据出现次数判定读音。</p>';
 }
-$('normal').onclick=$('flat').onclick=e=>{
- flat=Number(e.target.id==='flat');$('normal').setAttribute('aria-pressed',String(!flat));$('flat').setAttribute('aria-pressed',String(!!flat));show(current)
-};
+const modes=['normal','flat','candidate'];
+modes.forEach((key,i)=>$(key).onclick=()=>{
+ flat=i;modes.forEach((id,j)=>$(id).setAttribute('aria-pressed',String(i===j)));show(current)
+});
 $('sequence').onclick=()=>play([0,1,2]);$('stop').onclick=halt;
 $('prev').onclick=()=>show(pool[(pool.indexOf(current)+pool.length-1)%pool.length]);
 $('next').onclick=()=>show(pool[(pool.indexOf(current)+1)%pool.length]);

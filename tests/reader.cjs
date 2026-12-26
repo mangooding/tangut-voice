@@ -28,7 +28,9 @@ for(const [f,n] of Object.entries({diff:2,palm:11,fan:8,ms:3,all:20})){
 elements.query.value='U+17365';elements.query.oninput();assert.ok(elements.ms.innerHTML.includes('rgo'));
 elements.query.value='no-match';elements.query.oninput();assert.equal(elements.body.hidden,true);
 elements.reset.onclick();
-for(const mode of ['flat','normal']){
+const candidates=JSON.parse(fs.readFileSync(__dirname+'/../data/candidate.json','utf8'));
+assert.equal(run('sounds.length'),102);
+for(const mode of ['flat','normal','candidate']){
  elements[mode].onclick({target:{id:mode}});
  for(let n=1;n<=20;n++){
   assert.equal(run('current.n'),n);
@@ -38,11 +40,12 @@ for(const mode of ['flat','normal']){
   assert.equal(elements.status.textContent,'播放完毕');
   for(const [i,sys] of ['Li','Gong','Miyake'].entries()){
    const file=String(n).padStart(2,'0')+'_'+run('current.code')+'_'+sys+(mode==='flat'?'_flat':'')+'.wav';
-   const expected=fs.readFileSync(__dirname+'/../audio/'+file).toString('base64');
+   const path=mode==='candidate'?candidates[file.slice(0,-4)].file:'audio/'+file;
+   const expected=fs.readFileSync(__dirname+'/../'+path).toString('base64');
    assert.ok(queue[i]==='data:audio/wav;base64,'+expected,file);
   }
   elements.next.onclick();
  }
 }
 elements.sequence.onclick();elements.stop.onclick();assert.equal(run('player.onended'),null);
-console.log('OK: 20 characters, filters, lookup, 120 clip routes, simulated playback queue and stop');
+console.log('OK: 20 samples, filters, lookup, 180 routes, 102 unique WAV, queue and stop');

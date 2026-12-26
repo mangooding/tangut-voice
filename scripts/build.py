@@ -2,6 +2,7 @@
 import argparse
 import base64
 import csv
+from hashlib import sha256
 import json
 from pathlib import Path
 import wave
@@ -53,14 +54,18 @@ def render(audio):
         if source['records'][r['code']] != r['cols'][::2]:
             raise ValueError(f"Check source readings at {r['code']}")
     sounds = {}
+    candidates = json.loads((ROOT/'data/candidate.json').read_bytes())
     for r in rows:
         r['sources'] = [g for g in glosses if g['code'] == r['code']]
         if not audio:
             continue
         for system, clip in zip(SYSTEMS, r['clips']):
             clip['sounds'] = []
-            for suffix in ('', '_flat'):
-                file = audio / f"{r['n']:02d}_{r['code']}_{system}{suffix}.wav"
+            key = f"{r['n']:02d}_{r['code']}_{system}"
+            variant = candidates[key]
+            clip['candidate'] = variant['f']
+            for file in (audio/(key+'.wav'), audio/(key+'_flat.wav'),
+                         audio/Path(variant['file']).relative_to('audio')):
                 with wave.open(str(file)) as wav:
                     if ((wav.getframerate(), wav.getsampwidth(), wav.getnchannels()) != (22050, 2, 1)
                             or round(wav.getnframes()*1000/22050) != clip['ms']
@@ -68,6 +73,8 @@ def render(audio):
                         raise ValueError(file)
                 raw = file.read_bytes()
                 clip['sounds'].append(sounds.setdefault(raw, len(sounds)))
+            if sha256(raw).hexdigest() != variant['sha256']:
+                raise ValueError(f"Unexpected candidate: {file}")
     page = (ROOT/'scripts/reader.html').read_text('utf-8')
     def safe(data):
         return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')

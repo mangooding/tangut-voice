@@ -118,7 +118,7 @@ def check_audio(page):
                 audioEnds.push(Math.round(player.duration * 1000));
         });
     }""")
-    for mode, count in [("normal", 3), ("flat", 6)]:
+    for mode, count in [("normal", 3), ("flat", 6), ("candidate", 9)]:
         page.locator("#" + mode).click()
         page.locator("#sequence").click()
         page.wait_for_function("""count => window.audioEnds.length === count &&
