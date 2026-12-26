@@ -1,0 +1,259 @@
+{
+  "scope": "已见材料复核，未校写本图版或原书",
+  "retrieved": "2026-12-27 UTC+08",
+  "sources": {
+    "1842": {
+      "url": "https://www.babelstone.co.uk/Tangut/Or_12380_1842.html",
+      "sha256": "d1e851bf60015dfd1cb52944f55660f6e2db8562c2137f12863c9a33b5d7bf8c"
+    },
+    "3909": {
+      "url": "https://www.babelstone.co.uk/Tangut/Or_12380_3909.html",
+      "sha256": "427dbe806f5b1bf6645bb77e4e1162aeed4d699818440833c43d916685652ca6"
+    },
+    "3911": {
+      "url": "https://www.babelstone.co.uk/Tangut/Or_12380_3911.html",
+      "sha256": "a19e7ddc3800b19bc4723a18eccd040d074d8e346404194ba48915cd1a64b1a8"
+    },
+    "early10": {
+      "url": "https://raw.githubusercontent.com/mangooding/tangut-atlas/3c71b5020a42d712e45be0f770949ae13aecdc03/data/early10.tsv",
+      "sha256": "80ac1b4ad1b4f180af65a075f3e17aacfb3dd948ead2a66ff56155ac7f1d93a9"
+    },
+    "rhyme": {
+      "url": "https://raw.githubusercontent.com/nkay0/Tangut-rhyme-dictionaries-data/5feb1ef399041c2749a5c007f4850c6bd53a0c65/tangut%20rhyme%20dictionaries%20data.csv",
+      "sha256": "25f47f08ea77948503472c03b0155ca1b7e5d7c54f3da011d93cfc5a64107f95"
+    }
+  },
+  "local_sha256": {
+    "readings.json": "8538f0ca21a6a63acd3be67739ad1b8444df1b74ee8d99f6e0ddfd89570ca946",
+    "glosses.tsv": "aeb1b02d648537ecdcd4da31d6d326bcbc46f08703b9b8a823263a1de3449e6a",
+    "trials.tsv": "a72176129501844851b5985cca94f2bda1bb5a3bf6c051a6225c197ac72f73f2"
+  },
+  "transcriptions": [
+    {
+      "code": "U+17365",
+      "position": "1842·02:09",
+      "West": "rgi",
+      "Tai": "rgi",
+      "Stein1928": "rgi",
+      "group": "1842",
+      "status": "所列写法相同，区分力未证"
+    },
+    {
+      "code": "U+17365",
+      "position": "1842·08:23",
+      "West": "rgi",
+      "Tai": "rgi",
+      "Stein1928": "rgi",
+      "group": "1842",
+      "status": "所列写法相同，区分力未证"
+    },
+    {
+      "code": "U+17365",
+      "position": "1842·11:11",
+      "West": "rgi",
+      "Tai": "rgi",
+      "Stein1928": "rgo",
+      "group": "1842",
+      "status": "不同写法，未决"
+    },
+    {
+      "code": "U+17D3A",
+      "position": "1842·11:15",
+      "West": "ma",
+      "Tai": "ma",
+      "Stein1928": "ma",
+      "group": "1842",
+      "status": "所列写法相同，区分力未证"
+    },
+    {
+      "code": "U+17D3A",
+      "position": "3909·01:12",
+      "West": "ma",
+      "Tai": "ma",
+      "Stein1928": "—",
+      "group": "3909",
+      "status": "所列写法相同，区分力未证"
+    },
+    {
+      "code": "U+17D3A",
+      "position": "3909·03:08",
+      "West": "ma",
+      "Tai": "ma",
+      "Stein1928": "—",
+      "group": "3909",
+      "status": "所列写法相同，区分力未证"
+    },
+    {
+      "code": "U+17D3A",
+      "position": "3911·03:17",
+      "West": "ma",
+      "Tai": "ma",
+      "Stein1928": "—",
+      "group": "3910+3911",
+      "status": "所列写法相同，区分力未证"
+    },
+    {
+      "code": "U+17449",
+      "position": "3909·02:20",
+      "West": "dmi",
+      "Tai": "d.mi",
+      "Stein1928": "—",
+      "group": "3909",
+      "status": "不同写法，未决"
+    }
+  ],
+  "palm": {
+    "sample_heads": 11,
+    "location_counts": {
+      "正文夏词": 15,
+      "正文左注": 7,
+      "俄影夏词": 23,
+      "俄影左注": 10
+    },
+    "sound_pairs_read": 0,
+    "scope": "四栏分别核位，来源可重合"
+  },
+  "fanqie": [
+    {
+      "code": "U+17FC9",
+      "fanqie": "𗍥𗂿",
+      "seq_head_upper_lower": [
+        "4267",
+        "4281",
+        "1403"
+      ],
+      "same_initial_group": true,
+      "same_rime": true,
+      "same_tone": true,
+      "head_tone": "1",
+      "lower_tone": "1",
+      "note": ""
+    },
+    {
+      "code": "U+17365",
+      "fanqie": "𗿉𘝢",
+      "seq_head_upper_lower": [
+        "4281",
+        "4267",
+        "4134"
+      ],
+      "same_initial_group": true,
+      "same_rime": true,
+      "same_tone": true,
+      "head_tone": "1",
+      "lower_tone": "1",
+      "note": ""
+    },
+    {
+      "code": "U+170BF",
+      "fanqie": "𘅇𗕾",
+      "seq_head_upper_lower": [
+        "1403",
+        "1448",
+        "2627"
+      ],
+      "same_initial_group": true,
+      "same_rime": true,
+      "same_tone": true,
+      "head_tone": "1",
+      "lower_tone": "1",
+      "note": ""
+    },
+    {
+      "code": "U+17D3A",
+      "fanqie": "𗓁𗫂",
+      "seq_head_upper_lower": [
+        "110",
+        "265",
+        "1169"
+      ],
+      "same_initial_group": true,
+      "same_rime": true,
+      "same_tone": true,
+      "head_tone": "1",
+      "lower_tone": "1",
+      "note": ""
+    },
+    {
+      "code": "U+17500",
+      "fanqie": "𗋚𗍺",
+      "seq_head_upper_lower": [
+        "963",
+        "921",
+        "3637"
+      ],
+      "same_initial_group": true,
+      "same_rime": true,
+      "same_tone": true,
+      "head_tone": "1",
+      "lower_tone": "1",
+      "note": ""
+    },
+    {
+      "code": "U+17449",
+      "fanqie": "𘇻𘏁",
+      "seq_head_upper_lower": [
+        "388",
+        "671",
+        "3435"
+      ],
+      "same_initial_group": true,
+      "same_rime": true,
+      "same_tone": true,
+      "head_tone": "1",
+      "lower_tone": "1",
+      "note": ""
+    },
+    {
+      "code": "U+170F0",
+      "fanqie": "𗶡𘏾",
+      "seq_head_upper_lower": [
+        "4728",
+        "4715",
+        "3493"
+      ],
+      "same_initial_group": true,
+      "same_rime": true,
+      "same_tone": true,
+      "head_tone": "1",
+      "lower_tone": "1",
+      "note": ""
+    },
+    {
+      "code": "U+186A2",
+      "fanqie": "𘘤𗒢",
+      "seq_head_upper_lower": [
+        "4132",
+        "4033",
+        "3923"
+      ],
+      "same_initial_group": true,
+      "same_rime": true,
+      "same_tone": false,
+      "head_tone": "2",
+      "lower_tone": "1",
+      "note": "上"
+    }
+  ],
+  "cognates": {
+    "independently_verified": 0
+  },
+  "blind": {
+    "eligible": 0,
+    "denominator": 0,
+    "rate": null,
+    "excluded_groups": [
+      "1842",
+      "3909",
+      "3910+3911"
+    ],
+    "categories": {
+      "可判": 0,
+      "命中": 0,
+      "冲突": 0,
+      "无区分力": 0,
+      "残损": 0,
+      "弃权": 0
+    }
+  }
+}
