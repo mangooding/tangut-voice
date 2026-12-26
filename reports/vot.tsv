@@ -1,0 +1,4 @@
+file	sha256	onset_sample	onset_ms	onset_min_ms	onset_max_ms	r12	r23	status	burst_sample	burst_ms	burst_min_ms	burst_max_ms	vot_ms	vot_min_ms	vot_max_ms	alternate_sample	alternate_ms	alternate_vot_ms
+audio/03_U+170BF_Li_flat.wav	b06339c72a99912bd696fe5cd8783190dded4c6bb2bcddeaa648034cfab68980	1632	74.014	73.016	76.009	0.9729	0.8703	abstain_no_discrete_burst										
+audio/11_U+181AA_Li_flat.wav	1c803ffd9a542e66db5d6ec86f8210c6cf9950dff771ef0ee52d3788f09d8101	1632	74.014	73.016	76.009	0.9813	0.9097	abstain_no_discrete_burst										
+audio/19_U+174C7_Li_flat.wav	7e9bc64341a40e3e26a6388a4a0021750c5ca5a49d153918057d6653477efa7c	2448	111.02	110.023	113.016	0.9723	0.9999	conditional_first_transient	1026	46.531	46.44	46.576	64.49	63.447	66.576	1319	59.819	51.202
