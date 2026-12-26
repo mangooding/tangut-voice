@@ -8,15 +8,18 @@
 - [ŋ/g](../docs/nasal.md)的瞬态方向未能跨环境稳定复现。de 在三元音的初试表现没有推广到 jow，保留原第 08 字。追加的时序线索在其他发音部位也出现。[紧张标记实验](../docs/tense.md)六对通过同码基线的相对操控门槛，保留 30 个负对照和跨音节反例。未采用绝对阈值判定历史音值，实验音不覆盖原库。
 - 在线和离线播放器均有本轮补音、音段实验筛选。1,565 份去重后的 WAV 包含 1,543 种字头样音及实验页另载的 22 种音，仓库另存非网页探针。37 项本地 Python 测试通过。真机、人声、盲听及[待授权事项](../docs/pending.md)不计通过。下一轮优先校原书 6075–6077 的转写差异、同音组歧义及合写词边界。
 
+- [最终部署 4186063](https://github.com/mangooding/tangut-voice/actions/runs/52016002517)通过，已将 U+187F0 的合写证据定位到 UTN 42 第 17 页。Node 逐一核验所有新增路径与 156 个缺音字。[匿名下载](../reports/browser-downloads.json)的首页 848,494 字节、离线版 58,330,858 字节和 ld、ku 实验、ŋ 起音三份 WAV 均为 HTTP 200，SHA-256 与构建一致。GitHub 提示离线包超过 50 MiB 建议值，在线首页按需加载。
+- [线上](../reports/browser-https.json)及[离线](../reports/browser-local.json)各验 Chrome、Edge 和 Chrome 模拟的 Pixel 7、iPhone 15。每组实排 6,177 字，20 次可信播放结束事件。检查 U+173CC、U+18D1F 新音及来源、ku 与 ŋ/g 连听、U+18D20 及 U+187F0 的弃权状态和试诵 MP3 跳转。未发现整页横向溢出。部署组件提示 Node 20 弃用，构建和部署均成功。
+
 ## 第二轮 · 单字试听（存档）
 
 - [冻结方案](../docs/segment-plan.md)在本地提交 a0e6565。15 项指定对立检查通过，9 个交换或复制对照均被拒绝，另列 4 对同码反例。旧第 08 字两段低频周期时间同为 75 ms，该指标无区分力。未做独立历史盲测。详见[实验与复算](../docs/expansion.md)。
 - 逐批覆盖 125/128、998/1,024、6,001/6,177。修复 5 组控制码恢复李栏 109 个栏位，另有 2 组仍拒绝。补入 5 字其他体系读法，逐字列明来源。最终 6,006 字可听，1,542 份可播放 WAV 按内容去重。原 20 字保留三档，扩库 5,986 字采用统一音高。没有把三宅末数当调类。
 - [剩余 171 字](../reports/silent.tsv)中 28 字先核其他体系，63 字校核残缺或疑标，80 字须找新来源。原始条目不推断、不覆盖。下一项先核 28 字的转写，重新设计第 08 字鼻音与塞音的可证伪测量。[设备、参与者及授权](../docs/pending.md)独立跟踪。
-- [网页提交](https://github.com/mangooding/tangut-voice/commit/3fbf82c4ee20909588b2e03696029f1ad0dec14b)。24 项本地 Python 测试通过。Node 核对三档 180 条路径、扩库索引和所有扩库 WAV 字节。本机 [Chrome 与 Edge 离线验收](../reports/browser-local.json)还包括两种手机模拟视口。单文件 57,654,056 字节，GitHub 提示超过建议大小，保留以便直接离线使用。网站首页单独构建，音频按需请求。
+- [网页提交](https://github.com/mangooding/tangut-voice/commit/3fbf82c4ee20909588b2e03696029f1ad0dec14b)。24 项本地 Python 测试通过。Node 核对三档 180 条路径、扩库索引和所有扩库 WAV 字节。本机 [Chrome 与 Edge 离线验收](https://github.com/mangooding/tangut-voice/blob/b604552d733f1427f6b5cda4492901a073c4eebb/reports/browser-local.json)还包括两种手机模拟视口。单文件 57,654,056 字节，GitHub 提示超过建议大小，保留以便直接离线使用。网站首页单独构建，音频按需请求。
 
-- [GitHub Pages 构建与部署](https://github.com/mangooding/tangut-voice/actions/runs/52011817718)均通过。[无参数匿名复验](../reports/browser-downloads.json)覆盖首页 817,856 字节、离线版及 U+17002 两条和 U+17070 一条 WAV，全部返回 HTTP 200，与本地构建 SHA-256 一致。工作流中上游上传组件有 Node 20 弃用提示，本次运行成功。
-- [线上浏览器验收](../reports/browser-https.json)与本地使用同一组测试。Chrome 159、Edge 154 及 Chrome 模拟 Pixel 7、iPhone 15 均以完整自定义字体排出 6,177 字，未出现页面横向溢出。每组收到 12 次可信播放结束事件，含原样本三档、新增双栏及补充读法。U+18D20 无误放按钮。原 MP3 可播放并能从试诵跳到字页。未用此结果代表真机或实际听感。
+- [GitHub Pages 构建与部署](https://github.com/mangooding/tangut-voice/actions/runs/52011817718)均通过。[无参数匿名复验](https://github.com/mangooding/tangut-voice/blob/b604552d733f1427f6b5cda4492901a073c4eebb/reports/browser-downloads.json)覆盖首页 817,856 字节、离线版及 U+17002 两条和 U+17070 一条 WAV，全部返回 HTTP 200，与本地构建 SHA-256 一致。工作流中上游上传组件有 Node 20 弃用提示，本次运行成功。
+- [线上浏览器验收](https://github.com/mangooding/tangut-voice/blob/b604552d733f1427f6b5cda4492901a073c4eebb/reports/browser-https.json)与本地使用同一组测试。Chrome 159、Edge 154 及 Chrome 模拟 Pixel 7、iPhone 15 均以完整自定义字体排出 6,177 字，未出现页面横向溢出。每组收到 12 次可信播放结束事件，含原样本三档、新增双栏及补充读法。U+18D20 无误放按钮。原 MP3 可播放并能从试诵跳到字页。未用此结果代表真机或实际听感。
 
 ## 首轮交付存档
 

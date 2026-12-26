@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-26T21:29:15+00:00",
+  "utc": "2026-12-26T22:09:26+00:00",
   "url": "file:index.html",
   "host": "Windows 10.0.19045 AMD64",
   "playwright": "1.66.1",
@@ -16,7 +16,7 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "59b1c2554ec5fcc2a027deb51381122a855d51484ec51f29e2c93f2c8a15d0d9",
+      "html_sha256": "6dccb65f41cef2d463b101e6c63e5b3c8f2a6757253c4ef645f381a4d3e422d8",
       "hash_source": "local file",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -45,15 +45,31 @@
         547,
         649,
         625,
-        554
+        554,
+        606,
+        627,
+        483,
+        435,
+        581,
+        458,
+        685,
+        637
       ],
       "playback_order": [
         "three sample modes × 3",
         "U+17002 × 2",
-        "U+17070 × 1"
+        "U+17070 × 1",
+        "U+173CC × 1",
+        "U+18D1F × 1",
+        "ku A/D",
+        "ŋ/g × 4"
       ],
-      "silent_checked": "U+18D20",
-      "playable_filter": 6006,
+      "silent_checked": [
+        "U+18D20",
+        "U+187F0"
+      ],
+      "playable_filter": 6021,
+      "recovered_filter": 15,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -67,7 +83,7 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "59b1c2554ec5fcc2a027deb51381122a855d51484ec51f29e2c93f2c8a15d0d9",
+      "html_sha256": "6dccb65f41cef2d463b101e6c63e5b3c8f2a6757253c4ef645f381a4d3e422d8",
       "hash_source": "local file",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -96,15 +112,31 @@
         547,
         649,
         625,
-        554
+        554,
+        606,
+        627,
+        483,
+        435,
+        581,
+        458,
+        685,
+        637
       ],
       "playback_order": [
         "three sample modes × 3",
         "U+17002 × 2",
-        "U+17070 × 1"
+        "U+17070 × 1",
+        "U+173CC × 1",
+        "U+18D1F × 1",
+        "ku A/D",
+        "ŋ/g × 4"
       ],
-      "silent_checked": "U+18D20",
-      "playable_filter": 6006,
+      "silent_checked": [
+        "U+18D20",
+        "U+187F0"
+      ],
+      "playable_filter": 6021,
+      "recovered_filter": 15,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -118,7 +150,7 @@
         "height": 839
       },
       "status": 200,
-      "html_sha256": "59b1c2554ec5fcc2a027deb51381122a855d51484ec51f29e2c93f2c8a15d0d9",
+      "html_sha256": "6dccb65f41cef2d463b101e6c63e5b3c8f2a6757253c4ef645f381a4d3e422d8",
       "hash_source": "local file",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -147,15 +179,31 @@
         547,
         649,
         625,
-        554
+        554,
+        606,
+        627,
+        483,
+        435,
+        581,
+        458,
+        685,
+        637
       ],
       "playback_order": [
         "three sample modes × 3",
         "U+17002 × 2",
-        "U+17070 × 1"
+        "U+17070 × 1",
+        "U+173CC × 1",
+        "U+18D1F × 1",
+        "ku A/D",
+        "ŋ/g × 4"
       ],
-      "silent_checked": "U+18D20",
-      "playable_filter": 6006,
+      "silent_checked": [
+        "U+18D20",
+        "U+187F0"
+      ],
+      "playable_filter": 6021,
+      "recovered_filter": 15,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -169,7 +217,7 @@
         "height": 659
       },
       "status": 200,
-      "html_sha256": "59b1c2554ec5fcc2a027deb51381122a855d51484ec51f29e2c93f2c8a15d0d9",
+      "html_sha256": "6dccb65f41cef2d463b101e6c63e5b3c8f2a6757253c4ef645f381a4d3e422d8",
       "hash_source": "local file",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -198,15 +246,31 @@
         547,
         649,
         625,
-        554
+        554,
+        606,
+        627,
+        483,
+        435,
+        581,
+        458,
+        685,
+        637
       ],
       "playback_order": [
         "three sample modes × 3",
         "U+17002 × 2",
-        "U+17070 × 1"
+        "U+17070 × 1",
+        "U+173CC × 1",
+        "U+18D1F × 1",
+        "ku A/D",
+        "ŋ/g × 4"
       ],
-      "silent_checked": "U+18D20",
-      "playable_filter": 6006,
+      "silent_checked": [
+        "U+18D20",
+        "U+187F0"
+      ],
+      "playable_filter": 6021,
+      "recovered_filter": 15,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
