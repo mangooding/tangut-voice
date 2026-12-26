@@ -1,0 +1,22 @@
+西夏听字  |  二十字拟音对读
+
+解压后用现代浏览器打开「西夏听字.html」。西夏字形及音频已内嵌。播放不需联网，资料出处链接需联网。文件管理器的预览功能可能禁用音频或脚本。也可直接播放 MP3，顺序同网页的李栏。
+建议先选反切组听 𗿉、𗍥、𗂿，再选第 8、17 字试三栏连听。切换统一音高，可减少调型对声韵听辨的干扰。
+
+音频目录
+20 字 × 3 栏 × 2 种音高 = 120 个 WAV 文件。文件名依次为序号、码位、栏名。后缀 _flat 表示统一音高。三宅简读始终是单独设计的演示映射。同音合并后每种音高模式有 41 种不同音频。编码为 22050 Hz 单声道、16 位 PCM。对照表.csv 是带 BOM 的 UTF-8 文件。若表格软件显示方框，请在网页查看字形，或用码位检索。
+第 1 至 3 字为烟雾及反切用字，第 4 至 10 字为常用义字，第 11 至 16 字为六个记音字，第 17 至 20 字按词序 13079、3572 排列。词义不可分摊给每个字。
+
+依据及限制
+万彬《西夏文造字谱》五订稿 v1.5.0（研究编排按 CC BY 4.0 署名，https://creativecommons.org/licenses/by/4.0/ ）。在独立文件中选字、重排、简释、补充合成映射及音频。原始研究文件保持不变。
+https://github.com/mangooding/tangut-atlas/tree/6c47b9902e7c345372aa11fd427be1b82140d491
+复核范围为固定表字段及合成输出，没有逐条回校原书。三栏按上游字段照录，李栏和龚栏的末数均与韵表声调列一致。三宅栏末数单独保留，不能当声调。具体映射、记号、参考文献及读法的局限见网页底部。不能把程序合成样音作为历史语音实录、已证实的调值或学者认可的标准读音。
+调类示意使用两套人为音高，统一音高使用 135 Hz。CSV 的基频为 Praat 测得的有声段首、尾各五分之一中位数，四舍五入至整数。IPA 栏是 eSpeak NG 的转写结果去掉重音符号，仅作控制码核验，不是对实际波形的人工音标鉴定。
+
+复算音频（无需复算即可使用）
+在空目录复制 rebuild 内的文件。tables.json 为五订稿 index.html 中 crossings、paired_words 的核对摘录。按下列固定版本下载两个原料文件，以给定短名放在同目录。脚本只读二者，启动时校验五订稿 legacy/inputs.tsv 中的 SHA-256，再核对 20 字三栏和韵调，另核对后十字对应的两张附表。
+entries.json.gz
+https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-entries.json.gz
+rhyme.csv
+https://github.com/nkay0/Tangut-rhyme-dictionaries-data/blob/5feb1ef399041c2749a5c007f4850c6bd53a0c65/tangut%20rhyme%20dictionaries%20data.csv
+测试环境为 Linux、Python 3.12、FFmpeg（含 libmp3lame）。在隔离环境运行 python -m pip install -r requirements.txt 和 python render.py。音频和 CSV 生成在 kit 子目录。音频使用开源 eSpeak NG 的音素入口及 Praat 的基频层替换和重叠相加法。不同引擎版本可能改变音素表、音色和检测值。
