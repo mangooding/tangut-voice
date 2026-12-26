@@ -48,9 +48,16 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 #poemBtn{color:#923822;border-color:#b38774}.links{display:flex;flex-wrap:wrap;gap:10px 20px;padding-top:12px}
 @media(max-width:580px){header .tag{gap:5px;flex-wrap:wrap}#poemBtn{padding:5px 7px}.poetry{padding:10px}.verse{gap:7px}.verse button{min-width:40px;padding:4px}.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:580px){.tools button{flex-grow:1;padding:7px 4px}.tools button[aria-pressed]{flex-basis:27%}#sequence{flex-basis:58%}#stop{flex-basis:28%}.filters{grid-template-columns:1.1fr 1fr}}
+.cols.expanded{grid-template-columns:repeat(2,minmax(0,1fr))}
+.expanded .only{grid-column:1/-1}.expanded p{font:14px/1.6 system-ui,sans-serif;color:#455e58;margin-top:5px}
+.expanded .ipa{line-height:1.5}.expanded article{overflow-wrap:anywhere}
+#libraryControls .primary:hover{background:#226e63}#libraryControls{justify-content:space-between}
+#libraryControls .meta{margin-right:auto}#libraryControls .meta b{font-size:15px}
+@media(max-width:580px){.expanded p{font-size:12px}.expanded .ipa{font-size:21px}.expanded article{padding:10px}#libraryControls .meta{flex-basis:100%}}
+@media(max-width:580px){header .tag{font-size:12px}header a{font-size:12px}.expanded small{line-height:1.55;display:block}.expanded small .pitch{display:block}}
 </style></head>
 <body><main>
-<header><div><small>TANGUT VOICE</small><h1>西夏语音研究</h1></div><span class="tag">6,177 字检索 · 20 字合成试听 <button id="poemBtn">《将进酒》试诵</button><a href="https://github.com/mangooding/tangut-voice">源码 ↗</a></span></header>
+<header><div><small>TANGUT VOICE</small><h1>西夏语音研究</h1></div><span class="tag">6,177 字检索 · @@COVERAGE@@ <button id="poemBtn">《将进酒》试诵</button><a href="https://github.com/mangooding/tangut-voice">源码 ↗</a></span></header>
 <dialog id="poemDialog" aria-labelledby="poemTitle"><header><h2 id="poemTitle">将进酒 · 四句试译</h2><button id="closePoem">关闭</button>
 <audio id="recitation" controls preload="none"></audio></header>
 <div class="poetry"><p class="meta">李白原诗 · AI 男声试诵 14 秒。现代试译与创作性连读，非历史录音。点字查对拟音。</p>
@@ -58,7 +65,7 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <div class="layout"><aside>
 <div class="filters">
 <input type="search" id="query" aria-label="检索字、释义或码位" placeholder="字形、拟音、码位">
-<select id="filter" aria-label="筛选证据"><option value="all">试听样本</option><option value="lib">全部 6,177 字</option><option value="extra">补排 32 字</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
+<select id="filter" aria-label="筛选证据"><option value="lib">全部 6,177 字</option><option value="playable">可试听</option><option value="different">扩库 · 两种样音</option><option value="other">其他拟音试听</option><option value="silent">暂缺样音</option><option value="all">三栏精听 20 字</option><option value="extra">补排 32 字</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
 </div>
 <div class="row meta"><span id="count"></span><button id="reset">重置</button></div>
 <div id="menu"></div><div id="pages" hidden><button id="back">上页</button><span id="page" class="meta"></span><button id="more">下页</button></div><p class="side meta" id="tip"></p>
@@ -67,6 +74,7 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <nav><button id="prev">‹ 上一字</button><span class="meta" id="number"></span><button id="next">下一字 ›</button></nav>
 <div id="head"></div>
 <div id="controls" class="tools"><button id="normal" aria-pressed="true">原演示调</button><button id="flat" aria-pressed="false">统一音高</button><button id="candidate" aria-pressed="false">龚勋调形假说</button><button id="sequence">▶ 三栏连听</button><button id="stop">停止</button></div>
+<div id="libraryControls" class="tools" hidden><span class="meta"><b>合成近似音</b> · 统一 135 Hz</span><button id="listenBoth" class="primary">▶ 两栏连听</button><button id="stopOpen">停止</button></div>
 <div id="cols" class="cols"></div>
 <div id="status" role="status" class="meta"></div>
 <div id="notes"></div>
@@ -78,7 +86,7 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <details><summary>盲测资格与证据边界</summary>
 <p>本页列出的注音已查阅，仅作复核。合格的独立盲测为 0 条。未录字位表示样本索引中未列，不能推断原书没有。亲属语言、真人试读和连读声学检查待补。每项材料单独核验，不计算历史真实性百分比。</p></details>
 </div></section></div>
-<footer>拟音及韵表据五订稿试听样本。定位参照万彬《西夏文造字谱》十九订稿。所有示范音均为合成近似音，历史调值未定。
+<footer>三栏精听及韵表据五订稿试听样本。定位参照万彬《西夏文造字谱》十九订稿。所有示范音均为合成近似音，历史调值未定。<a href="https://github.com/mangooding/tangut-voice/blob/main/docs/expansion.md">扩库实验与反例</a>
 <div class="links"><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/evidence.md">文献复核</a><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/acoustics.md">声学实验</a><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/vot.md">起声时间</a><a id="download" href="offline.html" download="Tangut-Voice.html" hidden>下载单文件离线版</a></div>
 <details><summary>资料来源与字体许可</summary>
 <p>全库读音据英语 Wiktionary 贡献者（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>），<a href="https://en.wiktionary.org/w/index.php?oldid=79050796">李范文</a>、<a href="https://en.wiktionary.org/w/index.php?oldid=79050797">三宅</a>两栏经 mkpoli 整理，按码位重排，同许可发布。二十字另引龚勋编 <a href="https://github.com/semakosa/tangut-pronunciation-db">Tangut Pronunciation Database</a> 2025-05-07 GHC 栏（Limited Public Use）。<a href="https://github.com/mangooding/tangut-voice/blob/main/SOURCES.md">版本与使用范围</a></p>
@@ -89,6 +97,7 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <script type="application/json" id="openreadings">@@OPEN@@</script>
 <script type="application/json" id="poem">@@POEM@@</script>
 <script type="application/json" id="review">@@REVIEW@@</script>
+<script type="application/json" id="listening">@@LISTENING@@</script>
 <script>
 const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent), sounds=JSON.parse($('audio').textContent);
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -104,8 +113,17 @@ function reviewText(code){
  return '<div class="note"><b>待核对</b>'+issues.map(([kind,seq])=>'<p>'+esc(labels[kind])+(seq?' · 韵表 '+esc(seq):'')+'</p>').join('')+'<a href="https://github.com/mangooding/tangut-voice/blob/main/reports/catalog-review.tsv">逐条记录</a></div>';
 }
 const library=JSON.parse($('inventory').textContent).map((code,i)=>samples.get(code)||{code,x:String.fromCodePoint(parseInt(code.slice(2),16)),idx:i+1,pair:pairs[i]});
-let current=library.find(r=>r.code===location.hash.slice(1).toUpperCase())||rows[0], pool=current.n?rows:library, flat=0, version=0;
-if(!current.n)$('filter').value='lib';
+const bank=JSON.parse($('listening').textContent);
+const schemes={nishida:'西田龙雄',kychanov:'克恰诺夫',sofronov:'索弗罗诺夫'};
+const revisions={nishida:79050798,kychanov:79050795,sofronov:79050799};
+const losses={grade:'末数为等别，未展开',dot:'省略下点标记',below:'省略下划标记',nasal:'鼻音用 n 近似',q:'省略 q 标记',apostrophe:'省略撇号区别',asp:'送气用 h 序列近似',simple:'声母采用简读',lh:'lh 用 hl 近似',central:'用波兰语音库的 ɨ',rhotic:'卷舌用 r 类音近似',r_start:'r 声母随音库近似',glottal:'ꞏ 暂读作 ʔ',no_tone:'未标调类'};
+const reasons={missing:'原栏未列',incomplete:'有缺文或疑标',alternative:'异读未拆分',structure:'音节结构待核',initial:'声母待核',final:'韵母待核',engine_ipa:'引擎转写不符',grade_unknown:'等别待核'};
+const route=(r,i)=>i===3?bank.other[r.code]?.[2]:bank.routes[r.code]?.[i]?.[0];
+const playable=r=>r.n?!!sounds.length:!!(route(r,0)||route(r,1)||route(r,3));
+const different=r=>route(r,0)&&route(r,1)&&route(r,0)!==route(r,1);
+const catalogFilters={lib:()=>true,playable,different,other:r=>!!route(r,3),silent:r=>!playable(r),extra:r=>!!composed[r.code]};
+let current=library.find(r=>r.code===location.hash.slice(1).toUpperCase())||library[2], pool=library, flat=0, version=0;
+if(current.n){pool=rows;$('filter').value='all'}else $('filter').value='lib';
 function halt(){
  version++;player.pause();player.onended=null;player.onerror=null;$('status').textContent='';
 }
@@ -115,8 +133,9 @@ function play(ids){
   if(version!==token)return;
   if(!ids.length){$('status').textContent='播放完毕';return}
   const i=ids.shift();
-  player.src=sounds[current.clips[i].sounds[flat]];
-  $('status').textContent='正在播放 · '+names[i]+' · '+['原演示调','统一音高','候选调形'][flat];
+  const label=current.n?names[i]:i===3?schemes[bank.other[current.code][0]]:names[i*2];
+  player.src=sounds[current.n?current.clips[i].sounds[flat]:bank.clips[route(current,i)][0]];
+  $('status').textContent='正在播放 · '+label+' · '+['原演示调','统一音高','候选调形'][current.n?flat:1];
   player.onended=advance;
   player.onerror=()=>{if(version===token)$('status').textContent='声音加载失败，请检查网络或使用离线版。'};
   player.play().catch(()=>{if(version===token)$('status').textContent='浏览器未能播放，请用系统浏览器打开后重试。'});
@@ -127,21 +146,21 @@ const filters={all:r=>true,fan:r=>!!r.fan,ms:r=>r.ms.length>0,palm:r=>Object.key
 function search(first=false){
  const q=$('query').value.trim().toUpperCase();
  const key=$('filter').value;
- const base=key==='lib'||(q&&key==='all')?library:key==='extra'?library.filter(r=>composed[r.code]):rows.filter(filters[key]);
- pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:r.pair)].some(t=>t&&t.toUpperCase().includes(q))):base;
+ const base=catalogFilters[key]?library.filter(catalogFilters[key]):rows.filter(filters[key]);
+ pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:r.pair),bank.other[r.code]?.[1],...Object.values(bank.pending[r.code]||{})].some(t=>t&&t.toUpperCase().includes(q))):base;
  show(!first&&pool.includes(current)?current:pool[0]);
 }
 function show(r){
  halt();$('body').hidden=!r;$('empty').hidden=!!r;
  const at=Math.max(0,pool.indexOf(r)),start=at-at%20;
- $('count').textContent=pool.length+' 字'+($('query').value&&$('filter').value==='all'?' · 全库检索':'');
- $('tip').textContent=pool===rows?'前 3 字可连看“烟雾”的反切。第 8、17 字适合比较两种起音。输入字形或码位可查全库。':'字头据固定版本逐项收录。选择单字后可复制或查看证据。';
+ $('count').textContent=pool.length.toLocaleString('en-US')+' 字';
+ $('tip').textContent=catalogFilters[$('filter').value]?'选择“三栏精听”可对照原演示调、统一音高和候选调形。':'前 3 字可连看“烟雾”的反切。第 8、17 字适合比较两种起音。重置可查全库。';
  $('pages').hidden=pool.length<=20;$('page').textContent=(start/20+1)+' / '+Math.ceil(pool.length/20);
  $('back').disabled=start===0;$('more').disabled=start+20>=pool.length;
  $('back').onclick=()=>show(pool[start-20]);$('more').onclick=()=>show(pool[start+20]);
  $('menu').replaceChildren(...pool.slice(start,start+20).map(x=>{
   const b=document.createElement('button');b.className=r===x?'active':'';
-  b.innerHTML=esc(x.x)+'<span>'+(x.n?String(x.n).padStart(2,'0'):x.code.slice(2))+'</span>';b.title=(x.name||'字库')+' '+x.code;
+  b.innerHTML=esc(x.x)+'<span>'+(!playable(x)?'缺音':x.n?String(x.n).padStart(2,'0'):x.code.slice(2))+'</span>';b.title=(x.name||'字库')+' '+x.code+(playable(x)?' 可试听':' 缺音');
   b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',String(x===r));b.onclick=()=>show(x);return b;
  }));
  if(!r)return;
@@ -150,18 +169,35 @@ function show(r){
  const menu=$('menu'), b=menu.querySelector('.active');
  menu.scrollLeft=b.offsetLeft-menu.offsetLeft-(menu.clientWidth-b.offsetWidth)/2;
  $('evidence').hidden=!r.n;
+ $('libraryControls').hidden=!!r.n||!playable(r);
+ $('cols').className=r.n?'cols':'cols expanded';
  if(!r.n){
   $('number').textContent='字库 '+r.idx+' / '+library.length;
   $('head').innerHTML='<div class="hero"><div class="glyph">'+esc(r.x)+'</div><div><h2>'+r.code+'</h2><div class="meta">西夏文 · Unicode 字头</div></div></div>';
   $('controls').style.display='none';
-  $('cols').innerHTML=[r.pair[0],null,r.pair[1]].map((s,i)=>{
-   const hint=i===1?'仅在试听样本中逐例引用':!s?'此版本未列':s.includes('?')?'原栏存疑':i===2&&/[1-4]$/.test(s)?'等别 '+s.at(-1):i===0&&/[12]$/.test(s)?'调类 '+s.at(-1):'调类未定';
+  const extra=bank.other[r.code],shared=route(r,0)&&route(r,0)===route(r,1);
+  $('listenBoth').hidden=!different(r);
+  const fields=extra?[...r.pair,null,extra[1]]:r.pair;
+  $('cols').innerHTML=fields.map((s,i)=>{
+   if(i===2)return '';
+   const label=i===3?schemes[extra[0]]:names[i*2],key=route(r,i);
+   const info=bank.clips[key],flags=bank.routes[r.code]?.[i]?.[1]||[];
    const display=s?esc(s.replaceAll('<sub>?</sub>','₍?₎')):'—';
-   return '<article><small>'+names[i]+'</small><div class="ipa">'+display+'</div><small>'+hint+'</small></article>';
+   const hint=i===3?'补充拟音':i===1&&/[1-4]$/.test(s)?'等别 '+s.at(-1):i===0&&/[12]$/.test(s)?'调类 '+s.at(-1):'';
+   const missing=reasons[bank.withheld[r.code]?.[i]]||'未附样音';
+   return '<article'+(i===3?' class="only"':'')+'><small>'+label+(hint?' · '+hint:'')+'</small><div class="ipa">'+display+'</div>'+
+    (info?'<button data-clip="'+i+'" aria-label="试听'+label+'">▶ 试听</button><small>'+info[2]+' ms　<span class="pitch">'+info[3]+' → '+info[4]+' Hz</span></small><p>引擎转写　'+esc(info[1])+'</p><p>'+flags.map(f=>losses[f]).join('，')+'</p>':'<p>'+missing+'</p>')+'</article>';
   }).join('');
-  $('notes').innerHTML='<div class="note">本字尚无审核通过的样音。 <button id="listen">返回试听</button></div><p>字形来源　'+(composed[r.code]?'Tangut Voice Serif 补排 · '+composed[r.code]+'（待独立校形）':'Noto Serif Tangut 2.170')+'</p><p class="meta">拟音据英语 Wiktionary（CC BY-SA 4.0）<a href="https://en.wiktionary.org/w/index.php?oldid=79050796">李栏</a>、<a href="https://en.wiktionary.org/w/index.php?oldid=79050797">三宅栏</a>。三宅末数不作调类。历史调值未定。</p>';
-  $('notes').innerHTML+=reviewText(r.code);
-  $('listen').onclick=$('reset').onclick;return;
+  $('cols').querySelectorAll('button').forEach(btn=>btn.onclick=()=>play([+btn.dataset.clip]));
+  let note=!playable(r)?'本字暂缺可核验的样音。保留原栏，不猜读。':extra?'补充读法与已测音段的引擎转写逐符一致，未验证跨体系音值。':shared?'两栏共用一条录音。合成时省略的区别，不能用这条录音检验。':'请比较音段。统一音高只用于实验，不能据此推定历史声调。';
+  if(!sounds.length)note='当前为无音频版。';
+  if(playable(r)&&(/^[ŋg]/.test(r.pair[0])||/^(ng|g(?!h))/.test(r.pair[1])))note+=' 旧样本 08 的 ŋ 与 g 在起始低频周期时长上未能区分，起音待辨。';
+  if(bank.pending[r.code])note+='<p>其他体系有记录，转写待核，暂不合成。</p>'+Object.entries(bank.pending[r.code]).map(([key,value])=>'<a href="https://en.wiktionary.org/w/index.php?oldid='+revisions[key]+'">'+schemes[key]+'</a>　'+esc(value)).join('　');
+  const sources='<a href="https://en.wiktionary.org/w/index.php?oldid=79050796">李范文</a>、<a href="https://en.wiktionary.org/w/index.php?oldid=79050797">三宅</a>'+(extra?'、<a href="https://en.wiktionary.org/w/index.php?oldid='+extra[3]+'">'+schemes[extra[0]]+'</a>':'');
+  $('notes').innerHTML='<div class="note">'+note+'</div><p class="meta">英语 Wiktionary 贡献者 · '+sources+'（CC BY-SA 4.0）。龚煌城栏仅在 20 字精听中逐例引用。</p>'+reviewText(r.code);
+  const details=[0,1,3].filter(i=>route(r,i)).map(i=>'<p>'+(i===3?schemes[extra[0]]:names[i*2])+'　<code>'+esc(route(r,i))+'</code></p>').join('');
+  $('notes').innerHTML+='<details><summary>音段检验、音库与控制码</summary>'+details+'<p class="meta">eSpeak NG 合成。基频为有声段首尾各五分之一的中位数。引擎转写未作人工鉴定。声母、鼻化和紧张度等对立可能丢失。</p><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/expansion.md">测量、反例与逐字索引</a></details><p class="meta">字形来源　'+(composed[r.code]?'Tangut Voice Serif 补排 · '+esc(composed[r.code])+'（待独立校形）':'Noto Serif Tangut 2.170')+'</p>';
+  return;
  }
  $('number').textContent='样本 '+String(r.n).padStart(2,'0')+' / 20';
  $('head').innerHTML='<div class="hero"><div class="glyph">'+esc(r.x)+'</div><div><h2>'+esc(r.name)+'</h2><div class="meta">'+esc(r.code)+'　'+esc(r.lfw)+'　综合韵 '+r.rime+'　调类 '+r.tone+'</div></div></div>';
@@ -173,6 +209,7 @@ function show(r){
  $('cols').querySelectorAll('button').forEach(btn=>btn.onclick=()=>play([+btn.dataset.clip]));
  $('notes').innerHTML='<p class="meta">'+(sounds.length?'基频为合成有声段首尾各五分之一的中位数。':'当前为无音频版。')+'三宅末数不作声调。</p><div class="note"><b>'+(filters.diff(r)?'李、龚写法有异':'李、龚写法相同')+'</b>　'+esc(r.note)+'</div>';
  if(flat===2)$('notes').innerHTML='<p class="accent">'+(r.tone===1?'平声高降 · 目标 172 → 105 Hz':'上声中平 · 复用统一档 135 Hz')+'。绝对频率由本项目设定，历史调值未定。</p>'+$('notes').innerHTML;
+ if(r.n===8)$('notes').innerHTML+='<p class="accent">统一档 ŋ / g 两栏的低频周期段同为 75 ms，本次指标未能区分起音。</p>';
  $('notes').innerHTML+='<details><summary>音素替代与控制码</summary><p class="meta">eSpeak NG 的控制码及引擎转写，未作人工音标鉴定。三宅栏为演示简读。</p>'+r.clips.map((c,i)=>'<p>'+names[i]+'　'+esc(c.voice)+'　<code>'+esc(c.ph)+'</code>　'+esc(c.ipa)+'</p>').join('')+'<a href="https://github.com/mangooding/tangut-voice/blob/main/reports/acoustics.tsv">声学测量与文件哈希</a></details>';
  $('rime').innerHTML='韵表序号 '+esc(r.seq)+(r.fan?'　《文海》'+esc(r.wen)+'　反切 <strong>'+esc(r.fan)+'</strong>':'　样本未列反切')+(r.check.length?'<p class="meta">三栏已经逐项对照十九订稿 '+esc(r.check.join('、'))+' 表。</p>':'');
  $('ms').innerHTML=r.sources.length?'<table><tr><th>馆号 · 行位</th><th>West</th><th>Tai</th><th>Stein</th></tr>'+r.sources.map(g=>'<tr><td><a href="https://www.babelstone.co.uk/Tangut/Or_12380_'+Number(g.position.split('·')[0])+'.html">'+esc(g.position)+'</a></td><td>'+esc(g.West)+'</td><td>'+esc(g.Tai)+'</td><td>'+esc(g.Stein1928)+'</td></tr>').join('')+'</table><p class="meta">据 West 对读表复核，未校原件。横线表示未列。多次出现不能算作多份独立证据。</p>':'本批未列藏文注音。';
@@ -188,10 +225,11 @@ modes.forEach((key,i)=>$(key).onclick=()=>{
  flat=i;modes.forEach((id,j)=>$(id).setAttribute('aria-pressed',String(i===j)));show(current)
 });
 $('sequence').onclick=()=>play([0,1,2]);$('stop').onclick=halt;
+$('listenBoth').onclick=()=>play([0,1]);$('stopOpen').onclick=halt;
 $('prev').onclick=()=>show(pool[(pool.indexOf(current)+pool.length-1)%pool.length]);
 $('next').onclick=()=>show(pool[(pool.indexOf(current)+1)%pool.length]);
 $('filter').onchange=()=>search(true);$('query').oninput=()=>search();
-$('reset').onclick=()=>{$('query').value='';$('filter').value='all';pool=rows;show(rows[0])};
+$('reset').onclick=()=>{$('query').value='';$('filter').value='lib';pool=library;show(library[2])};
 const poem=JSON.parse($('poem').textContent),dialog=$('poemDialog'),reader=$('recitation');
 $('download').hidden=!poem.url?.startsWith('media/');
 $('poemBtn').onclick=()=>{
@@ -207,7 +245,7 @@ $('poemBtn').onclick=()=>{
   }).join('')+'</span></div>';
  }).join('');
  $('lines').querySelectorAll('button').forEach(b=>b.onclick=()=>{
-   dialog.close();$('filter').value='all';$('query').value=b.dataset.code;search();$('query').focus();
+   dialog.close();$('filter').value='lib';$('query').value=b.dataset.code;search();$('query').focus();
  });
  dialog.showModal();
  history.replaceState(null,'','#poem');

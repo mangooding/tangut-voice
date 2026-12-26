@@ -1,5 +1,6 @@
 from hashlib import sha256
 import json
+import re
 from pathlib import Path
 import shutil
 from tempfile import TemporaryDirectory
@@ -17,11 +18,11 @@ class Release(unittest.TestCase):
             self.assertNotIn("base64,", page)
             self.assertNotIn("@@", page)
             files = list((site/"media").iterdir())
-            self.assertEqual(len(files), 104)
-            self.assertEqual(len([f for f in files if f.suffix == ".wav"]), 102)
+            self.assertEqual(len(files), 1544)
+            self.assertEqual(len([f for f in files if f.suffix == ".wav"]), 1542)
+            self.assertEqual(set(re.findall(r"media/([a-f0-9]{64}\.\w+)", page)), {f.name for f in files})
             for f in files:
                 self.assertEqual(sha256(f.read_bytes()).hexdigest(), f.stem)
-                self.assertIn("media/"+f.name, page)
         self.assertEqual(sha256((ROOT/MP3).read_bytes()).hexdigest(), HASH)
 
     def test_poem(self):

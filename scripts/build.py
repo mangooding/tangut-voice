@@ -94,6 +94,25 @@ def render(audio, site=None):
                 clip['sounds'].append(sounds.setdefault(raw, len(sounds)))
             if sha256(raw).hexdigest() != variant['sha256']:
                 raise ValueError(f"Unexpected candidate: {file}")
+    listening = dict(clips={}, routes={}, other={}, withheld={}, pending={})
+    if audio:
+        index = (ROOT/'data/listening.json').read_bytes()
+        report = json.loads((ROOT/'reports/recheck.json').read_bytes())
+        if sha256(index).hexdigest() != report['index_sha256']:
+            raise ValueError('Unverified listening index')
+        listening = json.loads(index)
+        listening['pending'] = {code: record['forms'] for code, record in report['supplementary_review'].items()
+                                if record['state'] == 'unmodelled'}
+        first = json.loads((ROOT/'reports/expansion.json').read_bytes())
+        listening['withheld'] = {
+            code: {side: reason for side, reason in reasons.items()
+                   if not listening['routes'][code][int(side)]}
+            for code, reasons in first['withheld'].items()}
+        for clip in listening['clips'].values():
+            raw = (audio/'library'/(clip[0]+'.wav')).read_bytes()
+            if sha256(raw).hexdigest() != clip[0]:
+                raise ValueError('Damaged library clip: '+clip[0])
+            clip[0] = sounds.setdefault(raw, len(sounds))
     page = (ROOT/'scripts/reader.html').read_text('utf-8')
     def safe(data):
         return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
@@ -102,6 +121,8 @@ def render(audio, site=None):
             .replace('@@INVENTORY@@', safe(inventory)).replace('@@COMPOSED@@', safe(composed))
             .replace('@@OPEN@@', safe(list(source['records'].values())))
             .replace('@@REVIEW@@', safe(review))
+            .replace('@@LISTENING@@', safe(listening))
+            .replace('@@COVERAGE@@', f"{report['totals']['playable']:,} 字合成试听" if audio else "无音频版")
             .replace('@@POEM@@', safe(poem))
             .replace('@@DATA@@', safe(rows))
             .replace('@@AUDIO@@', safe([asset(raw, 'audio/wav', 'wav') for raw in sounds])))

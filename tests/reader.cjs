@@ -29,7 +29,8 @@ elements.query.value='U+17365';elements.query.oninput();assert.ok(elements.ms.in
 elements.query.value='no-match';elements.query.oninput();assert.equal(elements.body.hidden,true);
 elements.reset.onclick();
 const candidates=JSON.parse(fs.readFileSync(__dirname+'/../data/candidate.json','utf8'));
-assert.equal(run('sounds.length'),102);
+assert.equal(run('sounds.length'),1542);
+elements.filter.value='all';elements.filter.onchange();
 for(const mode of ['flat','normal','candidate']){
  elements[mode].onclick({target:{id:mode}});
  for(let n=1;n<=20;n++){
@@ -56,10 +57,34 @@ assert.ok(elements.cols.innerHTML.includes('do1'));
 elements.query.value='𘴠';elements.query.oninput();assert.equal(run('current.code'),'U+18D20');
 assert.equal(elements.controls.style.display,'none');
 elements.query.value='U+17023';elements.query.oninput();assert.ok(elements.notes.innerHTML.includes('同一字形有多行'));
+elements.query.value='U+17252';elements.query.oninput();assert.ok(elements.notes.innerHTML.includes('ši?'));
+assert.equal(elements.cols.querySelectorAll().length,0);
 elements.reset.onclick();elements.filter.value='extra';elements.filter.onchange();
 assert.equal(run('pool.length'),32);
 elements.reset.onclick();elements.query.value='𘚢';elements.query.oninput();
 assert.ok(elements.rime.innerHTML.includes('反切注'));
 assert.equal(run('poem.lines.flatMap(l=>l.tokens).length'),34);
 assert.equal(run('poem.url'),'data:audio/mpeg;base64,'+fs.readFileSync(__dirname+'/../recordings/将进酒-西夏语男声试诵.mp3').toString('base64'));
-console.log('OK: 20 samples, filters, lookup, 180 routes, 102 unique WAV, queue and stop');
+for(const [key,count] of Object.entries({playable:6006,silent:171,other:5,different:4788})){
+ elements.reset.onclick();elements.filter.value=key;elements.filter.onchange();
+ assert.equal(run('pool.length'),count,key);
+}
+elements.reset.onclick();
+const catalog=JSON.parse(fs.readFileSync(__dirname+'/../data/listening.json','utf8'));
+for(const [key,clip] of Object.entries(catalog.clips)){
+ const raw=fs.readFileSync(__dirname+'/../audio/library/'+clip[0]+'.wav');
+ assert.ok(run('sounds[bank.clips['+JSON.stringify(key)+'][0]]')==='data:audio/wav;base64,'+raw.toString('base64'),key);
+}
+assert.deepEqual(JSON.parse(run('JSON.stringify(bank.routes)')),catalog.routes);
+assert.deepEqual(JSON.parse(run('JSON.stringify(bank.other)')),catalog.other);
+for(const [code,buttons] of Object.entries({'U+17002':2,'U+17070':1,'U+17000':2,'U+18D20':0})){
+ elements.query.value=code;elements.query.oninput();
+ assert.equal(elements.cols.querySelectorAll().length,buttons);
+ assert.equal(elements.listenBoth.hidden,code!=='U+17002');
+ assert.equal(elements.libraryControls.hidden,buttons===0);
+ if(code==='U+17002'){
+  queue=[];elements.listenBoth.onclick();run('player.onended()');run('player.onended()');
+  assert.equal(queue.length,2);assert.ok(queue[0]!==queue[1]);
+ }
+}
+console.log('OK: 6,006 playable heads, 171 withheld, 1,542 distinct WAVs, three sample modes, filters, queue and stop');

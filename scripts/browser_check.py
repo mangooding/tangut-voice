@@ -118,11 +118,27 @@ def check_audio(page, profile):
                 audioEnds.push(Math.round(player.duration * 1000));
         });
     }""")
+    page.locator("#filter").select_option("all")
     for mode, count in [("normal", 3), ("flat", 6), ("candidate", 9)]:
         page.locator("#" + mode).click()
         page.locator("#sequence").click()
         page.wait_for_function("""count => window.audioEnds.length === count &&
             document.querySelector('#status').textContent.includes('播放完毕')""", arg=count)
+    page.locator("#reset").click()
+    page.locator("#filter").select_option("playable")
+    require(page.evaluate("pool.length") == 6006, "Playable count mismatch")
+    page.locator("#query").fill("U+17002")
+    expect_result(page, chr(0x17002))
+    page.locator("#listenBoth").click()
+    page.wait_for_function("audioEnds.length === 11 && document.querySelector('#status').textContent.includes('播放完毕')")
+    page.locator("#query").fill("U+17070")
+    expect_result(page, chr(0x17070))
+    page.locator('[data-clip="3"]').click()
+    page.wait_for_function("audioEnds.length === 12 && document.querySelector('#status').textContent.includes('播放完毕')")
+    page.locator("#reset").click()
+    page.locator("#query").fill("U+18D20")
+    expect_result(page, chr(0x18D20))
+    require(not page.locator("#cols button").count() and page.locator("#libraryControls").is_hidden(), "Silent entry offers audio")
     page.locator("#poemBtn").click()
     page.locator("#poemDialog").wait_for()
     require(page.locator("#lines button").count() == 34, "Incomplete recitation")
@@ -150,6 +166,10 @@ def run(pw, profile, url, text, search_codes):
         page.on("pageerror", lambda error: errors.append(str(error)))
         response = page.goto(url, timeout=60000)
         require(response and response.status == 200, "Expected HTTP 200 or a local file")
+        # The single-file download exceeds Chromium's response body cache.
+        # Hash that exact local file, or the browser response on HTTPS.
+        local = url == (ROOT / "index.html").as_uri()
+        html_hash = sha256((ROOT / "index.html").read_bytes() if local else response.body()).hexdigest()
         page.locator("#head .glyph").wait_for()
         font = font_check(page, text)
         check_width(page)
@@ -163,9 +183,12 @@ def run(pw, profile, url, text, search_codes):
         return {
             "channel": channel, "version": browser.version,
             "emulated_device": device, "viewport_css_px": page.viewport_size,
-            "status": response.status, "html_sha256": sha256(response.body()).hexdigest(),
+            "status": response.status, "html_sha256": html_hash,
+            "hash_source": "local file" if local else "HTTP response",
             "rendered_font": font, "search_by_code_and_char": search_codes,
             "horizontal_overflow": False, "trusted_audio_ended_ms": ended,
+            "playback_order": ["three sample modes × 3", "U+17002 × 2", "U+17070 × 1"],
+            "silent_checked": "U+18D20", "playable_filter": 6006,
             "mp3_duration_s": seconds, "verse_tokens": 34, "audio_prefetch": False,
         }
     finally:
