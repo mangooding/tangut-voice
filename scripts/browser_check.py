@@ -108,7 +108,7 @@ def check_search(page, code):
     page.locator("#reset").click()
 
 
-def check_audio(page):
+def check_audio(page, profile):
     # Observe the reader's Audio instance directly, without replacing play()
     # or triggering synthetic ended events.
     page.evaluate("""() => {
@@ -126,6 +126,8 @@ def check_audio(page):
     page.locator("#poemBtn").click()
     page.locator("#poemDialog").wait_for()
     require(page.locator("#lines button").count() == 34, "Incomplete recitation")
+    if profile in ("iphone", "chrome"):
+        page.screenshot(path=ROOT / f"output/playwright/{profile}-recitation.png")
     require(page.evaluate("document.querySelector('#poemDialog').scrollWidth <= document.querySelector('#poemDialog').clientWidth+1"), "Recitation overflow")
     recording = page.locator("#recitation")
     recording.evaluate("a => a.play()")
@@ -156,7 +158,7 @@ def run(pw, profile, url, text, search_codes):
             check_search(page, code)
         require(not page.evaluate("performance.getEntriesByType('resource').some(r=>/\\.(mp3|wav)$/.test(r.name))"),
                 "Unexpected media preload")
-        ended, seconds = check_audio(page)
+        ended, seconds = check_audio(page, profile)
         require(not errors, f"JavaScript errors: {errors}")
         return {
             "channel": channel, "version": browser.version,
@@ -178,7 +180,7 @@ def main():
     args = parser.parse_args()
     raw = (ROOT / "data/inventory.txt").read_bytes()
     codes = raw.decode("utf-8-sig").splitlines()
-    probes = ["U+17FC9", "U+187F8", "U+18D09"]
+    probes = ["U+17FC9", "U+17023", "U+187F8", "U+18D09"]
     require(len(codes) == len(set(codes)) and set(probes) <= set(codes), "Invalid inventory")
     text = "".join(chr(int(code.removeprefix("U+"), 16)) for code in codes)
     samples = {r["code"] for r in json.loads((ROOT / "data/readings.json").read_text("utf-8"))}

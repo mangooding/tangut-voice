@@ -55,6 +55,7 @@ elements.back.onclick();assert.equal(run('current.code'),'U+17000');
 assert.ok(elements.cols.innerHTML.includes('do1'));
 elements.query.value='𘴠';elements.query.oninput();assert.equal(run('current.code'),'U+18D20');
 assert.equal(elements.controls.style.display,'none');
+elements.query.value='U+17023';elements.query.oninput();assert.ok(elements.notes.innerHTML.includes('同一字形有多行'));
 elements.reset.onclick();elements.filter.value='extra';elements.filter.onchange();
 assert.equal(run('pool.length'),32);
 elements.reset.onclick();elements.query.value='𘚢';elements.query.oninput();

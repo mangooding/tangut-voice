@@ -47,6 +47,7 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 .verse button small{display:block;font:13px/1.4 "DejaVu Sans",sans-serif;color:#733425}
 #poemBtn{color:#923822;border-color:#b38774}.links{display:flex;flex-wrap:wrap;gap:10px 20px;padding-top:12px}
 @media(max-width:580px){header .tag{gap:5px;flex-wrap:wrap}#poemBtn{padding:5px 7px}.poetry{padding:10px}.verse{gap:7px}.verse button{min-width:40px;padding:4px}.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:580px){.tools button{flex-grow:1;padding:7px 4px}.tools button[aria-pressed]{flex-basis:27%}#sequence{flex-basis:58%}#stop{flex-basis:28%}.filters{grid-template-columns:1.1fr 1fr}}
 </style></head>
 <body><main>
 <header><div><small>TANGUT VOICE</small><h1>西夏语音研究</h1></div><span class="tag">6,177 字检索 · 20 字合成试听 <button id="poemBtn">《将进酒》试诵</button><a href="https://github.com/mangooding/tangut-voice">源码 ↗</a></span></header>
@@ -56,7 +57,7 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <div id="lines"></div><p class="meta">按原 MP3 标签分组。34 个字次的转写与 GX202411 文字栏相合，未逐音校听。末句用同一个“白”字对应“雪”的位置，译法待考。<a href="https://github.com/mangooding/tangut-voice/blob/main/docs/recitation.md">审译记录</a></p></div></dialog>
 <div class="layout"><aside>
 <div class="filters">
-<input type="search" id="query" aria-label="检索字、释义或码位" placeholder="字形、烟雾、U+18D20">
+<input type="search" id="query" aria-label="检索字、释义或码位" placeholder="字形、拟音、码位">
 <select id="filter" aria-label="筛选证据"><option value="all">试听样本</option><option value="lib">全部 6,177 字</option><option value="extra">补排 32 字</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
 </div>
 <div class="row meta"><span id="count"></span><button id="reset">重置</button></div>
@@ -87,6 +88,7 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <script type="application/json" id="inventory">@@INVENTORY@@</script><script type="application/json" id="composed">@@COMPOSED@@</script>
 <script type="application/json" id="openreadings">@@OPEN@@</script>
 <script type="application/json" id="poem">@@POEM@@</script>
+<script type="application/json" id="review">@@REVIEW@@</script>
 <script>
 const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent), sounds=JSON.parse($('audio').textContent);
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -94,6 +96,13 @@ const names=['李范文','龚煌城','三宅'], player=new Audio();
 const openPoemAtStart=location.hash==='#poem';
 const samples=new Map(rows.map(r=>[r.code,r])), composed=JSON.parse($('composed').textContent);
 const pairs=JSON.parse($('openreadings').textContent);
+const review=JSON.parse($('review').textContent);
+function reviewText(code){
+ const issues=review[code]||[];
+ if(!issues.length)return '';
+ const labels={multiple_candidates:'同一字形有多行，待分辨异读或异体',code_empty:'原表码位为空',code_mismatch:'字形与码位冲突',no_verified_rhyme:'没有字码一致的韵书记录',wiki_only_li_fanwen:'李栏取自开放表，合编表未收',tone_review_li_fanwen:'李栏末数与韵书调类不同'};
+ return '<div class="note"><b>待核对</b>'+issues.map(([kind,seq])=>'<p>'+esc(labels[kind])+(seq?' · 韵表 '+esc(seq):'')+'</p>').join('')+'<a href="https://github.com/mangooding/tangut-voice/blob/main/reports/catalog-review.tsv">逐条记录</a></div>';
+}
 const library=JSON.parse($('inventory').textContent).map((code,i)=>samples.get(code)||{code,x:String.fromCodePoint(parseInt(code.slice(2),16)),idx:i+1,pair:pairs[i]});
 let current=library.find(r=>r.code===location.hash.slice(1).toUpperCase())||rows[0], pool=current.n?rows:library, flat=0, version=0;
 if(!current.n)$('filter').value='lib';
@@ -151,6 +160,7 @@ function show(r){
    return '<article><small>'+names[i]+'</small><div class="ipa">'+display+'</div><small>'+hint+'</small></article>';
   }).join('');
   $('notes').innerHTML='<div class="note">本字尚无审核通过的样音。 <button id="listen">返回试听</button></div><p>字形来源　'+(composed[r.code]?'Tangut Voice Serif 补排 · '+composed[r.code]+'（待独立校形）':'Noto Serif Tangut 2.170')+'</p><p class="meta">拟音据英语 Wiktionary（CC BY-SA 4.0）<a href="https://en.wiktionary.org/w/index.php?oldid=79050796">李栏</a>、<a href="https://en.wiktionary.org/w/index.php?oldid=79050797">三宅栏</a>。三宅末数不作调类。历史调值未定。</p>';
+  $('notes').innerHTML+=reviewText(r.code);
   $('listen').onclick=$('reset').onclick;return;
  }
  $('number').textContent='样本 '+String(r.n).padStart(2,'0')+' / 20';
@@ -168,6 +178,7 @@ function show(r){
  $('ms').innerHTML=r.sources.length?'<table><tr><th>馆号 · 行位</th><th>West</th><th>Tai</th><th>Stein</th></tr>'+r.sources.map(g=>'<tr><td><a href="https://www.babelstone.co.uk/Tangut/Or_12380_'+Number(g.position.split('·')[0])+'.html">'+esc(g.position)+'</a></td><td>'+esc(g.West)+'</td><td>'+esc(g.Tai)+'</td><td>'+esc(g.Stein1928)+'</td></tr>').join('')+'</table><p class="meta">据 West 对读表复核，未校原件。横线表示未列。多次出现不能算作多份独立证据。</p>':'本批未列藏文注音。';
  if(r.code==='U+17365')$('ms').innerHTML+='<b>11:11 存在异读，保留 rgo 与 rgi 两种转录。</b>';
  if(r.code==='U+186A2')$('rime').innerHTML+='<div class="note"><b>下字与本字调类不同</b>　下字 𗒢（韵表 3923）为调类 1，本字为调类 2。反切注另记「上」，不能单凭下字判调。</div>';
+ $('rime').innerHTML+=reviewText(r.code);
  if(r.ms.length)$('ms').innerHTML+='<p class="meta">Stein 栏指 1928 年书中所载 Laufer 判读。</p>';
  $('positions').innerHTML=Object.entries(r.palm).map(([k,v])=>'<p>'+esc(k)+'　'+esc(v.join('、'))+'</p>').join('')||'本批未列相关字位。';
  if(filters.palm(r))$('positions').innerHTML+='<p class="meta">夏词是词条，左注为注汉字音的西夏字。这里仅定位，不据出现次数判定读音。</p>';

@@ -63,6 +63,10 @@ def render(audio, site=None):
     with (ROOT/'data/composition.tsv').open(encoding='utf-8') as f:
         composed = {r[0]:r[1] for r in list(csv.reader(f, delimiter='\t'))[1:]}
     source = json.loads((ROOT/'data/open-readings.json').read_text('utf-8'))
+    review = {}
+    with (ROOT/'reports/catalog-review.tsv').open(encoding='utf-8') as f:
+        for item in csv.DictReader(f, delimiter='\t'):
+            review.setdefault(item['character_code'], []).append([item['reason'], item['seq']])
     if list(source['records']) != inventory or source['order'] != ['li_fanwen', 'miyake']:
         raise ValueError('Open columns and inventory must align')
     for r in rows:
@@ -97,6 +101,7 @@ def render(audio, site=None):
             .replace('@@OFL@@', (ROOT/'assets/OFL.txt').read_text('utf-8'))
             .replace('@@INVENTORY@@', safe(inventory)).replace('@@COMPOSED@@', safe(composed))
             .replace('@@OPEN@@', safe(list(source['records'].values())))
+            .replace('@@REVIEW@@', safe(review))
             .replace('@@POEM@@', safe(poem))
             .replace('@@DATA@@', safe(rows))
             .replace('@@AUDIO@@', safe([asset(raw, 'audio/wav', 'wav') for raw in sounds])))
