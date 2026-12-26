@@ -1,9 +1,16 @@
 # 版本和来源
 
-选用既有《西夏听字》二十字离线试听包的顺序、三栏、韵调、释义提示、合成 WAV、生成脚本和字体子集。独立重排，补加汉藏文献定位、异读与核验状态。未收入完整字库或影印件。以下原始材料各按其自身许可使用。
+选用既有《西夏听字》二十字离线试听包的顺序、三栏、韵调、释义提示、合成 WAV 与生成脚本。独立重排，补加汉藏文献定位、异读与核验状态。未收入影印件。以下原始材料各按其自身许可使用。
 
 - 万彬《西夏文造字谱》[五订稿](https://github.com/mangooding/tangut-atlas/tree/6c47b9902e7c345372aa11fd427be1b82140d491)和[十九订稿附表](https://github.com/mangooding/tangut-atlas/tree/3c71b5020a42d712e45be0f770949ae13aecdc03/data)。研究编排依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名并标示改编。详见[原说明](https://github.com/mangooding/tangut-atlas/blob/3c71b5020a42d712e45be0f770949ae13aecdc03/NOTICE.md)。本批从 inventory 对码位，从 early10 摘取四栏珠字位，从 ms11 取英藏位置，从 crossings、paired_words 复核样本 11 至 20 的三栏。
 - [mkpoli 拟音表](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-entries.json.gz)，重合成短名 entries.json.gz。[nkay0 韵书数据](https://github.com/nkay0/Tangut-rhyme-dictionaries-data/blob/5feb1ef399041c2749a5c007f4850c6bd53a0c65/tangut%20rhyme%20dictionaries%20data.csv)，短名 rhyme.csv。原合成脚本校验输入指纹。本次使用既有样音，没有重跑合成。
 - Andrew West 编 [Or.12380/1842](https://www.babelstone.co.uk/Tangut/Or_12380_1842.html)、[3909](https://www.babelstone.co.uk/Tangut/Or_12380_3909.html)、[3911](https://www.babelstone.co.uk/Tangut/Or_12380_3911.html) 对读表，摘取 8 处拼写供核对，未独立检阅 Stein 和 Tai 原著。查阅日 2026-12-25。
 - 龚勋（2025），[西夏语调值问题](https://doi.org/10.30184/BCL.202506_18(1).0002)，中国语言学集刊 18(1)，33–58。仅列单字调值假说。
-- Noto Serif Tangut 子集附原试听包的 [SIL OFL 1.1](assets/OFL.txt)。合成近似音由已有 eSpeak NG 与 Praat 流程产生，未包含语音引擎安装包。
+- [mkpoli 对各栏的来源说明](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/README.md)。李、三宅栏经 Wiktionary 贡献者整理，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，此处选字、重排，原读音字符串保留。龚煌城栏取自龚勋编 [Tangut Pronunciation Database](https://doi.org/10.25365/phaidra.654)，2025-05-07，University of Vienna。[Limited Public Use](https://github.com/semakosa/tangut-pronunciation-db/blob/main/LICENSE-DATA.md) 只在此逐例引证及做内部计算，不公开批量转录、可逆映射或整库龚栏音库。nkay0 的韵书表未见整表再分发许可。合成近似音由 eSpeak NG 与 Praat 流程产生，未附引擎和权重。
+
+## 字库与字形
+
+- [inventory.tsv](https://raw.githubusercontent.com/mangooding/tangut-atlas/3c71b5020a42d712e45be0f770949ae13aecdc03/data/inventory.tsv) 据万彬上述十九订稿，提取全部行的码位并校对字符，不按拆字状态删行。校验和见 [核验记录](reports/font.json)。[Unicode License v3](assets/UNICODE-LICENSE.txt) 随附。
+- [NotoSerifTangut-v2.170.zip](https://github.com/notofonts/tangut/releases/download/NotoSerifTangut-v2.170/NotoSerifTangut-v2.170.zip)，使用完整 unhinted TTF。The Noto Project Authors，2022。[SIL OFL 1.1](assets/OFL.txt)。派生字体 Tangut Voice Serif 1.000 保留原字体，另用其部件编排 32 个字，修改名称和元数据，输出单一 WOFF2，同依 OFL。未采用其他字体的受限轮廓。
+- [补排表](data/composition.tsv) 按原字框的千分单位记录各部件的左、下、宽、高。构件参考 Andrew West 等的 [N5217R2](https://www.unicode.org/wg2/docs/n5217r2-Tangut-components-ideographs.pdf)、[N5286](https://www.unicode.org/wg2/docs/n5286_TwoTangutIdeographs.pdf)、[N5303](https://www.unicode.org/wg2/docs/n5303-additionalTangut.pdf)、[N5314](https://www.unicode.org/L2/L2025/25165-wg2-n5314.pdf) 及 mkpoli [主区](https://github.com/mkpoli/tangut-input/blob/7c6e2b7a5ef3b4eb5ce1dfe27dd05e3e5bc37303/data/tangut-newest-ids.tsv)与[补区](https://github.com/mkpoli/tangut-input/blob/7c6e2b7a5ef3b4eb5ce1dfe27dd05e3e5bc37303/data/tangut-supplement-ids.tsv)索引。
+- 校样对照 Unicode [17 主区第 63 页](https://www.unicode.org/charts/PDF/Unicode-17.0/U170-17000.pdf#page=63)、[17 补区](https://www.unicode.org/charts/PDF/Unicode-17.0/U170-18D00.pdf#page=2)、[18 补区](https://www.unicode.org/Public/18.0.0/charts/PDF/U18D00.pdf#page=2)。U+18D14 外框作局部调整。此为排印方案，笔形、间架和异体仍待独立校订。

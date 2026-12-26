@@ -1,0 +1,15 @@
+{
+  "family": "Tangut Voice Serif",
+  "version": "Version 1.000",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tangut)",
+  "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+  "sha256": "6593b690db8ec3616c52d52786b5cfd2f05a6393e66af2ff442fe88a5103c27b",
+  "cmap": 6952,
+  "expected": 6177,
+  "covered": 6177,
+  "missing": [],
+  "atlas_commit": "3c71b5020a42d712e45be0f770949ae13aecdc03",
+  "source_sha256": "86d305f4e499730c24ba9856ede7f9c4ea3ffaf3a533a186995b3bb6305ce830",
+  "inventory_sha256": "b1502ddd5addaac5f95630c87731a73bdd507e5efb369613a86d47548b942961",
+  "fonttools": "4.69.1"
+}

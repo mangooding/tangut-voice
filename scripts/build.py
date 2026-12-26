@@ -41,6 +41,11 @@ def encode(raw):
 
 def render(audio):
     rows, glosses = load()
+    inventory = (ROOT/'data/inventory.txt').read_text('ascii').splitlines()
+    if len(set(inventory)) != 6177 or len(inventory) != 6177 or not {r['code'] for r in rows} <= set(inventory):
+        raise ValueError('Inventory does not match sample')
+    with (ROOT/'data/composition.tsv').open(encoding='utf-8') as f:
+        composed = {r[0]:r[1] for r in list(csv.reader(f, delimiter='\t'))[1:]}
     sounds = {}
     for r in rows:
         r['sources'] = [g for g in glosses if g['code'] == r['code']]
@@ -62,6 +67,7 @@ def render(audio):
         return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     return (page.replace('@@FONT@@', encode((ROOT/'assets/Tangut.woff2').read_bytes()))
             .replace('@@OFL@@', (ROOT/'assets/OFL.txt').read_text('utf-8'))
+            .replace('@@INVENTORY@@', safe(inventory)).replace('@@COMPOSED@@', safe(composed))
             .replace('@@DATA@@', safe(rows)).replace('@@AUDIO@@', safe(list(map(encode, sounds)))))
 
 

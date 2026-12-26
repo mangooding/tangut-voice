@@ -1,0 +1,196 @@
+"""Exercise the same standalone reader locally or via anonymous HTTPS.
+
+Run with Playwright Python and installed Chrome/Edge. Mobile profiles run on
+desktop Chrome. They cannot attest to iOS, Android, IMEs or loudspeakers.
+"""
+import argparse
+from datetime import datetime, timezone
+from hashlib import sha256
+from importlib.metadata import version
+import json
+from pathlib import Path
+import platform
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+PROFILES = {
+    "chrome": ("chrome", None),
+    "edge": ("msedge", None),
+    "pixel": ("chrome", "Pixel 7"),
+    "iphone": ("chrome", "iPhone 15"),
+}
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def font_check(page, text):
+    # CSS.getPlatformFontsForNode reports actual fonts used for text layout,
+    # including fallback. Build one ordinary text node in the reader's font.
+    page.evaluate("""async text => {
+        const probe = document.createElement('div');
+        probe.id = 'inventory-probe';
+        probe.style.fontFamily = getComputedStyle(document.querySelector('#head .glyph')).fontFamily;
+        probe.style.overflowWrap = 'anywhere';
+        probe.textContent = text;
+        document.body.append(probe);
+        probe.getBoundingClientRect();
+        await document.fonts.ready;
+    }""", text)
+    session = page.context.new_cdp_session(page)
+    try:
+        session.send("DOM.enable")
+        session.send("CSS.enable")
+        root = session.send("DOM.getDocument")["root"]["nodeId"]
+        node = session.send("DOM.querySelector", {"nodeId": root, "selector": "#inventory-probe"})
+        fonts = session.send("CSS.getPlatformFontsForNode", node)["fonts"]
+    finally:
+        session.detach()
+        page.locator("#inventory-probe").evaluate("el => el.remove()")
+    require(len(fonts) == 1 and fonts[0]["isCustomFont"] and
+            fonts[0]["postScriptName"] in {"NotoSerifTangut-Regular", "TangutVoiceSerif-Regular"} and
+            fonts[0]["glyphCount"] == len(text), f"Unexpected rendered fonts: {fonts}")
+    return fonts[0]
+
+
+def check_width(page):
+    overflow = page.evaluate("document.documentElement.scrollWidth - innerWidth")
+    require(overflow <= 1, f"Horizontal page overflow: {overflow}px")
+
+
+def expect_result(page, char):
+    page.wait_for_function("""char => document.querySelector('#head .glyph')?.innerText.trim() === char
+        && document.querySelector('#head .glyph').getClientRects().length > 0
+        && document.querySelector('#menu .active')?.textContent.includes(char)""", arg=char)
+    check_width(page)
+
+
+def check_search(page, code):
+    query = page.locator("#query")
+    query.fill("")
+    query.press_sequentially(code)
+    char = chr(int(code[2:], 16))
+    expect_result(page, char)
+    # Explicitly keep clipboard events inside the page. OS clipboard ownership
+    # and contents must not change when this test runs on someone's desktop.
+    copied = page.locator("#head .glyph").evaluate_handle("""el => {
+        const selection = getSelection();
+        selection.selectAllChildren(el);
+        const data = new DataTransfer();
+        const emit = (target, type) => target.dispatchEvent(new ClipboardEvent(type,
+            {clipboardData:data, bubbles:true, cancelable:true}));
+        el.addEventListener('copy', event => {
+            event.clipboardData.setData('text/plain', selection.toString());
+        }, {once:true});
+        emit(el, 'copy');
+        selection.removeAllRanges();
+        return data;
+    }""")
+    page.locator("#reset").click()
+    query.focus()
+    pasted = query.evaluate("""(input, data) => {
+        let text;
+        input.addEventListener('paste', event => {
+            text = event.clipboardData.getData('text/plain');
+        }, {once:true});
+        input.dispatchEvent(new ClipboardEvent('paste',
+            {clipboardData:data, bubbles:true, cancelable:true}));
+        return text;
+    }""", copied)
+    copied.dispose()
+    require(pasted == char, f"Selection round trip failed for {code}")
+    page.keyboard.insert_text(pasted)
+    require(query.input_value() == char, f"Unicode input failed for {code}")
+    expect_result(page, char)
+    page.locator("#reset").click()
+
+
+def check_audio(page):
+    # Observe the reader's Audio instance directly, without replacing play()
+    # or triggering synthetic ended events.
+    page.evaluate("""() => {
+        window.audioEnds = [];
+        player.addEventListener('ended', event => {
+            if (event.isTrusted && player.ended && player.currentTime > 0)
+                audioEnds.push(Math.round(player.duration * 1000));
+        });
+    }""")
+    for mode, count in [("normal", 3), ("flat", 6)]:
+        page.locator("#" + mode).click()
+        page.locator("#sequence").click()
+        page.wait_for_function("""count => window.audioEnds.length === count &&
+            document.querySelector('#status').textContent.includes('播放完毕')""", arg=count)
+    return page.evaluate("window.audioEnds")
+
+
+def run(pw, profile, url, text, search_codes):
+    channel, device = PROFILES[profile]
+    options = pw.devices[device] if device else {"viewport": {"width": 1366, "height": 900}}
+    browser = pw.chromium.launch(channel=channel)
+    try:
+        page = browser.new_page(**options)
+        page.set_default_timeout(10000)
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        response = page.goto(url, timeout=60000)
+        require(response and response.status == 200, "Expected HTTP 200 or a local file")
+        page.locator("#head .glyph").wait_for()
+        font = font_check(page, text)
+        check_width(page)
+        page.screenshot(path=ROOT / f"output/playwright/{profile}.png", full_page=True)
+        for code in search_codes:
+            check_search(page, code)
+        ended = check_audio(page)
+        require(not errors, f"JavaScript errors: {errors}")
+        return {
+            "channel": channel, "version": browser.version,
+            "emulated_device": device, "viewport_css_px": page.viewport_size,
+            "status": response.status, "html_sha256": sha256(response.body()).hexdigest(),
+            "rendered_font": font, "search_by_code_and_char": search_codes,
+            "horizontal_overflow": False, "trusted_audio_ended_ms": ended,
+        }
+    finally:
+        browser.close()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--url", default=(ROOT / "index.html").as_uri())
+    parser.add_argument("--out", type=Path, help="Write the JSON report here")
+    parser.add_argument("--profile", action="append", choices=PROFILES)
+    args = parser.parse_args()
+    raw = (ROOT / "data/inventory.txt").read_bytes()
+    codes = raw.decode("utf-8-sig").splitlines()
+    probes = ["U+17FC9", "U+187F8", "U+18D09"]
+    require(len(codes) == len(set(codes)) and set(probes) <= set(codes), "Invalid inventory")
+    text = "".join(chr(int(code.removeprefix("U+"), 16)) for code in codes)
+    samples = {r["code"] for r in json.loads((ROOT / "data/readings.json").read_text("utf-8"))}
+    others = [code for code in codes if code not in samples]
+    search_codes = list(dict.fromkeys(probes + [others[0], others[-1]]))
+    report = {
+        "utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "url": "file:index.html" if args.url.startswith("file:") else args.url,
+        "host": f"{platform.system()} {platform.version()} {platform.machine()}",
+        "playwright": version("playwright"), "inventory_size": len(codes),
+        "inventory_sha256": sha256(raw).hexdigest(),
+        "scope": ("CDP text layout, selection and in-page DataTransfer with keyboard insertion, "
+                  "trusted HTML audio ended events. OS clipboard, IME, speaker, real mobile "
+                  "devices and Safari not tested."),
+        "profiles": {},
+    }
+    with sync_playwright() as pw:
+        for name in args.profile or PROFILES:
+            report["profiles"][name] = run(pw, name, args.url, text, search_codes)
+    encoded = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
+    if args.out:
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        args.out.write_text(encoded, encoding="utf-8", newline="\n")
+    else:
+        print(encoded, end="")
+
+
+if __name__ == "__main__":
+    main()

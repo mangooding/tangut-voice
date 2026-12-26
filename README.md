@@ -1,6 +1,8 @@
 # 西夏语音研究 · tangut-voice
 
-独立研究项目，版本 0.1.0。打开 index.html 即可离线读字、听音、查证。页面内嵌字体和声音。查阅外部文献时才需要联网。若文件预览不能播放，下载后用浏览器打开。
+独立项目 Tangut Voice · [打开研究页](https://mangooding.github.io/tangut-voice/) · [下载离线版](https://raw.githubusercontent.com/mangooding/tangut-voice/main/index.html)
+
+可直接打开 index.html。全库 6,177 字可输入、复制、按码位检索；其中 20 字有三栏合成近似音。可选「补排 32 字」查看新字形。全库范围以万彬《西夏文造字谱》固定清单为准。合成音不能证明历史音值。
 
 ## 先听哪几个字
 
@@ -41,7 +43,10 @@ node tests/reader.cjs
 
 ## 与文字项目的边界
 
-单独维护版本、源码、实验和录音。本项目未设远端，未发布。引用固定版本的公开字段，运行或重建均不依赖文字项目目录。未来若决定联合展示，可按码位、字典编号和来源版本映射，多音、多义或异写逐条复核。现阶段不回写研究表，不同步发布，也不修改文字项目的版本号。
+单独维护版本、源码、实验和录音。只读引用固定版本的公开字段，运行和重建均不依赖文字项目目录。不回写研究表，不同步发布，不修改文字项目的版本号。
 
-## Codex 交接更新
-本包已用完整字体重建 index.html。历史段落中“字体子集”描述原始 v0.1.0 基线；当前状态以 handoff/STATUS.md 为准。先读 AGENTS.md 和 ROADMAP.md。可运行 `python -m http.server 8000` 后访问 http://localhost:8000/；此为本地地址，不是公开部署。
+## 全字库检验
+
+安装 requirements.txt 所列依赖。用 `python scripts/check_font.py` 复算[逐字表](reports/coverage.tsv)与[缺字表](reports/missing.tsv)。如需从上游重建，按 [SOURCES.md](SOURCES.md) 将 inventory.tsv 与 Noto 发布包放在 private/，依次运行 `python scripts/inventory.py`、`python scripts/make_font.py`、`python scripts/check_font.py --history` 和上方网页构建命令。历史对照需要保留 Git 提交 72de0b6。
+
+已安装 Chrome 和 Edge 的 Windows 主机可运行 `python scripts/browser_check.py --out output/browser.json`，追加 `--url https://mangooding.github.io/tangut-voice/` 测公网。手机视口只模拟布局和触控。阶段验收、失败与待办见 [STATUS](handoff/STATUS.md)。

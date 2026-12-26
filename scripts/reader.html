@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>西夏语音研究 · 二十字对读</title>
+<title>西夏语音研究 · Tangut Voice</title>
 <style>
 @font-face{font-family:Tang;src:url(data:font/woff2;base64,@@FONT@@);font-display:swap;unicode-range:U+17000-18DFF}
 *{box-sizing:border-box}body{margin:0;color:#173e40;background:#f7f4eb;font:16px/1.65 Tang,"Noto Serif CJK SC","Songti SC",serif}
@@ -24,16 +24,30 @@ footer{border-top:1px solid #b8bfaf;padding:16px 0}#status{min-height:24px}#empt
 @media(max-width:760px){main{padding:14px}.layout{display:block;margin:12px 0}.cols{gap:5px}.cols article{padding:7px}.ipa{font-size:18px}
 #menu{display:flex;overflow:auto;padding-bottom:5px}#menu button{min-width:52px;font-size:23px}.glyph{font-size:55px}
 .cols small{font-size:12px}.cols button{padding:6px 2px}.filters{display:grid;grid-template-columns:1fr 1fr;gap:6px}.hero{gap:12px}h2{font-size:21px}.side{display:none}}
+header small{display:block;font:11px/1.5 system-ui,sans-serif;color:#8f3e2b;letter-spacing:.22em;font-weight:650}
+header a{text-decoration:none;font:14px system-ui,sans-serif}
+.tag{color:#54635c;letter-spacing:0}header .tag{display:flex;gap:18px;align-items:center}
+.cols article{min-width:0;border-top-color:#42776a;border-radius:2px}
+.glyph{user-select:all;cursor:text}.hero{margin:15px 0}.hero h2{letter-spacing:.04em}
+.layout{gap:38px}.cols{gap:14px}.cols button{background:#e3eee7;color:#144d43;border-color:#b6d1c3;font-weight:600}
+#pages{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+[hidden]{display:none!important}#sequence{color:white;background:#993c29;border-color:#993c29}
+#menu button:hover:not(.active){border-color:#327368;background:#ecf5ef}
+.cols button:hover{color:white;background:#17564e}#menu .active{background:#17564e}
+#menu .active span{color:#fff}.meta{overflow-wrap:anywhere}h3{padding-top:4px}
+@media(max-width:760px){header .tag{width:100%;justify-content:space-between}.cols{gap:5px}
+ input,select{font-size:16px}.tools button{padding:6px 8px}.cols article{padding:7px}.hero{margin:7px 0}
+ #menu{margin:6px 0}header{gap:6px}#pages{gap:6px}#pages button{min-height:34px}}
 </style></head>
 <body><main>
-<header><h1>西夏语音研究</h1><span class="tag">二十字对读　／　研究样本 01</span></header>
+<header><div><small>TANGUT VOICE</small><h1>西夏语音研究</h1></div><span class="tag">6,177 字检索　·　20 字合成试听 <a href="https://github.com/mangooding/tangut-voice">数据与源码 ↗</a></span></header>
 <div class="layout"><aside>
 <div class="filters">
-<input type="search" id="query" aria-label="检索字、释义或码位" placeholder="烟雾、字形或 U+17FC9">
-<select id="filter" aria-label="筛选证据"><option value="all">全部样本</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
+<input type="search" id="query" aria-label="检索字、释义或码位" placeholder="字形、烟雾、U+18D20">
+<select id="filter" aria-label="筛选证据"><option value="all">试听样本</option><option value="lib">全部 6,177 字</option><option value="extra">补排 32 字</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
 </div>
 <div class="row meta"><span id="count"></span><button id="reset">重置</button></div>
-<div id="menu"></div><p class="side meta">前 3 字可连看“烟雾”的反切。第 8、17 字适合比较两种起音。词组的释义属于整词。</p>
+<div id="menu"></div><div id="pages" hidden><button id="back">上页</button><span id="page" class="meta"></span><button id="more">下页</button></div><p class="side meta" id="tip"></p>
 </aside>
 <section><div id="empty" hidden>未找到匹配字，请调整检索词或筛选条件。</div><div id="body">
 <nav><button id="prev">‹ 上一字</button><span class="meta" id="number"></span><button id="next">下一字 ›</button></nav>
@@ -42,24 +56,29 @@ footer{border-top:1px solid #b8bfaf;padding:16px 0}#status{min-height:24px}#empt
 <div id="cols" class="cols"></div>
 <div id="status" role="status" class="meta"></div>
 <div id="notes"></div>
-<h3>韵书与反切</h3><div id="rime"></div>
+<div id="evidence"><h3>韵书与反切</h3><div id="rime"></div>
 <h3>英藏写本 · 藏文注音</h3><div id="ms"></div>
-<h3>《番汉合时掌中珠》</h3><div id="positions"></div>
+<h3>《番汉合时掌中珠》</h3><div id="positions"></div></div>
 <details><summary>单字调值与连读的限度</summary>
 <p>调类 1、2 对应平、上。龚勋（2025）提出单字平声高降、上声中平的假说，<a href="https://doi.org/10.30184/BCL.202506_18(1).0002">见论文</a>。龚煌城拟音另列，两位学者须区分。原演示调沿用试听包的人为曲线，没有实现这套新假说。统一模式的目标是 135 Hz。单字调不能直接推定句调。</p></details>
 <details><summary>盲测资格与证据边界</summary>
 <p>本页列出的注音已查阅，仅作复核。合格的独立盲测为 0 条。未录字位表示样本索引中未列，不能推断原书没有。亲属语言、真人试读和连读声学检查待补。每项材料单独核验，不计算历史真实性百分比。</p></details>
 </div></section></div>
-<footer>拟音及韵表据五订稿试听样本。定位参照万彬《西夏文造字谱》十九订稿。三宅栏末数不作调类。所有示范音均为合成近似音。
+<footer>拟音及韵表据五订稿试听样本。定位参照万彬《西夏文造字谱》十九订稿。所有示范音均为合成近似音，历史调值未定。
 <details><summary>资料来源与字体许可</summary>
-<p>研究编排按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名。选字、重排及加注后独立呈现。<a href="https://github.com/mangooding/tangut-atlas/tree/6c47b9902e7c345372aa11fd427be1b82140d491">五订稿</a> · <a href="https://github.com/mangooding/tangut-atlas/tree/3c71b5020a42d712e45be0f770949ae13aecdc03/data">十九订稿附表</a> · <a href="https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8">原拟音栏</a> · <a href="https://github.com/nkay0/Tangut-rhyme-dictionaries-data/tree/5feb1ef399041c2749a5c007f4850c6bd53a0c65">韵表</a> · <a href="https://www.babelstone.co.uk/Tangut/TangutTibetan.html">Andrew West 藏文转录索引</a>。Noto Serif Tangut 子集。</p><pre>@@OFL@@</pre></details></footer>
+<p>李、三宅读音据 Wiktionary 贡献者（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>），龚煌城栏据龚勋编 <a href="https://github.com/semakosa/tangut-pronunciation-db">Tangut Pronunciation Database</a> 2025-05-07 GHC 栏（Limited Public Use）。经 mkpoli 整理，选取二十字供比较。<a href="https://github.com/mangooding/tangut-voice/blob/main/SOURCES.md">版本与使用范围</a></p>
+<p>研究编排按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名。选字、重排及加注后独立呈现。<a href="https://github.com/mangooding/tangut-atlas/tree/6c47b9902e7c345372aa11fd427be1b82140d491">五订稿</a> · <a href="https://github.com/mangooding/tangut-atlas/tree/3c71b5020a42d712e45be0f770949ae13aecdc03/data">十九订稿附表</a> · <a href="https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8">原拟音栏</a> · <a href="https://github.com/nkay0/Tangut-rhyme-dictionaries-data/tree/5feb1ef399041c2749a5c007f4850c6bd53a0c65">韵表</a> · <a href="https://www.babelstone.co.uk/Tangut/TangutTibetan.html">Andrew West 藏文转录索引</a>。网页内嵌 Tangut Voice Serif 1.000，基于 Noto Serif Tangut 2.170，补排 32 字。<a href="https://github.com/mangooding/tangut-voice/blob/main/reports/font.json">字形核验</a>。</p><pre>@@OFL@@</pre></details></footer>
 </main>
 <script type="application/json" id="data">@@DATA@@</script><script type="application/json" id="audio">@@AUDIO@@</script>
+<script type="application/json" id="inventory">@@INVENTORY@@</script><script type="application/json" id="composed">@@COMPOSED@@</script>
 <script>
 const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent), sounds=JSON.parse($('audio').textContent);
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const names=['李范文','龚煌城','三宅'], player=new Audio();
-let current=rows.find(r=>r.code===location.hash.slice(1))||rows[0], pool=rows, flat=0, version=0;
+const samples=new Map(rows.map(r=>[r.code,r])), composed=JSON.parse($('composed').textContent);
+const library=JSON.parse($('inventory').textContent).map((code,i)=>samples.get(code)||{code,x:String.fromCodePoint(parseInt(code.slice(2),16)),idx:i+1});
+let current=library.find(r=>r.code===location.hash.slice(1).toUpperCase())||rows[0], pool=current.n?rows:library, flat=0, version=0;
+if(!current.n)$('filter').value='lib';
 function halt(){
  version++;player.pause();player.onended=null;player.onerror=null;$('status').textContent='';
 }
@@ -79,21 +98,37 @@ function play(ids){
 const filters={all:r=>true,fan:r=>!!r.fan,ms:r=>r.ms.length>0,palm:r=>Object.keys(r.palm).length>0,diff:r=>r.cols[0]!==r.cols[1]};
 function search(){
  const q=$('query').value.trim().toUpperCase();
- pool=rows.filter(r=>filters[$('filter').value](r)&&[r.x,r.name,r.code,r.lfw,...r.cols].some(t=>t.toUpperCase().includes(q)));
+ const key=$('filter').value;
+ const base=key==='lib'||(q&&key==='all')?library:key==='extra'?library.filter(r=>composed[r.code]):rows.filter(filters[key]);
+ pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:[])].some(t=>t.toUpperCase().includes(q))):base;
  show(pool.includes(current)?current:pool[0]);
 }
 function show(r){
  halt();$('body').hidden=!r;$('empty').hidden=!!r;
- $('count').textContent=pool.length+' / '+rows.length+' 字';
- $('menu').replaceChildren(...pool.map(x=>{
+ const at=Math.max(0,pool.indexOf(r)),start=at-at%20;
+ $('count').textContent=pool.length+' 字'+($('query').value&&$('filter').value==='all'?' · 全库检索':'');
+ $('tip').textContent=pool===rows?'前 3 字可连看“烟雾”的反切。第 8、17 字适合比较两种起音。输入字形或码位可查全库。':'字头据固定版本逐项收录。选择单字后可复制或查看证据。';
+ $('pages').hidden=pool.length<=20;$('page').textContent=(start/20+1)+' / '+Math.ceil(pool.length/20);
+ $('back').disabled=start===0;$('more').disabled=start+20>=pool.length;
+ $('back').onclick=()=>show(pool[start-20]);$('more').onclick=()=>show(pool[start+20]);
+ $('menu').replaceChildren(...pool.slice(start,start+20).map(x=>{
   const b=document.createElement('button');b.className=r===x?'active':'';
-  b.innerHTML=esc(x.x)+'<span>'+String(x.n).padStart(2,'0')+'</span>';b.title=x.name+' '+x.code;
+  b.innerHTML=esc(x.x)+'<span>'+(x.n?String(x.n).padStart(2,'0'):x.code.slice(2))+'</span>';b.title=(x.name||'字库')+' '+x.code;
   b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',String(x===r));b.onclick=()=>show(x);return b;
  }));
  if(!r)return;
  current=r;
+ if(typeof history!=='undefined' && location.hash!=='#'+r.code)history.replaceState(null,'','#'+r.code);
  const menu=$('menu'), b=menu.querySelector('.active');
  menu.scrollLeft=b.offsetLeft-menu.offsetLeft-(menu.clientWidth-b.offsetWidth)/2;
+ $('evidence').hidden=!r.n;
+ if(!r.n){
+  $('number').textContent='字库 '+r.idx+' / '+library.length;
+  $('head').innerHTML='<div class="hero"><div class="glyph">'+esc(r.x)+'</div><div><h2>'+r.code+'</h2><div class="meta">西夏文 · Unicode 字头</div></div></div>';
+  $('controls').style.display='none';$('cols').innerHTML='';
+  $('notes').innerHTML='<div class="note">本字尚无审核通过的样音。<button id="listen">返回试听</button></div><p>字形来源　'+(composed[r.code]?'Tangut Voice Serif 补排 · '+composed[r.code]+'（待独立校形）':'Noto Serif Tangut 2.170')+'</p>';
+  $('listen').onclick=$('reset').onclick;return;
+ }
  $('number').textContent='样本 '+String(r.n).padStart(2,'0')+' / 20';
  $('head').innerHTML='<div class="hero"><div class="glyph">'+esc(r.x)+'</div><div><h2>'+esc(r.name)+'</h2><div class="meta">'+esc(r.code)+'　'+esc(r.lfw)+'　综合韵 '+r.rime+'　调类 '+r.tone+'</div></div></div>';
  $('controls').style.display=sounds.length?'flex':'none';

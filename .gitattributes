@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.woff2 binary
+*.mp3 binary
+*.wav binary
+assets/OFL.txt -text
+assets/UNICODE-LICENSE.txt -text
