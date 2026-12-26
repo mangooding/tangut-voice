@@ -1,0 +1,363 @@
+{
+  "parameters": {
+    "eSpeak_NG": "1.52.0",
+    "seed": 1729,
+    "speed": 108,
+    "pitch_parameter": 53,
+    "target_Hz": 135,
+    "sampling_Hz": 22050,
+    "filter": "Butterworth order 2, 68–7800 Hz, causal",
+    "trim": 0.002,
+    "pad": [
+      1000,
+      1700
+    ],
+    "praat": "6.1.38",
+    "python": "3.12.13",
+    "os": "Windows",
+    "dependencies": {
+      "espeakng-loader": "0.2.4",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "praat-parselmouth": "0.4.7"
+    },
+    "source_sha256": {
+      "scripts/segments.py": "8f6c77bbf9c4425082ea5e1a7fd55594ca883374b007a47a7851a61a67c36082",
+      "scripts/phonemes.py": "f4ba3477a333b46d6bc26b96f71734830e412519221cefd175681fa55e545c58",
+      "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+      "synthesis/engine.py": "a8a5186e79ac8877eff32ab4d93b9e63fd758464f4da9864ab1ca2bd995a71ca",
+      "docs/segment-plan.md": "b9e2961d065717aa7f67fa00dbb0806221211f5b2e6288c92d29437f975142ea",
+      "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f"
+    }
+  },
+  "plan_sha256": "4b4def03c817442124e191a3d550a3f8cd662d25c38de4917ae80f3d633636a7",
+  "script_sha256": "bb937ab8eae967e760893b8343b8219a6a834ab2abb9a982fb68a99097b8f0ab",
+  "probes": {
+    "lde": {
+      "voice": "es",
+      "ph": "ld'e",
+      "target": "lde",
+      "ipa": "lðˈe",
+      "issues": [
+        "engine_ipa"
+      ]
+    },
+    "le": {
+      "voice": "es",
+      "ph": "l'e",
+      "target": "le",
+      "ipa": "lˈe",
+      "issues": [],
+      "sha256": "3c6bbb6afbf46c27e58f8cf8d7c43ef3f0bbfcd2470fff2c1e46e7be57e76e0f",
+      "metrics": {
+        "samples": 11234,
+        "ms": 509,
+        "voiced": 72,
+        "start_hz": 134.95,
+        "end_hz": 135.02,
+        "mid_F1_hz": 496.4,
+        "mid_F2_hz": 1886.9,
+        "mid_pairs": 16,
+        "VOT_ms": null,
+        "peak": 0.743011
+      },
+      "score": 0.8779,
+      "location_ms": 195.556
+    },
+    "lda": {
+      "voice": "es",
+      "ph": "ld'a",
+      "target": "lda",
+      "ipa": "lðˈa",
+      "issues": [
+        "engine_ipa"
+      ]
+    },
+    "la": {
+      "voice": "es",
+      "ph": "l'a",
+      "target": "la",
+      "ipa": "lˈa",
+      "issues": [],
+      "sha256": "48908c8715fe19b6894d5f5387765ce691cbdfdb1dce8899c8c71603760bb50f",
+      "metrics": {
+        "samples": 11241,
+        "ms": 510,
+        "voiced": 73,
+        "start_hz": 134.97,
+        "end_hz": 134.89,
+        "mid_F1_hz": 788.9,
+        "mid_F2_hz": 1401.9,
+        "mid_pairs": 17,
+        "VOT_ms": null,
+        "peak": 0.762482
+      },
+      "score": 1.052,
+      "location_ms": 188.571
+    },
+    "ldu": {
+      "voice": "es",
+      "ph": "ld'u",
+      "target": "ldu",
+      "ipa": "lðˈu",
+      "issues": [
+        "engine_ipa"
+      ]
+    },
+    "lu": {
+      "voice": "es",
+      "ph": "l'u",
+      "target": "lu",
+      "ipa": "lˈu",
+      "issues": [],
+      "sha256": "003475d7d22fd8438a7060d6db3e4c693ff4439d817cfef2c9319492e0a3ff59",
+      "metrics": {
+        "samples": 11712,
+        "ms": 531,
+        "voiced": 76,
+        "start_hz": 134.95,
+        "end_hz": 135.02,
+        "mid_F1_hz": 361.2,
+        "mid_F2_hz": 771.6,
+        "mid_pairs": 16,
+        "VOT_ms": null,
+        "peak": 0.694214
+      },
+      "score": 0.5859,
+      "location_ms": 188.571
+    },
+    "tsjwək": {
+      "voice": "es",
+      "ph": "tsjw'@k",
+      "target": "tsjwək",
+      "ipa": "tsjwˈək",
+      "issues": [],
+      "sha256": "c409d455cd6bda1fb3363441c0563eb44a741c216f5b9ec177fda6acf9a66815",
+      "metrics": {
+        "samples": 16382,
+        "ms": 743,
+        "voiced": 73,
+        "start_hz": 135.02,
+        "end_hz": 135.01,
+        "mid_F1_hz": 456.0,
+        "mid_F2_hz": 1076.3,
+        "mid_pairs": 17,
+        "VOT_ms": null,
+        "peak": 0.849976
+      },
+      "score": 96.0771,
+      "location_ms": 637.551
+    },
+    "tsjwə": {
+      "voice": "es",
+      "ph": "tsjw'@",
+      "target": "tsjwə",
+      "ipa": "tsjwˈə",
+      "issues": [],
+      "sha256": "d8398e6fa0af4776006004f90cecbb11cff78ec2033259e19ac0a867d0fa5187",
+      "metrics": {
+        "samples": 14737,
+        "ms": 668,
+        "voiced": 80,
+        "start_hz": 135.03,
+        "end_hz": 134.98,
+        "mid_F1_hz": 471.1,
+        "mid_F2_hz": 1122.7,
+        "mid_pairs": 16,
+        "VOT_ms": null,
+        "peak": 0.849976
+      },
+      "score": 6.0034,
+      "location_ms": 582.676
+    },
+    "tak": {
+      "voice": "es",
+      "ph": "t'ak",
+      "target": "tak",
+      "ipa": "tˈak",
+      "issues": [],
+      "sha256": "22c81767d1819c1703fb771350d913393ba32b63f810b86dc5b026024c1e84a2",
+      "metrics": {
+        "samples": 11565,
+        "ms": 524,
+        "voiced": 48,
+        "start_hz": 135.03,
+        "end_hz": 134.98,
+        "mid_F1_hz": 804.4,
+        "mid_F2_hz": 1394.8,
+        "mid_pairs": 12,
+        "VOT_ms": null,
+        "peak": 0.849976
+      },
+      "score": 104.7846,
+      "location_ms": 427.029
+    },
+    "ta": {
+      "voice": "es",
+      "ph": "t'a",
+      "target": "ta",
+      "ipa": "tˈa",
+      "issues": [],
+      "sha256": "82a3cf3aa5e33343b08356eb3b832200d53778a4f1f7884801eb5805d3df350f",
+      "metrics": {
+        "samples": 9772,
+        "ms": 443,
+        "voiced": 54,
+        "start_hz": 134.96,
+        "end_hz": 135.03,
+        "mid_F1_hz": 803.7,
+        "mid_F2_hz": 1394.8,
+        "mid_pairs": 14,
+        "VOT_ms": null,
+        "peak": 0.705383
+      },
+      "score": 11.5873,
+      "location_ms": 363.175
+    },
+    "mik": {
+      "voice": "es",
+      "ph": "m'ik",
+      "target": "mik",
+      "ipa": "mˈik",
+      "issues": [],
+      "sha256": "2d3be5179fe78504bd7f97cf7bac5f90fb140fb53b9ce01b89f197ea127ad741",
+      "metrics": {
+        "samples": 13455,
+        "ms": 610,
+        "voiced": 70,
+        "start_hz": 134.99,
+        "end_hz": 135.01,
+        "mid_F1_hz": 291.0,
+        "mid_F2_hz": 2269.8,
+        "mid_pairs": 14,
+        "VOT_ms": null,
+        "peak": 0.849976
+      },
+      "score": 113.2256,
+      "location_ms": 515.828
+    },
+    "mi": {
+      "voice": "es",
+      "ph": "m'i",
+      "target": "mi",
+      "ipa": "mˈi",
+      "issues": [],
+      "sha256": "2b16d25c304c605b13d1fd6406440c734e16bee06ac031d1e72df2bc3b9edda4",
+      "metrics": {
+        "samples": 11898,
+        "ms": 540,
+        "voiced": 79,
+        "start_hz": 135.02,
+        "end_hz": 135.0,
+        "mid_F1_hz": 289.3,
+        "mid_F2_hz": 2271.1,
+        "mid_pairs": 19,
+        "VOT_ms": null,
+        "peak": 0.751831
+      },
+      "score": 13.6565,
+      "location_ms": 460.952
+    },
+    "es-lɑɦ": {
+      "voice": "es",
+      "ph": "l'Ah<",
+      "target": "lɑɦ",
+      "ipa": "l",
+      "issues": [
+        "engine_ipa"
+      ]
+    },
+    "en-lɑɦ": {
+      "voice": "en",
+      "ph": "l'Ah<",
+      "target": "lɑɦ",
+      "ipa": "l",
+      "issues": [
+        "engine_ipa"
+      ]
+    },
+    "de-lɑɦ": {
+      "voice": "de",
+      "ph": "l'Ah<",
+      "target": "lɑɦ",
+      "ipa": "lˈɑh",
+      "issues": [
+        "engine_ipa"
+      ]
+    }
+  },
+  "results": {
+    "ld": {
+      "minimum": 6,
+      "tests": [
+        {
+          "pair": [
+            "lde",
+            "le"
+          ],
+          "delta": null,
+          "passed": false,
+          "reversed_passed": null,
+          "copied_passed": null
+        },
+        {
+          "pair": [
+            "lda",
+            "la"
+          ],
+          "delta": null,
+          "passed": false,
+          "reversed_passed": null,
+          "copied_passed": null
+        },
+        {
+          "pair": [
+            "ldu",
+            "lu"
+          ],
+          "delta": null,
+          "passed": false,
+          "reversed_passed": null,
+          "copied_passed": null
+        }
+      ],
+      "eligible": false
+    },
+    "k": {
+      "minimum": 20,
+      "tests": [
+        {
+          "pair": [
+            "tsjwək",
+            "tsjwə"
+          ],
+          "delta": 90.0737,
+          "passed": true,
+          "reversed_passed": false,
+          "copied_passed": false
+        },
+        {
+          "pair": [
+            "tak",
+            "ta"
+          ],
+          "delta": 93.1973,
+          "passed": true,
+          "reversed_passed": false,
+          "copied_passed": false
+        },
+        {
+          "pair": [
+            "mik",
+            "mi"
+          ],
+          "delta": 99.5691,
+          "passed": true,
+          "reversed_passed": false,
+          "copied_passed": false
+        }
+      ],
+      "eligible": true
+    }
+  }
+}
