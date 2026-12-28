@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-26T22:11:01+00:00",
-  "url": "https://mangooding.github.io/tangut-voice/?rev=4186063e0f488285bb8f39770c3768b357032ab8",
+  "utc": "2026-12-28T06:26:22+00:00",
+  "url": "https://mangooding.github.io/tangut-voice/?rev=aac15b27cb6da97e44440ac07483f6117ef6d77e",
   "host": "Windows 10.0.19045 AMD64",
   "playwright": "1.66.1",
   "inventory_size": 6177,
@@ -16,7 +16,7 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "db96c84f2b16a10712b65e0035d0c5f6bc73c2e8779e9f3aa73566525342f88f",
+      "html_sha256": "d7fdbdb743e0da8a8292a4f91bde18ad466256dbf566c78da8018bb41373ad6e",
       "hash_source": "HTTP response",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -53,7 +53,19 @@
         581,
         458,
         685,
-        637
+        637,
+        787,
+        743,
+        489,
+        610,
+        515,
+        622,
+        403,
+        455,
+        455,
+        160,
+        160,
+        160
       ],
       "playback_order": [
         "three sample modes × 3",
@@ -62,8 +74,15 @@
         "U+173CC × 1",
         "U+18D1F × 1",
         "ku A/D",
-        "ŋ/g × 4"
+        "ŋ/g × 4",
+        "6077 × 2",
+        "U+187F0 expansion × 3",
+        "U+18D0F witness × 1",
+        "tense ABX × 3",
+        "ŋ/g window ABX × 3"
       ],
+      "unknown_grade_checked": "U+171E5",
+      "abx_abstention": true,
       "silent_checked": [
         "U+18D20",
         "U+187F0"
@@ -83,7 +102,7 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "db96c84f2b16a10712b65e0035d0c5f6bc73c2e8779e9f3aa73566525342f88f",
+      "html_sha256": "d7fdbdb743e0da8a8292a4f91bde18ad466256dbf566c78da8018bb41373ad6e",
       "hash_source": "HTTP response",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -120,7 +139,19 @@
         581,
         458,
         685,
-        637
+        637,
+        787,
+        743,
+        489,
+        610,
+        515,
+        622,
+        435,
+        483,
+        483,
+        160,
+        160,
+        160
       ],
       "playback_order": [
         "three sample modes × 3",
@@ -129,8 +160,15 @@
         "U+173CC × 1",
         "U+18D1F × 1",
         "ku A/D",
-        "ŋ/g × 4"
+        "ŋ/g × 4",
+        "6077 × 2",
+        "U+187F0 expansion × 3",
+        "U+18D0F witness × 1",
+        "tense ABX × 3",
+        "ŋ/g window ABX × 3"
       ],
+      "unknown_grade_checked": "U+171E5",
+      "abx_abstention": true,
       "silent_checked": [
         "U+18D20",
         "U+187F0"
@@ -150,7 +188,7 @@
         "height": 839
       },
       "status": 200,
-      "html_sha256": "db96c84f2b16a10712b65e0035d0c5f6bc73c2e8779e9f3aa73566525342f88f",
+      "html_sha256": "d7fdbdb743e0da8a8292a4f91bde18ad466256dbf566c78da8018bb41373ad6e",
       "hash_source": "HTTP response",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -187,7 +225,19 @@
         581,
         458,
         685,
-        637
+        637,
+        787,
+        743,
+        489,
+        610,
+        515,
+        622,
+        443,
+        394,
+        443,
+        160,
+        160,
+        160
       ],
       "playback_order": [
         "three sample modes × 3",
@@ -196,8 +246,15 @@
         "U+173CC × 1",
         "U+18D1F × 1",
         "ku A/D",
-        "ŋ/g × 4"
+        "ŋ/g × 4",
+        "6077 × 2",
+        "U+187F0 expansion × 3",
+        "U+18D0F witness × 1",
+        "tense ABX × 3",
+        "ŋ/g window ABX × 3"
       ],
+      "unknown_grade_checked": "U+171E5",
+      "abx_abstention": true,
       "silent_checked": [
         "U+18D20",
         "U+187F0"
@@ -217,7 +274,7 @@
         "height": 659
       },
       "status": 200,
-      "html_sha256": "db96c84f2b16a10712b65e0035d0c5f6bc73c2e8779e9f3aa73566525342f88f",
+      "html_sha256": "d7fdbdb743e0da8a8292a4f91bde18ad466256dbf566c78da8018bb41373ad6e",
       "hash_source": "HTTP response",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -254,7 +311,19 @@
         581,
         458,
         685,
-        637
+        637,
+        787,
+        743,
+        489,
+        610,
+        515,
+        622,
+        403,
+        455,
+        403,
+        160,
+        160,
+        160
       ],
       "playback_order": [
         "three sample modes × 3",
@@ -263,8 +332,15 @@
         "U+173CC × 1",
         "U+18D1F × 1",
         "ku A/D",
-        "ŋ/g × 4"
+        "ŋ/g × 4",
+        "6077 × 2",
+        "U+187F0 expansion × 3",
+        "U+18D0F witness × 1",
+        "tense ABX × 3",
+        "ŋ/g window ABX × 3"
       ],
+      "unknown_grade_checked": "U+171E5",
+      "abx_abstention": true,
       "silent_checked": [
         "U+18D20",
         "U+187F0"

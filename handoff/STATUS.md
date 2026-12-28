@@ -6,6 +6,8 @@
 
 - [研究结果与复算](../docs/fourth.md)。字头可听 6,021 / 6,177，[156 字缺音](../reports/silent-fourth.tsv)。[三站复核](../docs/primary-followup.md)五张表分别同源，93 字恢复未知等别，包括缺音表的 65 字。12 字提供文献对照，其中 7 字可听版本、分写或参照波形。未以替字补读。丁本 73b 定位未过，6077 两版元音差异通过工程检验。
 - [辨音自测](https://mangooding.github.io/tangut-voice/#abx)含 16 组 ŋ/g 和 6 组紧张标记，整音节中 19 组有稳定时长差。22 组均另提供 160 ms 片段，活动跨度差不超过 4 ms。未采集真人作答。新增 2 条版本音和 44 条等长片段，网页共 1,611 条去重 WAV。42 项本地 Python 测试和 Node 两档共 44 题通过。
+- [部署 aac15b2](https://github.com/mangooding/tangut-voice/actions/runs/52239164751)通过。匿名获取首页 882,234 字节、离线包 58,868,926 字节、两版 6077 与一个等长 WAV，[五项均为 HTTP 200 且指纹一致](../reports/browser-downloads.json)。GitHub 提醒离线文件大于 50 MiB 建议值，线上首页按需加载。此次工作流仍有上游 Actions 的 Node 20 弃用提醒。
+- [本地](../reports/browser-local.json)与[公开 HTTPS](../reports/browser-https.json)均经 Chrome、Edge 和桌面 Chrome 的 Pixel 7、iPhone 15 模拟视口验证，每种环境 6,177 个字形均用项目字体，32 次单字及实验播放自然结束，另验试诵。Chrome 离线直达 #abx 的额外导出检查选择紧张标记、等长片段，逐题播完 A、B、X 后均选无法分辨，导出六条记录的 match 均为空，三段播放次数各一。仅为程序模拟，未收集听者数据。
 - 下一步按[路线图](../ROADMAP.md)核原条的同音、文海索引及原书。真机、真人和需许可的材料见[独立清单](../docs/pending.md)。历轮记录中的浏览器报告按各版的提交查看。
 
 ## 第三轮 · 补音与反例
