@@ -1,0 +1,2423 @@
+{
+  "levels_dB": [
+    -25,
+    -35,
+    -45
+  ],
+  "fs": 22050,
+  "step_ms": 1,
+  "window_ms": 5,
+  "min_ms": 20,
+  "numpy": "2.3.5",
+  "hashes": {
+    "scripts/abx_duration.py": "4d517d8e7e377de3742145bdc51a9bfbc4269de159288fcdcc5a76719580155c",
+    "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+    "docs/abx-check.md": "7e1f5dcf3e7ff70a2bfed17a3349b581f1e0745bee30baef72745126384e95a2",
+    "reports/nasal.json": "f91b6f9abfff3b5dcf18f0342df3aa40c425a4e19bfd1b58d12a77f9ecbdc187",
+    "reports/tense.json": "bf5d0ee70ad2db7dd956d5775f984609a6702dd465cf20ea7f6dd9c51c9b2685"
+  },
+  "groups": {
+    "ng": {
+      "en:N'ewr-": {
+        "items": [
+          {
+            "sha256": "149853420eb9bef530ab8e3c51a7db76e1f8fe2349a735452ade0559f841d125",
+            "file": "audio/library/149853420eb9bef530ab8e3c51a7db76e1f8fe2349a735452ade0559f841d125.wav",
+            "samples": 14799,
+            "active_samples": [
+              12128,
+              12238,
+              12282
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "340a2d435de05e3ff2333b85b8d33ccac160f0e47697f9b9ac0ca9e62f9f264b",
+            "file": "audio/library/340a2d435de05e3ff2333b85b8d33ccac160f0e47697f9b9ac0ca9e62f9f264b.wav",
+            "samples": 12079,
+            "active_samples": [
+              9460,
+              9570,
+              9570
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -2720,
+        "file_delta_ms": -123.356,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -2668,
+            -2668,
+            -2712
+          ],
+          "ms": [
+            -120.998,
+            -120.998,
+            -122.993
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            2668,
+            2668,
+            2712
+          ],
+          "ms": [
+            120.998,
+            120.998,
+            122.993
+          ],
+          "stable": true
+        }
+      },
+      "es:N'a": {
+        "items": [
+          {
+            "sha256": "ec481722e4175401a0ec17b009b90aea3b0c1a8940b476323c4f24192a2f6d29",
+            "file": "audio/library/ec481722e4175401a0ec17b009b90aea3b0c1a8940b476323c4f24192a2f6d29.wav",
+            "samples": 12800,
+            "active_samples": [
+              10099,
+              10209,
+              10253
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "1e109252c3385321452ca774a11208728396bf6cba5a5fa83fb278ec773f9450",
+            "file": "audio/library/1e109252c3385321452ca774a11208728396bf6cba5a5fa83fb278ec773f9450.wav",
+            "samples": 10096,
+            "active_samples": [
+              7431,
+              7541,
+              7563
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -2704,
+        "file_delta_ms": -122.63,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -2668,
+            -2668,
+            -2690
+          ],
+          "ms": [
+            -120.998,
+            -120.998,
+            -121.995
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            2668,
+            2668,
+            2690
+          ],
+          "ms": [
+            120.998,
+            120.998,
+            121.995
+          ],
+          "stable": true
+        }
+      },
+      "pl:Nw'y": {
+        "items": [
+          {
+            "sha256": "13cd7d4f6f1bac25e916a0a5f2480c1850eb7c224bb51f06a239baa1ebf4bde9",
+            "file": "audio/library/13cd7d4f6f1bac25e916a0a5f2480c1850eb7c224bb51f06a239baa1ebf4bde9.wav",
+            "samples": 13940,
+            "active_samples": [
+              11290,
+              11356,
+              11400
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "90f556310aff53e76883914c75c213a547a497cd0f22ea6fdbc109d638b01e37",
+            "file": "audio/library/90f556310aff53e76883914c75c213a547a497cd0f22ea6fdbc109d638b01e37.wav",
+            "samples": 12859,
+            "active_samples": [
+              10253,
+              10297,
+              10342
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1081,
+        "file_delta_ms": -49.025,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1037,
+            -1059,
+            -1058
+          ],
+          "ms": [
+            -47.029,
+            -48.027,
+            -47.982
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1037,
+            1059,
+            1058
+          ],
+          "ms": [
+            47.029,
+            48.027,
+            47.982
+          ],
+          "stable": true
+        }
+      },
+      "pl:Nw'yr": {
+        "items": [
+          {
+            "sha256": "ed9a268a50f272abaa5330a0ac7d6863e86ad044c72e37221b9f2e1912390cd9",
+            "file": "audio/library/ed9a268a50f272abaa5330a0ac7d6863e86ad044c72e37221b9f2e1912390cd9.wav",
+            "samples": 12719,
+            "active_samples": [
+              10011,
+              10187,
+              10187
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "42e0c1acaf39a33dc5a97c4da846a90925e22efc8ebbdae8b82672622e5f8acd",
+            "file": "audio/library/42e0c1acaf39a33dc5a97c4da846a90925e22efc8ebbdae8b82672622e5f8acd.wav",
+            "samples": 11653,
+            "active_samples": [
+              9041,
+              9129,
+              9151
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1066,
+        "file_delta_ms": -48.345,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -970,
+            -1058,
+            -1036
+          ],
+          "ms": [
+            -43.991,
+            -47.982,
+            -46.984
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            970,
+            1058,
+            1036
+          ],
+          "ms": [
+            43.991,
+            47.982,
+            46.984
+          ],
+          "stable": true
+        }
+      },
+      "en:N'ur-": {
+        "items": [
+          {
+            "sha256": "8e758365bc0c4278a22ce1fd9f60553b67af40ddc5ed5c8b635934c604a3692a",
+            "file": "audio/library/8e758365bc0c4278a22ce1fd9f60553b67af40ddc5ed5c8b635934c604a3692a.wav",
+            "samples": 12147,
+            "active_samples": [
+              9504,
+              9592,
+              9636
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "49cf589bbfe022ed8c543fe889048b8ef4ebfce36f8b205736cd5d819acfbfdc",
+            "file": "audio/library/49cf589bbfe022ed8c543fe889048b8ef4ebfce36f8b205736cd5d819acfbfdc.wav",
+            "samples": 9385,
+            "active_samples": [
+              6814,
+              6858,
+              6858
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -2762,
+        "file_delta_ms": -125.261,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -2690,
+            -2734,
+            -2778
+          ],
+          "ms": [
+            -121.995,
+            -123.991,
+            -125.986
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            2690,
+            2734,
+            2778
+          ],
+          "ms": [
+            121.995,
+            123.991,
+            125.986
+          ],
+          "stable": true
+        }
+      },
+      "es:N'ia": {
+        "items": [
+          {
+            "sha256": "f258ed739a88875d821235c9ab7685fa175023030eb802f94baac1c08e4f3127",
+            "file": "audio/library/f258ed739a88875d821235c9ab7685fa175023030eb802f94baac1c08e4f3127.wav",
+            "samples": 13972,
+            "active_samples": [
+              11312,
+              11422,
+              11444
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "b7483eb402a7bdad722cffd3e2270ed742b7aec426be920bd5c98e9e67f31439",
+            "file": "audio/library/b7483eb402a7bdad722cffd3e2270ed742b7aec426be920bd5c98e9e67f31439.wav",
+            "samples": 11976,
+            "active_samples": [
+              9305,
+              9437,
+              9460
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1996,
+        "file_delta_ms": -90.522,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -2007,
+            -1985,
+            -1984
+          ],
+          "ms": [
+            -91.02,
+            -90.023,
+            -89.977
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            2007,
+            1985,
+            1984
+          ],
+          "ms": [
+            91.02,
+            90.023,
+            89.977
+          ],
+          "stable": true
+        }
+      },
+      "es:N'o": {
+        "items": [
+          {
+            "sha256": "216b245d25a46d6e8445fd0385dd506a7588e948072721ace3c7265193120aa5",
+            "file": "audio/library/216b245d25a46d6e8445fd0385dd506a7588e948072721ace3c7265193120aa5.wav",
+            "samples": 12793,
+            "active_samples": [
+              10077,
+              10165,
+              10231
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "3813f16f07cd59bb712081abdd7d0b1ef0b434c6c454da752638c1c09ad6a8f9",
+            "file": "audio/library/3813f16f07cd59bb712081abdd7d0b1ef0b434c6c454da752638c1c09ad6a8f9.wav",
+            "samples": 10372,
+            "active_samples": [
+              7652,
+              7806,
+              7828
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -2421,
+        "file_delta_ms": -109.796,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -2425,
+            -2359,
+            -2403
+          ],
+          "ms": [
+            -109.977,
+            -106.984,
+            -108.98
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            2425,
+            2359,
+            2403
+          ],
+          "ms": [
+            109.977,
+            106.984,
+            108.98
+          ],
+          "stable": true
+        }
+      },
+      "es:N'on": {
+        "items": [
+          {
+            "sha256": "95872058212e35b7c9a07e381735f2d450ce4647558ce8a34f06c3d1ea300974",
+            "file": "audio/library/95872058212e35b7c9a07e381735f2d450ce4647558ce8a34f06c3d1ea300974.wav",
+            "samples": 14709,
+            "active_samples": [
+              12017,
+              12106,
+              12194
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "3f0759a914ff2e1ccf72e81e9d2c4217a84703efb0addf31cc61709e26984e0a",
+            "file": "audio/library/3f0759a914ff2e1ccf72e81e9d2c4217a84703efb0addf31cc61709e26984e0a.wav",
+            "samples": 12287,
+            "active_samples": [
+              9592,
+              9724,
+              9768
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -2422,
+        "file_delta_ms": -109.841,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -2425,
+            -2382,
+            -2426
+          ],
+          "ms": [
+            -109.977,
+            -108.027,
+            -110.023
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            2425,
+            2382,
+            2426
+          ],
+          "ms": [
+            109.977,
+            108.027,
+            110.023
+          ],
+          "stable": true
+        }
+      },
+      "es:Nj'a": {
+        "items": [
+          {
+            "sha256": "533e821a09de36307065ffff2af79796956e95ac6901b2b85aa663794c7132b0",
+            "file": "audio/library/533e821a09de36307065ffff2af79796956e95ac6901b2b85aa663794c7132b0.wav",
+            "samples": 12518,
+            "active_samples": [
+              9879,
+              9945,
+              10011
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "609953f691f0ddce9ff4617528fdb3bf4be57427b4045ebcdb4ac1858028d93c",
+            "file": "audio/library/609953f691f0ddce9ff4617528fdb3bf4be57427b4045ebcdb4ac1858028d93c.wav",
+            "samples": 11498,
+            "active_samples": [
+              8820,
+              8952,
+              8974
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1020,
+        "file_delta_ms": -46.259,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1059,
+            -993,
+            -1037
+          ],
+          "ms": [
+            -48.027,
+            -45.034,
+            -47.029
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1059,
+            993,
+            1037
+          ],
+          "ms": [
+            48.027,
+            45.034,
+            47.029
+          ],
+          "stable": true
+        }
+      },
+      "es:Nj'ow": {
+        "items": [
+          {
+            "sha256": "690454776eb20ad2b295612d2a096f546fcbc6a9e0d2d7e1ebb30dd547e6c015",
+            "file": "audio/library/690454776eb20ad2b295612d2a096f546fcbc6a9e0d2d7e1ebb30dd547e6c015.wav",
+            "samples": 14831,
+            "active_samples": [
+              12150,
+              12216,
+              12304
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "3e79d35b4d8e140cc47c89250b0a3033b4105ae8655d681ae86a05b668081f09",
+            "file": "audio/library/3e79d35b4d8e140cc47c89250b0a3033b4105ae8655d681ae86a05b668081f09.wav",
+            "samples": 13773,
+            "active_samples": [
+              11113,
+              11224,
+              11268
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1058,
+        "file_delta_ms": -47.982,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1037,
+            -992,
+            -1036
+          ],
+          "ms": [
+            -47.029,
+            -44.989,
+            -46.984
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1037,
+            992,
+            1036
+          ],
+          "ms": [
+            47.029,
+            44.989,
+            46.984
+          ],
+          "stable": true
+        }
+      },
+      "es:Njw'o": {
+        "items": [
+          {
+            "sha256": "a92a1b944b8a26e80323ea3b4f888b49e10eb6bcd50769c7c8d8d208c6830b57",
+            "file": "audio/library/a92a1b944b8a26e80323ea3b4f888b49e10eb6bcd50769c7c8d8d208c6830b57.wav",
+            "samples": 14955,
+            "active_samples": [
+              12260,
+              12348,
+              12414
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "4c2894164b4197a52f3bca9e850546874c5778eb72132a031af05ec81ac0ef84",
+            "file": "audio/library/4c2894164b4197a52f3bca9e850546874c5778eb72132a031af05ec81ac0ef84.wav",
+            "samples": 13850,
+            "active_samples": [
+              11202,
+              11334,
+              11334
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1105,
+        "file_delta_ms": -50.113,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1058,
+            -1014,
+            -1080
+          ],
+          "ms": [
+            -47.982,
+            -45.986,
+            -48.98
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1058,
+            1014,
+            1080
+          ],
+          "ms": [
+            47.982,
+            45.986,
+            48.98
+          ],
+          "stable": true
+        }
+      },
+      "es:Nw'e": {
+        "items": [
+          {
+            "sha256": "e94b1812b47cf5454c7e8e8a15610015b39e38c349a0a818bf87bb034a949207",
+            "file": "audio/library/e94b1812b47cf5454c7e8e8a15610015b39e38c349a0a818bf87bb034a949207.wav",
+            "samples": 12279,
+            "active_samples": [
+              9636,
+              9680,
+              9768
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "1b12efa84c6f1a47723bd458224461ccd2c2ad743cf02464b05c4fd38095a3bf",
+            "file": "audio/library/1b12efa84c6f1a47723bd458224461ccd2c2ad743cf02464b05c4fd38095a3bf.wav",
+            "samples": 12139,
+            "active_samples": [
+              9460,
+              9548,
+              9614
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -140,
+        "file_delta_ms": -6.349,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -176,
+            -132,
+            -154
+          ],
+          "ms": [
+            -7.982,
+            -5.986,
+            -6.984
+          ],
+          "stable": false
+        },
+        "swapped": {
+          "samples": [
+            176,
+            132,
+            154
+          ],
+          "ms": [
+            7.982,
+            5.986,
+            6.984
+          ],
+          "stable": false
+        }
+      },
+      "es:Nw'i": {
+        "items": [
+          {
+            "sha256": "3849ce8fba6f6f5a5c6ea9fac89af1cffececa94adb9d39dc793ac71612df08d",
+            "file": "audio/library/3849ce8fba6f6f5a5c6ea9fac89af1cffececa94adb9d39dc793ac71612df08d.wav",
+            "samples": 12498,
+            "active_samples": [
+              9856,
+              9901,
+              9967
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "0eb96f1bb2b8267bfc3d1445dda2a37d7c3d1c115228292f6696ae5cf9d10b25",
+            "file": "audio/library/0eb96f1bb2b8267bfc3d1445dda2a37d7c3d1c115228292f6696ae5cf9d10b25.wav",
+            "samples": 12334,
+            "active_samples": [
+              9680,
+              9768,
+              9790
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -164,
+        "file_delta_ms": -7.438,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -176,
+            -133,
+            -177
+          ],
+          "ms": [
+            -7.982,
+            -6.032,
+            -8.027
+          ],
+          "stable": false
+        },
+        "swapped": {
+          "samples": [
+            176,
+            133,
+            177
+          ],
+          "ms": [
+            7.982,
+            6.032,
+            8.027
+          ],
+          "stable": false
+        }
+      },
+      "es:Nw'o": {
+        "items": [
+          {
+            "sha256": "9815c8aca66b937fc216252174841f1e8af4673b6e01105201aa805738500b5c",
+            "file": "audio/library/9815c8aca66b937fc216252174841f1e8af4673b6e01105201aa805738500b5c.wav",
+            "samples": 12497,
+            "active_samples": [
+              9879,
+              9945,
+              9989
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "33395c1bf807eba3c8751ac16a73b552c3d897d8aa38f96423a9f16d06ea590d",
+            "file": "audio/library/33395c1bf807eba3c8751ac16a73b552c3d897d8aa38f96423a9f16d06ea590d.wav",
+            "samples": 12132,
+            "active_samples": [
+              9438,
+              9570,
+              9592
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -365,
+        "file_delta_ms": -16.553,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -441,
+            -375,
+            -397
+          ],
+          "ms": [
+            -20.0,
+            -17.007,
+            -18.005
+          ],
+          "stable": false
+        },
+        "swapped": {
+          "samples": [
+            441,
+            375,
+            397
+          ],
+          "ms": [
+            20.0,
+            17.007,
+            18.005
+          ],
+          "stable": false
+        }
+      },
+      "pl:N'y": {
+        "items": [
+          {
+            "sha256": "eb0a0b919a2ee9fedd8d279200bdf837e8c0a58992a07b0063f0d304ed0ab2ad",
+            "file": "audio/library/eb0a0b919a2ee9fedd8d279200bdf837e8c0a58992a07b0063f0d304ed0ab2ad.wav",
+            "samples": 12626,
+            "active_samples": [
+              9989,
+              10033,
+              10099
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "24521a99249b264c9effdacafb25a840f459ae63f374a1f70182baea75200e88",
+            "file": "audio/library/24521a99249b264c9effdacafb25a840f459ae63f374a1f70182baea75200e88.wav",
+            "samples": 10135,
+            "active_samples": [
+              7541,
+              7563,
+              7607
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -2491,
+        "file_delta_ms": -112.971,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -2448,
+            -2470,
+            -2492
+          ],
+          "ms": [
+            -111.02,
+            -112.018,
+            -113.016
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            2448,
+            2470,
+            2492
+          ],
+          "ms": [
+            111.02,
+            112.018,
+            113.016
+          ],
+          "stable": true
+        }
+      },
+      "pl:Njw'y": {
+        "items": [
+          {
+            "sha256": "4cac387ba1ee047b4b94ad9356554520e0c699fb9bf1ac8e9c5ae32498e87fc5",
+            "file": "audio/library/4cac387ba1ee047b4b94ad9356554520e0c699fb9bf1ac8e9c5ae32498e87fc5.wav",
+            "samples": 15474,
+            "active_samples": [
+              12833,
+              12877,
+              12921
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "c9cab6a29c666c6f47f6269baa840370272a7c1770276cdb732ce5676f631771",
+            "file": "audio/library/c9cab6a29c666c6f47f6269baa840370272a7c1770276cdb732ce5676f631771.wav",
+            "samples": 14384,
+            "active_samples": [
+              11775,
+              11819,
+              11863
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1090,
+        "file_delta_ms": -49.433,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1058,
+            -1058,
+            -1058
+          ],
+          "ms": [
+            -47.982,
+            -47.982,
+            -47.982
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1058,
+            1058,
+            1058
+          ],
+          "ms": [
+            47.982,
+            47.982,
+            47.982
+          ],
+          "stable": true
+        }
+      }
+    },
+    "tense": {
+      "ku": {
+        "items": [
+          {
+            "sha256": "c69036ce338b696476724b79e0c1ae8d17c0a1f9853c66b7d209503585e47ef0",
+            "file": "audio/library/c69036ce338b696476724b79e0c1ae8d17c0a1f9853c66b7d209503585e47ef0.wav",
+            "samples": 10657,
+            "active_samples": [
+              8048,
+              8092,
+              8136
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "72628db20a9a1feeceb317cd622e16cac57243d2d2911235b8d828f6659b7cf4",
+            "file": "audio/tense/ku-D.wav",
+            "samples": 9585,
+            "active_samples": [
+              6483,
+              6593,
+              6615
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1072,
+        "file_delta_ms": -48.617,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1565,
+            -1499,
+            -1521
+          ],
+          "ms": [
+            -70.975,
+            -67.982,
+            -68.98
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1565,
+            1499,
+            1521
+          ],
+          "ms": [
+            70.975,
+            67.982,
+            68.98
+          ],
+          "stable": true
+        }
+      },
+      "ka": {
+        "items": [
+          {
+            "sha256": "5b9be5e4f66e0b3566261a260c41519eb0116960fdeb1894c60e1aa74dc9fa41",
+            "file": "audio/library/5b9be5e4f66e0b3566261a260c41519eb0116960fdeb1894c60e1aa74dc9fa41.wav",
+            "samples": 10423,
+            "active_samples": [
+              7784,
+              7872,
+              7916
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "8357f56861856f0c4f697dd26512867b2e9b860a17a903b441dabf4f99a6ee22",
+            "file": "audio/tense/ka-D.wav",
+            "samples": 9331,
+            "active_samples": [
+              6284,
+              6372,
+              6417
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1092,
+        "file_delta_ms": -49.524,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1500,
+            -1500,
+            -1499
+          ],
+          "ms": [
+            -68.027,
+            -68.027,
+            -67.982
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1500,
+            1500,
+            1499
+          ],
+          "ms": [
+            68.027,
+            68.027,
+            67.982
+          ],
+          "stable": true
+        }
+      },
+      "tu": {
+        "items": [
+          {
+            "sha256": "9614a0ca88fb08024c4ca794e60c07581a21ac9f6033005abab7eeb9a5f4da5f",
+            "file": "audio/library/9614a0ca88fb08024c4ca794e60c07581a21ac9f6033005abab7eeb9a5f4da5f.wav",
+            "samples": 10022,
+            "active_samples": [
+              7387,
+              7431,
+              7519
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "fcaf9afffe17909a45753162a59e953f9694c3afdd0ca0dbded65c4d6c39bdd2",
+            "file": "audio/tense/tu-D.wav",
+            "samples": 8891,
+            "active_samples": [
+              5932,
+              5976,
+              5998
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1131,
+        "file_delta_ms": -51.293,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1455,
+            -1455,
+            -1521
+          ],
+          "ms": [
+            -65.986,
+            -65.986,
+            -68.98
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1455,
+            1455,
+            1521
+          ],
+          "ms": [
+            65.986,
+            65.986,
+            68.98
+          ],
+          "stable": true
+        }
+      },
+      "ta": {
+        "items": [
+          {
+            "sha256": "0a207f06cb1fba198701392f7ea1295ce6c7872f45015e162ab9279bd3e3629a",
+            "file": "audio/library/0a207f06cb1fba198701392f7ea1295ce6c7872f45015e162ab9279bd3e3629a.wav",
+            "samples": 9776,
+            "active_samples": [
+              7122,
+              7232,
+              7277
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "d3b5704a3635b02081acddf96665d6eba39aa6609954f43e16896e1c98571791",
+            "file": "audio/tense/ta-D.wav",
+            "samples": 8684,
+            "active_samples": [
+              5910,
+              5976,
+              6020
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1092,
+        "file_delta_ms": -49.524,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1212,
+            -1256,
+            -1257
+          ],
+          "ms": [
+            -54.966,
+            -56.961,
+            -57.007
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1212,
+            1256,
+            1257
+          ],
+          "ms": [
+            54.966,
+            56.961,
+            57.007
+          ],
+          "stable": true
+        }
+      },
+      "lu": {
+        "items": [
+          {
+            "sha256": "fa3cd18a30405efdde0c384dd3558429e46f33287823dc5e1ba473851f08189f",
+            "file": "audio/library/fa3cd18a30405efdde0c384dd3558429e46f33287823dc5e1ba473851f08189f.wav",
+            "samples": 11705,
+            "active_samples": [
+              9019,
+              9129,
+              9173
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "ee02b5574cbc7d1bb67936b7c798987ea726bcbdeaecb29a3c06ac4c643aca14",
+            "file": "audio/tense/lu-D.wav",
+            "samples": 10217,
+            "active_samples": [
+              7056,
+              7144,
+              7166
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1488,
+        "file_delta_ms": -67.483,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1963,
+            -1985,
+            -2007
+          ],
+          "ms": [
+            -89.025,
+            -90.023,
+            -91.02
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1963,
+            1985,
+            2007
+          ],
+          "ms": [
+            89.025,
+            90.023,
+            91.02
+          ],
+          "stable": true
+        }
+      },
+      "la": {
+        "items": [
+          {
+            "sha256": "9877be5b0f08199f7831847b4406e9daae52cc28a1ea3cf0a67e135edf4e6655",
+            "file": "audio/library/9877be5b0f08199f7831847b4406e9daae52cc28a1ea3cf0a67e135edf4e6655.wav",
+            "samples": 11257,
+            "active_samples": [
+              8556,
+              8666,
+              8710
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          },
+          {
+            "sha256": "a5d6eedc9eeb0971c6b97cc4939b7b507d0993b0c6809f50fd4d8a12214c7605",
+            "file": "audio/tense/la-D.wav",
+            "samples": 9788,
+            "active_samples": [
+              6858,
+              6946,
+              6968
+            ],
+            "controls": {
+              "copy": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              },
+              "gain": {
+                "samples": [
+                  0,
+                  0,
+                  0
+                ],
+                "ms": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "stable": false
+              }
+            }
+          }
+        ],
+        "file_delta_samples": -1469,
+        "file_delta_ms": -66.621,
+        "distinct_duration": true,
+        "active": {
+          "samples": [
+            -1698,
+            -1720,
+            -1742
+          ],
+          "ms": [
+            -77.007,
+            -78.005,
+            -79.002
+          ],
+          "stable": true
+        },
+        "swapped": {
+          "samples": [
+            1698,
+            1720,
+            1742
+          ],
+          "ms": [
+            77.007,
+            78.005,
+            79.002
+          ],
+          "stable": true
+        }
+      }
+    }
+  }
+}

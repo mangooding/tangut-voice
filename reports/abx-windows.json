@@ -1,0 +1,1258 @@
+{
+  "groups": {
+    "ng": {
+      "en:N'ewr-": {
+        "items": [
+          {
+            "source": "149853420eb9bef530ab8e3c51a7db76e1f8fe2349a735452ade0559f841d125",
+            "start": 948,
+            "gain": 1.857890835232652,
+            "samples": 3528,
+            "rms": 0.09499727073282146,
+            "error_dB": -0.0002495416214739879,
+            "peak": 0.46728515625,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/13e4a268a705d7feb1b2a1968ef467c2ff2d5ceb696ed9703ec0f8b38e5e570f.wav",
+            "sha256": "13e4a268a705d7feb1b2a1968ef467c2ff2d5ceb696ed9703ec0f8b38e5e570f"
+          },
+          {
+            "source": "340a2d435de05e3ff2333b85b8d33ccac160f0e47697f9b9ac0ca9e62f9f264b",
+            "start": 904,
+            "gain": 0.5216777989268205,
+            "samples": 3528,
+            "rms": 0.09499719359274528,
+            "error_dB": -0.0002565947763211171,
+            "peak": 0.424835205078125,
+            "active_samples": [
+              3484,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/f9f7295b640caefab0187b8b8640ee46c5a7ce6e9f6a9aade44220885f9f3907.wav",
+            "sha256": "f9f7295b640caefab0187b8b8640ee46c5a7ce6e9f6a9aade44220885f9f3907"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -1.99546,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:N'a": {
+        "items": [
+          {
+            "source": "ec481722e4175401a0ec17b009b90aea3b0c1a8940b476323c4f24192a2f6d29",
+            "start": 948,
+            "gain": 1.9058788288583124,
+            "samples": 3528,
+            "rms": 0.0949972452788263,
+            "error_dB": -0.0002518689580464548,
+            "peak": 0.626739501953125,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/1bc58fb88542339bac888e45325cfc5945f2c2d6dcf900f5008a46f2824c63d3.wav",
+            "sha256": "1bc58fb88542339bac888e45325cfc5945f2c2d6dcf900f5008a46f2824c63d3"
+          },
+          {
+            "source": "1e109252c3385321452ca774a11208728396bf6cba5a5fa83fb278ec773f9450",
+            "start": 904,
+            "gain": 0.5584463656017273,
+            "samples": 3528,
+            "rms": 0.09499738769884344,
+            "error_dB": -0.00023884706862026869,
+            "peak": 0.4212646484375,
+            "active_samples": [
+              3462,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/3eed490f39ea8a97863bd2bca99dcbe95bbbdc92adb90f1c428fc52d39d0c289.wav",
+            "sha256": "3eed490f39ea8a97863bd2bca99dcbe95bbbdc92adb90f1c428fc52d39d0c289"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -2.9932,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "pl:Nw'y": {
+        "items": [
+          {
+            "source": "13cd7d4f6f1bac25e916a0a5f2480c1850eb7c224bb51f06a239baa1ebf4bde9",
+            "start": 926,
+            "gain": 1.1321560872767393,
+            "samples": 3528,
+            "rms": 0.09499716512509578,
+            "error_dB": -0.0002591976626753639,
+            "peak": 0.399871826171875,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/9cc915aa9bd3bb594296548e6ab04043544b62cce041ba37bb03a7043a0d04b8.wav",
+            "sha256": "9cc915aa9bd3bb594296548e6ab04043544b62cce041ba37bb03a7043a0d04b8"
+          },
+          {
+            "source": "90f556310aff53e76883914c75c213a547a497cd0f22ea6fdbc109d638b01e37",
+            "start": 904,
+            "gain": 0.8790206524239765,
+            "samples": 3528,
+            "rms": 0.09499691314941486,
+            "error_dB": -0.0002822366223714311,
+            "peak": 0.3193359375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/a475a260b87f0ead91644ce9031791e579ec81f708fdbdd9b30300589c1fde53.wav",
+            "sha256": "a475a260b87f0ead91644ce9031791e579ec81f708fdbdd9b30300589c1fde53"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "pl:Nw'yr": {
+        "items": [
+          {
+            "source": "ed9a268a50f272abaa5330a0ac7d6863e86ad044c72e37221b9f2e1912390cd9",
+            "start": 926,
+            "gain": 0.9779999794751181,
+            "samples": 3528,
+            "rms": 0.09499696390613016,
+            "error_dB": -0.00027759576515703365,
+            "peak": 0.378753662109375,
+            "active_samples": [
+              3506,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/f90404a13a037b76209c834d1aacfe4bc1df9d0e29c807021c01f97e7fd40ed2.wav",
+            "sha256": "f90404a13a037b76209c834d1aacfe4bc1df9d0e29c807021c01f97e7fd40ed2"
+          },
+          {
+            "source": "42e0c1acaf39a33dc5a97c4da846a90925e22efc8ebbdae8b82672622e5f8acd",
+            "start": 904,
+            "gain": 0.7780803201787836,
+            "samples": 3528,
+            "rms": 0.09499705110157705,
+            "error_dB": -0.00026962319792999886,
+            "peak": 0.321746826171875,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/c4e9965c1f31f32909cf75784b28bed15c528fdf1b9e719145fe7fe615f3e6ad.wav",
+            "sha256": "c4e9965c1f31f32909cf75784b28bed15c528fdf1b9e719145fe7fe615f3e6ad"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.99773,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "en:N'ur-": {
+        "items": [
+          {
+            "source": "8e758365bc0c4278a22ce1fd9f60553b67af40ddc5ed5c8b635934c604a3692a",
+            "start": 926,
+            "gain": 1.2674529933120255,
+            "samples": 3528,
+            "rms": 0.09499733169038817,
+            "error_dB": -0.00024396808738214365,
+            "peak": 0.409515380859375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/89c74add31ab96b73908883ced8f91db71564e2fd817dfb33f24233c55830c04.wav",
+            "sha256": "89c74add31ab96b73908883ced8f91db71564e2fd817dfb33f24233c55830c04"
+          },
+          {
+            "source": "49cf589bbfe022ed8c543fe889048b8ef4ebfce36f8b205736cd5d819acfbfdc",
+            "start": 904,
+            "gain": 0.5289086309199628,
+            "samples": 3528,
+            "rms": 0.09499674154674932,
+            "error_dB": -0.00029792684967724177,
+            "peak": 0.361724853515625,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/1f9185237437798134916d5ba7d19b026ea9380e3718c69edc1298a148b7b6cb.wav",
+            "sha256": "1f9185237437798134916d5ba7d19b026ea9380e3718c69edc1298a148b7b6cb"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:N'ia": {
+        "items": [
+          {
+            "source": "f258ed739a88875d821235c9ab7685fa175023030eb802f94baac1c08e4f3127",
+            "start": 926,
+            "gain": 1.1576878305211258,
+            "samples": 3528,
+            "rms": 0.0949972823607933,
+            "error_dB": -0.00024847844067860467,
+            "peak": 0.61505126953125,
+            "active_samples": [
+              3484,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/d88f4c0407792b6be12f87aa65f3ef42edf62f698b9ea5565ba741fbebdf204f.wav",
+            "sha256": "d88f4c0407792b6be12f87aa65f3ef42edf62f698b9ea5565ba741fbebdf204f"
+          },
+          {
+            "source": "b7483eb402a7bdad722cffd3e2270ed742b7aec426be920bd5c98e9e67f31439",
+            "start": 904,
+            "gain": 0.5444156215895941,
+            "samples": 3528,
+            "rms": 0.09499671789329826,
+            "error_dB": -0.0003000895690259877,
+            "peak": 0.41058349609375,
+            "active_samples": [
+              3462,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/1a7209a94f22a7561171e87f3a0493e9431e90ef7781b88a17696f87d0f8728a.wav",
+            "sha256": "1a7209a94f22a7561171e87f3a0493e9431e90ef7781b88a17696f87d0f8728a"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -0.99773,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:N'o": {
+        "items": [
+          {
+            "source": "216b245d25a46d6e8445fd0385dd506a7588e948072721ace3c7265193120aa5",
+            "start": 970,
+            "gain": 3.2836163230286046,
+            "samples": 3528,
+            "rms": 0.09499687902536993,
+            "error_dB": -0.00028535669997776283,
+            "peak": 0.493896484375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/c43b83fa0875d45fb2a8cd71a6743f1157183234c74700124bb8552c4e3c9960.wav",
+            "sha256": "c43b83fa0875d45fb2a8cd71a6743f1157183234c74700124bb8552c4e3c9960"
+          },
+          {
+            "source": "3813f16f07cd59bb712081abdd7d0b1ef0b434c6c454da752638c1c09ad6a8f9",
+            "start": 904,
+            "gain": 0.6205443475852808,
+            "samples": 3528,
+            "rms": 0.09499726668269115,
+            "error_dB": -0.0002499119372256751,
+            "peak": 0.527435302734375,
+            "active_samples": [
+              3440,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/c056349a90f84a5ee419bcbd484a666e7a0147f1325f1f42fb454b08255ae1c0.wav",
+            "sha256": "c056349a90f84a5ee419bcbd484a666e7a0147f1325f1f42fb454b08255ae1c0"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -3.99093,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:N'on": {
+        "items": [
+          {
+            "source": "95872058212e35b7c9a07e381735f2d450ce4647558ce8a34f06c3d1ea300974",
+            "start": 948,
+            "gain": 2.232914933891854,
+            "samples": 3528,
+            "rms": 0.09499723392039558,
+            "error_dB": -0.00025290749428389677,
+            "peak": 0.40625,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/ae6ab703c42c9438e4b0d9cc00e146a921efadf61cf79bc5db76d3007627e040.wav",
+            "sha256": "ae6ab703c42c9438e4b0d9cc00e146a921efadf61cf79bc5db76d3007627e040"
+          },
+          {
+            "source": "3f0759a914ff2e1ccf72e81e9d2c4217a84703efb0addf31cc61709e26984e0a",
+            "start": 904,
+            "gain": 0.6506883678406241,
+            "samples": 3528,
+            "rms": 0.09499718219679426,
+            "error_dB": -0.00025763674372099706,
+            "peak": 0.55303955078125,
+            "active_samples": [
+              3462,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/c6cd72fa87e6d1729b576268131e9c8e190067ff5c20baa9a67ef2dcc78efcbd.wav",
+            "sha256": "c6cd72fa87e6d1729b576268131e9c8e190067ff5c20baa9a67ef2dcc78efcbd"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -2.9932,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:Nj'a": {
+        "items": [
+          {
+            "source": "533e821a09de36307065ffff2af79796956e95ac6901b2b85aa663794c7132b0",
+            "start": 926,
+            "gain": 1.2906154744517253,
+            "samples": 3528,
+            "rms": 0.09499708107955243,
+            "error_dB": -0.0002668822144824286,
+            "peak": 0.44232177734375,
+            "active_samples": [
+              3506,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/90dab20014bae58dd83cc38e55ca0c5a8a22660c1bce8ee0197f92c3dc3bfc1e.wav",
+            "sha256": "90dab20014bae58dd83cc38e55ca0c5a8a22660c1bce8ee0197f92c3dc3bfc1e"
+          },
+          {
+            "source": "609953f691f0ddce9ff4617528fdb3bf4be57427b4045ebcdb4ac1858028d93c",
+            "start": 904,
+            "gain": 0.818403973771041,
+            "samples": 3528,
+            "rms": 0.09499716846524114,
+            "error_dB": -0.00025889226268270197,
+            "peak": 0.584747314453125,
+            "active_samples": [
+              3462,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/a538f837e30721b92d0258017e45cf545ed3e4fe372c752b12e72e7b273cd53b.wav",
+            "sha256": "a538f837e30721b92d0258017e45cf545ed3e4fe372c752b12e72e7b273cd53b"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -1.99546,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:Nj'ow": {
+        "items": [
+          {
+            "source": "690454776eb20ad2b295612d2a096f546fcbc6a9e0d2d7e1ebb30dd547e6c015",
+            "start": 948,
+            "gain": 1.4064777183052615,
+            "samples": 3528,
+            "rms": 0.0949971185325566,
+            "error_dB": -0.0002634577661414664,
+            "peak": 0.43182373046875,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/1693d43f4e66f78c9eebdf6741619aca169b88888d34c99ed89350461a49ae64.wav",
+            "sha256": "1693d43f4e66f78c9eebdf6741619aca169b88888d34c99ed89350461a49ae64"
+          },
+          {
+            "source": "3e79d35b4d8e140cc47c89250b0a3033b4105ae8655d681ae86a05b668081f09",
+            "start": 904,
+            "gain": 1.2248700322270123,
+            "samples": 3528,
+            "rms": 0.09499702749405371,
+            "error_dB": -0.00027178171090997923,
+            "peak": 0.460968017578125,
+            "active_samples": [
+              3506,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/186df17f8a265ef42e01075a1f7858aed49b760ff3df7b141a56ea86163571e5.wav",
+            "sha256": "186df17f8a265ef42e01075a1f7858aed49b760ff3df7b141a56ea86163571e5"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -0.99773,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:Njw'o": {
+        "items": [
+          {
+            "source": "a92a1b944b8a26e80323ea3b4f888b49e10eb6bcd50769c7c8d8d208c6830b57",
+            "start": 948,
+            "gain": 2.636461862241364,
+            "samples": 3528,
+            "rms": 0.09499695955726262,
+            "error_dB": -0.00027799339664796017,
+            "peak": 0.3636474609375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/dcabcbde1a079ec25c886ef161c6a91d961c428a5a3925754c7e3693301f25b3.wav",
+            "sha256": "dcabcbde1a079ec25c886ef161c6a91d961c428a5a3925754c7e3693301f25b3"
+          },
+          {
+            "source": "4c2894164b4197a52f3bca9e850546874c5778eb72132a031af05ec81ac0ef84",
+            "start": 904,
+            "gain": 2.5902188623907345,
+            "samples": 3528,
+            "rms": 0.09499736681186588,
+            "error_dB": -0.00024075682641844215,
+            "peak": 0.391876220703125,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/4685ad03d24fe5851676f62d4418002f607d6734c673084b7a0237e85e23ed9a.wav",
+            "sha256": "4685ad03d24fe5851676f62d4418002f607d6734c673084b7a0237e85e23ed9a"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:Nw'e": {
+        "items": [
+          {
+            "source": "e94b1812b47cf5454c7e8e8a15610015b39e38c349a0a818bf87bb034a949207",
+            "start": 926,
+            "gain": 1.0309492359983745,
+            "samples": 3528,
+            "rms": 0.09499707360034301,
+            "error_dB": -0.00026756606275924746,
+            "peak": 0.49273681640625,
+            "active_samples": [
+              3506,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/d45d0867350d8fca0bada92313c9aea42328511aa13709f69214f40c999d52e7.wav",
+            "sha256": "d45d0867350d8fca0bada92313c9aea42328511aa13709f69214f40c999d52e7"
+          },
+          {
+            "source": "1b12efa84c6f1a47723bd458224461ccd2c2ad743cf02464b05c4fd38095a3bf",
+            "start": 904,
+            "gain": 0.8935227248768677,
+            "samples": 3528,
+            "rms": 0.0949971835028409,
+            "error_dB": -0.0002575173277892833,
+            "peak": 0.573272705078125,
+            "active_samples": [
+              3462,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/2ac1055898dd080ca750700710d97df3b5efa3d9e10d5e9d910bb27fb042c830.wav",
+            "sha256": "2ac1055898dd080ca750700710d97df3b5efa3d9e10d5e9d910bb27fb042c830"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -1.99546,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:Nw'i": {
+        "items": [
+          {
+            "source": "3849ce8fba6f6f5a5c6ea9fac89af1cffececa94adb9d39dc793ac71612df08d",
+            "start": 926,
+            "gain": 0.9101967776545195,
+            "samples": 3528,
+            "rms": 0.0949971654516075,
+            "error_dB": -0.0002591678086816126,
+            "peak": 0.360198974609375,
+            "active_samples": [
+              3506,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/5d286da2365e47b2b872aa482aa4516a2ee85bc349507782efdbc4bea725d08e.wav",
+            "sha256": "5d286da2365e47b2b872aa482aa4516a2ee85bc349507782efdbc4bea725d08e"
+          },
+          {
+            "source": "0eb96f1bb2b8267bfc3d1445dda2a37d7c3d1c115228292f6696ae5cf9d10b25",
+            "start": 904,
+            "gain": 0.867151097046666,
+            "samples": 3528,
+            "rms": 0.09499689580812141,
+            "error_dB": -0.0002838221957312005,
+            "peak": 0.331085205078125,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/a647a6f01d009f60d41ad7c255b50e547b8d6f76bc115cc23916ba1143e5e03b.wav",
+            "sha256": "a647a6f01d009f60d41ad7c255b50e547b8d6f76bc115cc23916ba1143e5e03b"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.99773,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "es:Nw'o": {
+        "items": [
+          {
+            "source": "9815c8aca66b937fc216252174841f1e8af4673b6e01105201aa805738500b5c",
+            "start": 948,
+            "gain": 1.70069853627919,
+            "samples": 3528,
+            "rms": 0.09499691653125154,
+            "error_dB": -0.00028192740958965225,
+            "peak": 0.41668701171875,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/fb8e11e5fff38de1a1fe98b28cb943ff17161efaf625109794af66dfd4214e28.wav",
+            "sha256": "fb8e11e5fff38de1a1fe98b28cb943ff17161efaf625109794af66dfd4214e28"
+          },
+          {
+            "source": "33395c1bf807eba3c8751ac16a73b552c3d897d8aa38f96423a9f16d06ea590d",
+            "start": 904,
+            "gain": 1.8739636172296201,
+            "samples": 3528,
+            "rms": 0.09499712240345907,
+            "error_dB": -0.000263103837185057,
+            "peak": 0.630889892578125,
+            "active_samples": [
+              3506,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/763d644e7be92993a9da64173a722a2acf773acd57ed5a510aea95a7a9f51251.wav",
+            "sha256": "763d644e7be92993a9da64173a722a2acf773acd57ed5a510aea95a7a9f51251"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -0.99773,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "pl:N'y": {
+        "items": [
+          {
+            "source": "eb0a0b919a2ee9fedd8d279200bdf837e8c0a58992a07b0063f0d304ed0ab2ad",
+            "start": 926,
+            "gain": 1.8053779574214095,
+            "samples": 3528,
+            "rms": 0.09499696485926852,
+            "error_dB": -0.00027750861653405746,
+            "peak": 0.410064697265625,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/27967c63170d5708d11453f53e80cf562e07cdaa6935ab4c71a7dc9b59574b48.wav",
+            "sha256": "27967c63170d5708d11453f53e80cf562e07cdaa6935ab4c71a7dc9b59574b48"
+          },
+          {
+            "source": "24521a99249b264c9effdacafb25a840f459ae63f374a1f70182baea75200e88",
+            "start": 904,
+            "gain": 0.591844937385541,
+            "samples": 3528,
+            "rms": 0.09499712355389237,
+            "error_dB": -0.0002629986494044224,
+            "peak": 0.359100341796875,
+            "active_samples": [
+              3506,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/2b58e51907f8a05ecbff862f1ef69ffe48cf9644e801d1180829c7ba88d2de5b.wav",
+            "sha256": "2b58e51907f8a05ecbff862f1ef69ffe48cf9644e801d1180829c7ba88d2de5b"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            -0.99773,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "pl:Njw'y": {
+        "items": [
+          {
+            "source": "4cac387ba1ee047b4b94ad9356554520e0c699fb9bf1ac8e9c5ae32498e87fc5",
+            "start": 926,
+            "gain": 1.574604587921149,
+            "samples": 3528,
+            "rms": 0.09499694702613169,
+            "error_dB": -0.00027913915992194605,
+            "peak": 0.4073486328125,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/2fbb4c4962e18fe67d739793729b8559bf23f0cb21dad764185251b0ac90fcbf.wav",
+            "sha256": "2fbb4c4962e18fe67d739793729b8559bf23f0cb21dad764185251b0ac90fcbf"
+          },
+          {
+            "source": "c9cab6a29c666c6f47f6269baa840370272a7c1770276cdb732ce5676f631771",
+            "start": 904,
+            "gain": 1.2673764000757846,
+            "samples": 3528,
+            "rms": 0.09499717076749602,
+            "error_dB": -0.000258681760287472,
+            "peak": 0.456573486328125,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/c90bc71f11b4cd70f801ea6b81ecd1056c745c11ba4c50924b95ac9a4428f993.wav",
+            "sha256": "c90bc71f11b4cd70f801ea6b81ecd1056c745c11ba4c50924b95ac9a4428f993"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      }
+    },
+    "tense": {
+      "ku": {
+        "items": [
+          {
+            "source": "c69036ce338b696476724b79e0c1ae8d17c0a1f9853c66b7d209503585e47ef0",
+            "start": 3785,
+            "gain": 0.5124719756271391,
+            "samples": 3528,
+            "rms": 0.09499726944344894,
+            "error_dB": -0.0002496595127305438,
+            "peak": 0.33856201171875,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/8dd41f9f47aae1cb5ddf32a8f971773d06387cd7781270c030eab84bc3c0c291.wav",
+            "sha256": "8dd41f9f47aae1cb5ddf32a8f971773d06387cd7781270c030eab84bc3c0c291"
+          },
+          {
+            "source": "72628db20a9a1feeceb317cd622e16cac57243d2d2911235b8d828f6659b7cf4",
+            "start": 3194,
+            "gain": 0.46700012560786025,
+            "samples": 3528,
+            "rms": 0.09499720367292269,
+            "error_dB": -0.00025567311431558574,
+            "peak": 0.34027099609375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/df415e485c818682da7335885d6d8f8360351bd54213f0a9fabdde2dfb0f13c2.wav",
+            "sha256": "df415e485c818682da7335885d6d8f8360351bd54213f0a9fabdde2dfb0f13c2"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "ka": {
+        "items": [
+          {
+            "source": "5b9be5e4f66e0b3566261a260c41519eb0116960fdeb1894c60e1aa74dc9fa41",
+            "start": 3558,
+            "gain": 0.4646999127151863,
+            "samples": 3528,
+            "rms": 0.0949970352150247,
+            "error_dB": -0.00027107575725089395,
+            "peak": 0.33990478515625,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/93cd340ef49348be2237ab6b4a007e70ace8dfe2ca60ba747d57f93c1408aa0c.wav",
+            "sha256": "93cd340ef49348be2237ab6b4a007e70ace8dfe2ca60ba747d57f93c1408aa0c"
+          },
+          {
+            "source": "8357f56861856f0c4f697dd26512867b2e9b860a17a903b441dabf4f99a6ee22",
+            "start": 3012,
+            "gain": 0.45074098224974923,
+            "samples": 3528,
+            "rms": 0.09499703366166043,
+            "error_dB": -0.00027121778642782355,
+            "peak": 0.32568359375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/237a5456cb894aacaa1d45b1df8dcfcf0f5d2f31218986640999ba61bf124d46.wav",
+            "sha256": "237a5456cb894aacaa1d45b1df8dcfcf0f5d2f31218986640999ba61bf124d46"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "tu": {
+        "items": [
+          {
+            "source": "9614a0ca88fb08024c4ca794e60c07581a21ac9f6033005abab7eeb9a5f4da5f",
+            "start": 3082,
+            "gain": 0.5224848769072994,
+            "samples": 3528,
+            "rms": 0.09499708617036082,
+            "error_dB": -0.0002664167454583108,
+            "peak": 0.3330078125,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/d578d191f65b91c7841716d24ea7ad8c4a1e5069765b65f214105dadc1e1a480.wav",
+            "sha256": "d578d191f65b91c7841716d24ea7ad8c4a1e5069765b65f214105dadc1e1a480"
+          },
+          {
+            "source": "fcaf9afffe17909a45753162a59e953f9694c3afdd0ca0dbded65c4d6c39bdd2",
+            "start": 2571,
+            "gain": 0.48441712393365277,
+            "samples": 3528,
+            "rms": 0.09499703519557291,
+            "error_dB": -0.0002710775357914377,
+            "peak": 0.34320068359375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/5f4b92d335ed178863a9a4ad52d3c020786273dd58983655abd8e5883708ac6c.wav",
+            "sha256": "5f4b92d335ed178863a9a4ad52d3c020786273dd58983655abd8e5883708ac6c"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "ta": {
+        "items": [
+          {
+            "source": "0a207f06cb1fba198701392f7ea1295ce6c7872f45015e162ab9279bd3e3629a",
+            "start": 3179,
+            "gain": 0.4967649434278867,
+            "samples": 3528,
+            "rms": 0.09499728084077891,
+            "error_dB": -0.000248617420205909,
+            "peak": 0.33636474609375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/161dbdcc81de1e109dba3711d950aed02f4fcd05e0ded96e477c1f91e595794a.wav",
+            "sha256": "161dbdcc81de1e109dba3711d950aed02f4fcd05e0ded96e477c1f91e595794a"
+          },
+          {
+            "source": "d3b5704a3635b02081acddf96665d6eba39aa6609954f43e16896e1c98571791",
+            "start": 2633,
+            "gain": 0.4718509827748889,
+            "samples": 3528,
+            "rms": 0.09499725122411323,
+            "error_dB": -0.00025132536223680446,
+            "peak": 0.31463623046875,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/f88ae53b3be0d1268cd77f3190354e252b7ce982235f14d2009877e487b72094.wav",
+            "sha256": "f88ae53b3be0d1268cd77f3190354e252b7ce982235f14d2009877e487b72094"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "lu": {
+        "items": [
+          {
+            "source": "fa3cd18a30405efdde0c384dd3558429e46f33287823dc5e1ba473851f08189f",
+            "start": 3648,
+            "gain": 0.46236795769991473,
+            "samples": 3528,
+            "rms": 0.09499706455804335,
+            "error_dB": -0.0002683928294968939,
+            "peak": 0.327362060546875,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/74857ef2023f05792c56e40fa4e2c3319bc75b76c32e5e5d313b2ec8d15b2fe4.wav",
+            "sha256": "74857ef2023f05792c56e40fa4e2c3319bc75b76c32e5e5d313b2ec8d15b2fe4"
+          },
+          {
+            "source": "ee02b5574cbc7d1bb67936b7c798987ea726bcbdeaecb29a3c06ac4c643aca14",
+            "start": 2904,
+            "gain": 0.46223861523594717,
+            "samples": 3528,
+            "rms": 0.09499715331509666,
+            "error_dB": -0.0002602774881116706,
+            "peak": 0.3271484375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/ed46f39ea0b1d56f1b6bcf2d3a36d9edcc67d9e6f7883311cb35e733631b136d.wav",
+            "sha256": "ed46f39ea0b1d56f1b6bcf2d3a36d9edcc67d9e6f7883311cb35e733631b136d"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      },
+      "la": {
+        "items": [
+          {
+            "source": "9877be5b0f08199f7831847b4406e9daae52cc28a1ea3cf0a67e135edf4e6655",
+            "start": 3479,
+            "gain": 0.4378388500223184,
+            "samples": 3528,
+            "rms": 0.09499714325436566,
+            "error_dB": -0.00026119737255810986,
+            "peak": 0.33062744140625,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/2486a61f5a62652828e50f366e1eab36097b9631692fd5e97bf3667be1e8ed02.wav",
+            "sha256": "2486a61f5a62652828e50f366e1eab36097b9631692fd5e97bf3667be1e8ed02"
+          },
+          {
+            "source": "a5d6eedc9eeb0971c6b97cc4939b7b507d0993b0c6809f50fd4d8a12214c7605",
+            "start": 2799,
+            "gain": 0.4565807652681729,
+            "samples": 3528,
+            "rms": 0.0949969719522293,
+            "error_dB": -0.0002768600834753544,
+            "peak": 0.34906005859375,
+            "active_samples": [
+              3528,
+              3528,
+              3528
+            ],
+            "file": "audio/windows/729a64748bc115c9caf4b5e3100c858920a36c443cca102967b010844a7ae021.wav",
+            "sha256": "729a64748bc115c9caf4b5e3100c858920a36c443cca102967b010844a7ae021"
+          }
+        ],
+        "test": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [],
+          "eligible": true
+        },
+        "negative": {
+          "delta_ms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "issues": [
+            "duplicate"
+          ],
+          "eligible": false
+        }
+      }
+    }
+  },
+  "hashes": {
+    "scripts/windows_abx.py": "295965eabc93b472aa7241f045f4d557fa90b8c8e05bdafe23c535d97be232cb",
+    "scripts/abx_duration.py": "4d517d8e7e377de3742145bdc51a9bfbc4269de159288fcdcc5a76719580155c",
+    "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+    "docs/window-plan.md": "4dbdcf5f41b1b70bf1a535ba570f0c72c9055e9f9a8a32ac86504fbf0b81046d",
+    "reports/abx-duration.json": "cbcb4ddaf2ebf9f525fbd59b9ef8c00736c78ac6efc5128da1d7ce0fefe2bcbe"
+  },
+  "levels_dB": [
+    -25,
+    -35,
+    -45
+  ],
+  "rate": 22050,
+  "size": 3528,
+  "edge": 110,
+  "rms": 0.095,
+  "numpy": "2.3.5",
+  "praat": "6.1.38"
+}

@@ -163,6 +163,52 @@ def check_audio(page, profile):
     expect_result(page, chr(0x175DA))
     page.locator("#labPlayers .primary").click()
     page.wait_for_function("audioEnds.length===20 && player.ended")
+    page.locator("#witnessBtn").click()
+    expect_result(page, chr(0x187EF))
+    require(page.locator("#cols button").count()==0, "Version comparison counted as reading")
+    page.locator("#contextActions .primary").click()
+    page.wait_for_function("audioEnds.length===22 && player.ended")
+    if profile in ("chrome","iphone"):
+        page.screenshot(path=ROOT / f"output/playwright/{profile}-editions.png",full_page=True)
+    page.locator("#query").fill("U+187F0")
+    expect_result(page, chr(0x187F0))
+    page.locator("#contextActions button").first.click()
+    page.wait_for_function("audioEnds.length===25 && player.ended")
+    page.locator("#query").fill("U+18D0F")
+    expect_result(page, chr(0x18D0F))
+    require(page.locator("#cols button").count()==0, "Substitution counted as reading")
+    page.locator("#contextActions button").first.click()
+    page.wait_for_function("audioEnds.length===26 && player.ended")
+    page.locator("#reset").click()
+    page.locator("#query").fill("⁴??")
+    expect_result(page, chr(0x171E5))
+    require("等别未定" in page.locator("#cols").inner_text(), "False grade")
+    page.locator("#testBtn").click()
+    page.locator("#testType").select_option("tense")
+    choices=page.locator("#testChoices button")
+    for i in range(3):
+        require(choices.first.is_disabled(),"Answer enabled too soon")
+        page.locator("#testPlayers button").nth(i).click()
+        page.wait_for_function("i=>heard.size===i && audioEnds.length===26+i",arg=i+1)
+    require(page.evaluate("deck.length===6 && player.ended") and choices.last.is_enabled(),"Failed ABX")
+    require(page.locator("#testDialog").evaluate("el=>el.scrollWidth<=el.clientWidth+1"),"ABX overflow")
+    if profile in ("chrome","iphone"):
+        page.screenshot(path=ROOT / f"output/playwright/{profile}-abx.png")
+    choices.last.click()
+    require(page.evaluate("results[0].match===null"), "Abstention counted as match")
+    page.locator("#testNext").click()
+    require(choices.first.is_disabled(), "Stale answer")
+    page.locator("#testType").select_option("ng")
+    page.locator("#testMode").select_option("window")
+    require(page.evaluate("results.length===0 && deck.length===16"),"Failed reset")
+    for i in range(3):
+        page.locator("#testPlayers button").nth(i).click()
+        page.wait_for_function("i=>heard.size===i && audioEnds.length===29+i",arg=i+1)
+    require(page.evaluate("audioEnds.slice(-3).every(v=>v===160)"),"Window duration changed")
+    choices.first.click()
+    require(page.evaluate("results[0].mode==='window'"),"Window label")
+    page.locator("#closeTest").click()
+    page.wait_for_function("deck.length===0 && results.length===0")
     page.locator("#reset").click()
     require(page.locator("#lab").is_hidden(), "Stale study")
     page.locator("#poemBtn").click()
@@ -214,7 +260,10 @@ def run(pw, profile, url, text, search_codes):
             "rendered_font": font, "search_by_code_and_char": search_codes,
             "horizontal_overflow": False, "trusted_audio_ended_ms": ended,
             "playback_order": ["three sample modes × 3", "U+17002 × 2", "U+17070 × 1",
-                               "U+173CC × 1", "U+18D1F × 1", "ku A/D", "ŋ/g × 4"],
+                               "U+173CC × 1", "U+18D1F × 1", "ku A/D", "ŋ/g × 4",
+                               "6077 × 2", "U+187F0 expansion × 3", "U+18D0F witness × 1",
+                               "tense ABX × 3", "ŋ/g window ABX × 3"],
+            "unknown_grade_checked":"U+171E5", "abx_abstention":True,
             "silent_checked": ["U+18D20", "U+187F0"], "playable_filter": 6021, "recovered_filter":15,
             "mp3_duration_s": seconds, "verse_tokens": 34, "audio_prefetch": False,
         }

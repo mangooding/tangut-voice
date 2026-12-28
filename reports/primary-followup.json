@@ -1,0 +1,486 @@
+{
+  "api": "https://{lang}.wiktionary.org/w/api.php",
+  "modules": {
+    "Kychanov2006": {
+      "oldids": {
+        "en": 79050795,
+        "ja": 1875280,
+        "zh": 7647197
+      },
+      "sha256": "3837502e80cc45d1ccba47820e42ffd566712773ecfdf74193ed2b4af610fb34"
+    },
+    "LFW2008": {
+      "oldids": {
+        "en": 79050796,
+        "ja": 1875278,
+        "zh": 7647192
+      },
+      "sha256": "831dbb5fb4a7710f36ca1fda8860826ddb10860ca3cb7aa48f06c5bdc58be9ae"
+    },
+    "Miyake": {
+      "oldids": {
+        "en": 79050797,
+        "ja": 1875279,
+        "zh": 7647196
+      },
+      "sha256": "0f19cf630eef1ebb2f099eaa2d888389393b962d020da4f080b39f3253d2f23b"
+    },
+    "Nishida1966": {
+      "oldids": {
+        "en": 79050798,
+        "ja": 1875282,
+        "zh": 7647213
+      },
+      "sha256": "147b028b15afd0bc5411e6a3e39d4e8bbdda0dac3d1d988993b3f66889118058"
+    },
+    "Sofronov1968": {
+      "oldids": {
+        "en": 79050799,
+        "ja": 1875281,
+        "zh": 7647212
+      },
+      "sha256": "8771d4dc3acbbbd1a07d21e52fcd15702f8adfbd2b016e71f8e4ff7684f298be"
+    }
+  },
+  "pages": {
+    "U+17026": {
+      "en": {
+        "locators": {},
+        "revision": 66524376,
+        "sha256": "8cb30aedc91499d7943ee9a66c7a61e6ee46a96f4e96eda9cc958e32a58ed87a",
+        "state": "explicit_unknown"
+      },
+      "zh": {
+        "locators": {},
+        "revision": 7655967,
+        "sha256": "e54a636cd02bbdfae31a0c78766358af46032d8e004c6d357dd3895e815fafea",
+        "state": "explicit_unknown"
+      }
+    },
+    "U+17034": {
+      "en": {
+        "locators": {},
+        "revision": 66524411,
+        "sha256": "35fa9790ca15d14e289adf0e9cc39064b566b3c72117433f8727597b520a39df",
+        "state": "template"
+      },
+      "ja": {
+        "locators": {},
+        "revision": 2098312,
+        "sha256": "86cc82b5749e026302bf3218736d97f94647be3ea37f6ca4cd5d27790338b4b2",
+        "state": "template"
+      }
+    },
+    "U+170D0": {
+      "en": {
+        "locators": {
+          "tyb": "38A65",
+          "wh": "M07.242"
+        },
+        "revision": 92349541,
+        "sha256": "b7dfac155d994f16d96f39ee2db32f3deaf90f16b7e76d8a5c0ebd0342c81e50",
+        "state": "template"
+      }
+    },
+    "U+17100": {
+      "en": {
+        "locators": {},
+        "revision": 83302022,
+        "sha256": "bc8ae85f4df06c70db77cd24ea243fd15b336906798b02e774f20c99df3cc739",
+        "state": "template"
+      }
+    },
+    "U+17107": {
+      "en": {
+        "locators": {},
+        "revision": 89633003,
+        "sha256": "eef5f1903f94462673803b9ac1a9c4bd62c662e23ddc17966f9d5812d58a6127",
+        "state": "explicit_unknown"
+      }
+    },
+    "U+17185": {
+      "en": {
+        "locators": {
+          "tya": "39A17",
+          "tyb": "39A77"
+        },
+        "revision": 83303292,
+        "sha256": "ee2dc954baa122d3a4070d9395def12626e952232abe0874c660b127f5935b5e",
+        "state": "template"
+      }
+    },
+    "U+171E5": {
+      "en": {
+        "locators": {
+          "tya": "45A66",
+          "tyb": "45B62"
+        },
+        "revision": 83304165,
+        "sha256": "f3f78374671dd251f1fad063274a0a05b7c1dca13049f15897d67b80a8bdd7c4",
+        "state": "template"
+      }
+    },
+    "U+1720E": {
+      "en": {
+        "locators": {
+          "tya": "12B35",
+          "tyb": "20B14"
+        },
+        "revision": 89610251,
+        "sha256": "fa6df9c1a530cd15e49384a0ab5e41f1e32d412844fd5d25f7b43591700bfd8b",
+        "state": "template"
+      },
+      "ja": {
+        "locators": {},
+        "revision": 2139268,
+        "sha256": "5e6f20284eb106501e5043a0bbda449897337673058f30fb523adf8d23197fd9",
+        "state": "template"
+      }
+    },
+    "U+17216": {
+      "en": {
+        "locators": {},
+        "revision": 66527398,
+        "sha256": "2259ae398b35e7fb82c0d792607d7b54520cf6d2e7cd6e2efb8042066f544878",
+        "state": "template"
+      },
+      "ja": {
+        "locators": {},
+        "revision": 2139294,
+        "sha256": "09c6c3993892880142377a8e090856c2c814418f495687f524ef963ee9b9cd21",
+        "state": "template"
+      }
+    },
+    "U+17252": {
+      "en": {
+        "locators": {},
+        "revision": 66527538,
+        "sha256": "33fbccc344f9a6fabb17eea2dd6d18fceb0abcd2cb91c87b0f998f95b7cb36f5",
+        "state": "template"
+      }
+    },
+    "U+172B2": {
+      "en": {
+        "locators": {},
+        "revision": 66527740,
+        "sha256": "3d2dc19aacc37e28445a489c0103ba1851f86f3f6195847f91b76ab7aa17cdcd",
+        "state": "explicit_unknown"
+      }
+    },
+    "U+172E7": {
+      "en": {
+        "locators": {},
+        "revision": 66530615,
+        "sha256": "e4eb71342de7d203de46e130529d6cd651a59111fd65c28578269fb9ee09836a",
+        "state": "explicit_unknown"
+      }
+    },
+    "U+172F4": {
+      "en": {
+        "locators": {
+          "tya": "34B51",
+          "tyb": "35A46"
+        },
+        "revision": 83306581,
+        "sha256": "85395f1ab6196d57c78b803a8378f1d9df7c8aba980b5d5a367b4cd6115a0c71",
+        "state": "template"
+      }
+    },
+    "U+17313": {
+      "en": {
+        "locators": {
+          "tya": "41A61",
+          "tyb": "41B32"
+        },
+        "revision": 83306819,
+        "sha256": "ba16686149bc149fbcd08a9953bc908ae29fc9fd3ee35ab5b08341b9fa31723c",
+        "state": "template"
+      }
+    },
+    "U+17315": {
+      "en": {
+        "locators": {
+          "tya": "19A24",
+          "tyb": "19B41"
+        },
+        "revision": 66530866,
+        "sha256": "77dcb988d586b0a5c377e729c718ee0e1be16ba1903099c97e7a19b7f9e45afe",
+        "state": "template"
+      }
+    },
+    "U+17316": {
+      "en": {
+        "locators": {},
+        "revision": 83306839,
+        "sha256": "cba2b8d766298a06ec96520bfc75f6be812023ca718f1baf998bc09999f9792d",
+        "state": "template"
+      }
+    },
+    "U+17324": {
+      "en": {
+        "locators": {
+          "tya": "54B37"
+        },
+        "revision": 83306943,
+        "sha256": "d4f0c5e844b3b20c75e2da95738806000ce0d93c7b71d78854207754ab22e41f",
+        "state": "template"
+      }
+    },
+    "U+1736F": {
+      "en": {
+        "locators": {},
+        "revision": 66539045,
+        "sha256": "3bb56892cd88b44b3f7431b260f95778452282fa2be212948cd27c0bf62d6eac",
+        "state": "template"
+      }
+    },
+    "U+173AA": {
+      "en": {
+        "locators": {},
+        "revision": 66539866,
+        "sha256": "949022fe3b7f25b18ecf003e5ce625a14a5ed36b4b44ee20ce87942182bdfc46",
+        "state": "explicit_unknown"
+      }
+    },
+    "U+18028": {
+      "en": {
+        "locators": {},
+        "revision": 89524610,
+        "sha256": "2af9eb0dabe3cb6ede1fec4f866c3a011d48cd62b9358b039859535151654413",
+        "state": "template"
+      }
+    },
+    "U+18031": {
+      "en": {
+        "locators": {},
+        "revision": 89524827,
+        "sha256": "1a123d8dbb25cda0f36f36eb2acdc9dbdac8e657bf2e132b2ed3e07a6f51a445",
+        "state": "template"
+      }
+    },
+    "U+1804B": {
+      "en": {
+        "locators": {},
+        "revision": 89525076,
+        "sha256": "c8b835b0a951bb499f84571241ade352f8cbcb155dafc634278b6432c45e8db8",
+        "state": "template"
+      }
+    },
+    "U+1808A": {
+      "en": {
+        "locators": {},
+        "revision": 89526081,
+        "sha256": "e50d3f45275e7abf4d963288a50983dca28ea8064b1d053accc519ca2837af3d",
+        "state": "template"
+      }
+    },
+    "U+180B5": {
+      "en": {
+        "locators": {},
+        "revision": 89532261,
+        "sha256": "8e0a472ffc1dcac0f625fbce44a5970648b7ad667296ea3d5ebb815d0b2e3626",
+        "state": "template"
+      }
+    },
+    "U+18110": {
+      "en": {
+        "locators": {},
+        "revision": 89537896,
+        "sha256": "952a9952601f780ba070b59daa61e7f6d955646c52db72204ed4f40a65a965bf",
+        "state": "template"
+      }
+    },
+    "U+18166": {
+      "en": {
+        "locators": {},
+        "revision": 89547540,
+        "sha256": "2809f98d708d622d1f78df2706d62aef67b52082a24fab2d1836bf1eef519894",
+        "state": "template"
+      }
+    },
+    "U+1817D": {
+      "en": {
+        "locators": {},
+        "revision": 93476179,
+        "sha256": "455bcd0f941c1e8c5d6913ee30a56c25bfae2ee2b99194f87f0fa1863e13b0b2",
+        "state": "template"
+      }
+    },
+    "U+18189": {
+      "en": {
+        "locators": {},
+        "revision": 89547735,
+        "sha256": "36d3a102888e19018951525f627a554f2380a8aad3e62248255e0f7b500ae07b",
+        "state": "template"
+      }
+    },
+    "U+18190": {
+      "en": {
+        "locators": {},
+        "revision": 89547769,
+        "sha256": "edc90ab21c357752ea5d9777938c4f3a0c02fdb38d3a880ec5f7bc3b22a3480c",
+        "state": "template"
+      }
+    },
+    "U+181A5": {
+      "en": {
+        "locators": {},
+        "revision": 89552290,
+        "sha256": "3ad0f36caeba8334e1290bc52175d24fc0a12ca3a06a11df5ba549542027a15f",
+        "state": "template"
+      }
+    },
+    "U+1823F": {
+      "en": {
+        "locators": {},
+        "revision": 89564754,
+        "sha256": "4c197dcb388735a4611ad2bab8d56d9a5289e614a94b9d3f801d58ad7e116c66",
+        "state": "template"
+      }
+    },
+    "U+182A5": {
+      "en": {
+        "locators": {},
+        "revision": 93521417,
+        "sha256": "154d8f9dabdf12b28729bc1e002702043a9ab40c31bddb1db6a94d3095e205a1",
+        "state": "template"
+      }
+    }
+  },
+  "raw_miyake_count": 6060,
+  "target_codes": [
+    "U+17026",
+    "U+17034",
+    "U+170D0",
+    "U+17100",
+    "U+17107",
+    "U+17185",
+    "U+171E5",
+    "U+1720E",
+    "U+17216",
+    "U+17252",
+    "U+172B2",
+    "U+172E7",
+    "U+172F4",
+    "U+17313",
+    "U+17315",
+    "U+17316",
+    "U+17324",
+    "U+1736F",
+    "U+173AA",
+    "U+173CD",
+    "U+173D7",
+    "U+173E7",
+    "U+1748A",
+    "U+174CC",
+    "U+174EF",
+    "U+17513",
+    "U+1751F",
+    "U+17583",
+    "U+176F3",
+    "U+176FD",
+    "U+1770C",
+    "U+1771B",
+    "U+1773A",
+    "U+17745",
+    "U+177B9",
+    "U+17847",
+    "U+1784A",
+    "U+1784C",
+    "U+17856",
+    "U+17872",
+    "U+1789C",
+    "U+17917",
+    "U+1798D",
+    "U+179A8",
+    "U+179C2",
+    "U+179C4",
+    "U+17A00",
+    "U+17A1F",
+    "U+17A43",
+    "U+17A7A",
+    "U+17AC6",
+    "U+17AD8",
+    "U+17ADD",
+    "U+17AEA",
+    "U+17B3D",
+    "U+17B59",
+    "U+17B70",
+    "U+17B9C",
+    "U+17C15",
+    "U+17C32",
+    "U+17C5F",
+    "U+17CD7",
+    "U+17CF0",
+    "U+17D36",
+    "U+17D8C",
+    "U+17D92",
+    "U+17DAC",
+    "U+17DCB",
+    "U+17DD2",
+    "U+17DD5",
+    "U+17DF0",
+    "U+17DFD",
+    "U+17E27",
+    "U+17E52",
+    "U+17E92",
+    "U+17E9B",
+    "U+17EE5",
+    "U+17FB0",
+    "U+17FB3",
+    "U+18028",
+    "U+18031",
+    "U+1804B",
+    "U+1808A",
+    "U+180B5",
+    "U+18110",
+    "U+18166",
+    "U+1817D",
+    "U+18189",
+    "U+18190",
+    "U+181A5",
+    "U+1823F",
+    "U+182A5",
+    "U+182F7",
+    "U+1837F",
+    "U+18382",
+    "U+18385",
+    "U+183C5",
+    "U+18403",
+    "U+18433",
+    "U+18443",
+    "U+1845A",
+    "U+18477",
+    "U+184A0",
+    "U+184E7",
+    "U+184F4",
+    "U+18506",
+    "U+1859D",
+    "U+185A1",
+    "U+185BD",
+    "U+185D1",
+    "U+185E6",
+    "U+1869E",
+    "U+186A7",
+    "U+186C4",
+    "U+186E0",
+    "U+186FC",
+    "U+1873F",
+    "U+18749",
+    "U+1875D",
+    "U+18769",
+    "U+1876B"
+  ],
+  "target_count": 121,
+  "unknown_grade_in_queue": 65,
+  "unknown_grade_segment_states": {
+    "incomplete": 68,
+    "unmarked": 25
+  },
+  "unknown_grade_superscripts": {
+    "²": 4,
+    "¹": 2,
+    "⁰": 86,
+    "⁴": 1
+  }
+}

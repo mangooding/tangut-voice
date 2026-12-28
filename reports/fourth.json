@@ -1,0 +1,521 @@
+{
+  "hashes": {
+    "scripts/fourth.py": "49656ea940c32a7cba279c8beb2b7c8de86203554cb901bae7f500e560d7e1a5",
+    "docs/fourth-plan.md": "a55c8f38fdf7409abef86b3aafa510e98ef82be69be250265cfa3b231efda077",
+    "reports/recovery.json": "6a72a4d0a252bba792192e98306cea8a747e8d31a01cbdf7062719317dfb6ea2",
+    "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f",
+    "data/listening.json": "4a07ecba13309b7c6117436c4c873682e1b0b19e411a00b097ef36759e9fa847",
+    "reports/silent-current.tsv": "055b68430c267490d20ab818751e421de260853d5b44f7319ad65fd4abf176b8",
+    "reports/primary-followup.tsv": "d324857ecb4b971fe28b61a3199162f9b6a82b1d30ce82d298061d164cf9f59d",
+    "reports/primary-followup.json": "9ebb533e7dea011a6209e914730b2f29ec0131521a095d694fd0baddc8af5b42",
+    "reports/editions.tsv": "5b66f9b2d8032774e477e163124c405071ba85ef01eb16827baf69ca523f0d31",
+    "reports/edition-audio.json": "b726f6d1cae11f89ea67aed6096cb8372f6f7d37b7b4deb646d6253fb6f19eb5",
+    "reports/rhyme70.json": "7185755bb02bcd55105c93faa5e2ae86acd36d88cab209543de3802ff05524d7",
+    "reports/nasal.json": "f91b6f9abfff3b5dcf18f0342df3aa40c425a4e19bfd1b58d12a77f9ecbdc187",
+    "reports/tense.json": "bf5d0ee70ad2db7dd956d5775f984609a6702dd465cf20ea7f6dd9c51c9b2685",
+    "reports/abx-windows.json": "ac9849ca52a303e6f04c4175cdcafdff33c3516cdcacb27f19050c4c9f5c6d22",
+    "reports/abx-duration.json": "cbcb4ddaf2ebf9f525fbd59b9ef8c00736c78ac6efc5128da1d7ce0fefe2bcbe"
+  },
+  "context": {
+    "U+187ED": {
+      "title": "李范文 2012 · 6075 两版对读",
+      "lines": [
+        [
+          "论文　ŋa",
+          "https://www.orientalstudies.ru/rus/images/pdf/b_popova_ed_2012_14_li.pdf#page=9",
+          "印刷页 212"
+        ],
+        [
+          "补遗　ya",
+          "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=12",
+          "印刷页 722"
+        ]
+      ],
+      "note": "补遗印作 6074，校为 6075。y 的音值仍待核。",
+      "doc": "editions",
+      "tracks": [],
+      "paired": false,
+      "search": "6075 论文　ŋa 补遗　ya"
+    },
+    "U+187EE": {
+      "title": "李范文 2012 · 6076 两版对读",
+      "lines": [
+        [
+          "论文　zja",
+          "https://www.orientalstudies.ru/rus/images/pdf/b_popova_ed_2012_14_li.pdf#page=9",
+          "印刷页 212"
+        ],
+        [
+          "补遗　źja",
+          "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=12",
+          "印刷页 722"
+        ]
+      ],
+      "note": "补遗的附标模糊，ź 是暂录。不能确定两种写法代表不同的声母。",
+      "doc": "editions",
+      "tracks": [],
+      "paired": false,
+      "search": "6076 论文　zja 补遗　źja"
+    },
+    "U+187EF": {
+      "title": "李范文 2012 · 6077 两版对读",
+      "lines": [
+        [
+          "论文　tsjwak",
+          "https://www.orientalstudies.ru/rus/images/pdf/b_popova_ed_2012_14_li.pdf#page=9",
+          "印刷页 212"
+        ],
+        [
+          "补遗　tsjwək",
+          "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=12",
+          "印刷页 722"
+        ]
+      ],
+      "note": "两版均见末 k。135 Hz 合成对照通过元音测量，不能据此裁定哪一版正确。",
+      "doc": "editions",
+      "tracks": [
+        [
+          "论文 tsjwak",
+          [
+            "b26a55554fe1bca8082c24e584bbc2ef170050e869e39e0b39debc579b32deee"
+          ]
+        ],
+        [
+          "补遗 tsjwək",
+          [
+            "0e6060a9aa835145542d3098c24420e0097cf1270e3f2147a7a50027ec3bf940"
+          ]
+        ]
+      ],
+      "paired": true,
+      "search": "6077 论文　tsjwak 补遗　tsjwək"
+    },
+    "U+187F0": {
+      "title": "异文分写 · 逐字对照",
+      "lines": [
+        [
+          "𘄍𗱽𘃜",
+          "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=17",
+          "居庸关东壁"
+        ],
+        [
+          "李范文　ba2　dzjɨ1　rjar1"
+        ],
+        [
+          "三宅　ba1　dzy4　rar4"
+        ]
+      ],
+      "note": "分写见另一处文献。播放三个单字，中间保留停顿。两组分写在三宅简读下共用波形，无法检验等别差异。",
+      "doc": "abbreviations",
+      "tracks": [
+        [
+          "李范文逐字听",
+          [
+            "215043257c505eeb0518643ebfe28e9ca34c1ae081ff1899be7650b852cd187e",
+            "9d1f7342b7d97506eb28ac2f9f4ae62b6d6777aab9b254e6f83856c8fffb0dc1",
+            "1316a4b9c262e101e52fb3daef18b168000aee3af2658c5fc7d5cda604951c3e"
+          ]
+        ],
+        [
+          "三宅逐字听",
+          [
+            "215043257c505eeb0518643ebfe28e9ca34c1ae081ff1899be7650b852cd187e",
+            "d690b4d84ba135f2b5e54ff0702bb847335793e88e3f64b3dc21315815f5fdaf",
+            "7cafd6c25d20727c8f7af5bf9fffa5e52c2a71088cd781be460fa07745eb5bee"
+          ]
+        ]
+      ],
+      "paired": false,
+      "search": " 𘄍𗱽𘃜 李范文　ba2　dzjɨ1　rjar1 三宅　ba1　dzy4　rar4"
+    },
+    "U+187F2": {
+      "title": "异文分写 · 逐字对照",
+      "lines": [
+        [
+          "𗍣𗱽𘃜",
+          "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=34",
+          "居庸关东壁"
+        ],
+        [
+          "李范文　bja2　dzjɨ1　rjar1"
+        ],
+        [
+          "三宅　ba4　dzy4　rar4"
+        ]
+      ],
+      "note": "分写见另一处文献。播放三个单字，中间保留停顿。两组分写在三宅简读下共用波形，无法检验等别差异。",
+      "doc": "abbreviations",
+      "tracks": [
+        [
+          "李范文逐字听",
+          [
+            "b618ef04bc33e0b583b85e0e3eea1c977e6d385a79311cc51d260ea4a58b01fb",
+            "9d1f7342b7d97506eb28ac2f9f4ae62b6d6777aab9b254e6f83856c8fffb0dc1",
+            "1316a4b9c262e101e52fb3daef18b168000aee3af2658c5fc7d5cda604951c3e"
+          ]
+        ],
+        [
+          "三宅逐字听",
+          [
+            "215043257c505eeb0518643ebfe28e9ca34c1ae081ff1899be7650b852cd187e",
+            "d690b4d84ba135f2b5e54ff0702bb847335793e88e3f64b3dc21315815f5fdaf",
+            "7cafd6c25d20727c8f7af5bf9fffa5e52c2a71088cd781be460fa07745eb5bee"
+          ]
+        ]
+      ],
+      "paired": false,
+      "search": " 𗍣𗱽𘃜 李范文　bja2　dzjɨ1　rjar1 三宅　ba4　dzy4　rar4"
+    },
+    "U+187F3": {
+      "title": "合写存疑",
+      "lines": [
+        [
+          "𗙕𘟳",
+          "https://www.unicode.org/notes/tn42/tn42-2.pdf#page=28",
+          "原卷图 19"
+        ]
+      ],
+      "note": "仅见一例。可能抄误或有意缩写，不能照搬 𘟲 的分写字序。",
+      "doc": "abbreviations",
+      "tracks": [],
+      "paired": false,
+      "search": " 𗙕𘟳"
+    },
+    "U+18D0F": {
+      "title": "《掌中珠》· 替字对照",
+      "lines": [
+        [
+          "麽竭 · 竭 (khja²)",
+          "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=29",
+          "N5217R"
+        ],
+        [
+          "原校读",
+          "https://unicode.org/L2/L2016/16095-n4724-tangut.pdf#page=20",
+          "N4724"
+        ],
+        [
+          "𘀹　khja2 / kha4"
+        ],
+        [
+          "𘀺　khja2 / kha4"
+        ]
+      ],
+      "note": "两替字在各栏内同音，李栏共用波形。West 的括注限此词位，原提案还提出专用注音字的可能。这里只播放替字。",
+      "doc": "fourth",
+      "tracks": [
+        [
+          "李栏 𘀹",
+          [
+            "a9c316bdde069b7470dae8b6d05d11811b92d64eb4cdfbf761d02934c398153b"
+          ]
+        ],
+        [
+          "李栏 𘀺",
+          [
+            "a9c316bdde069b7470dae8b6d05d11811b92d64eb4cdfbf761d02934c398153b"
+          ]
+        ]
+      ],
+      "paired": false,
+      "search": " 麽竭 · 竭 (khja²) 原校读 𘀹　khja2 / kha4 𘀺　khja2 / kha4"
+    },
+    "U+18D10": {
+      "title": "《掌中珠》· 替字对照",
+      "lines": [
+        [
+          "騰蛇 · 蛇",
+          "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=30",
+          "N5217R"
+        ],
+        [
+          "原校读",
+          "https://unicode.org/L2/L2016/16095-n4724-tangut.pdf#page=17",
+          "N4724"
+        ],
+        [
+          "𗵆　śjɨj1 / shen3"
+        ],
+        [
+          "𗛐　śjịj1 / sheq3"
+        ]
+      ],
+      "note": "候选替字的转写不一致，另一版本该处残损。两条李栏样音使用不同音库，不能隔离单一差异。",
+      "doc": "fourth",
+      "tracks": [
+        [
+          "李栏 𗵆",
+          [
+            "5896c035bc1cb7c92cc1414b447c48e28c04254a655a69fb8ec8519ef2f8c67c"
+          ]
+        ],
+        [
+          "李栏 𗛐",
+          [
+            "02f48a203a200e804c534faf9e44b90ca5abbd632c5921ce094477e06efba1e3"
+          ]
+        ]
+      ],
+      "paired": false,
+      "search": " 騰蛇 · 蛇 原校读 𗵆　śjɨj1 / shen3 𗛐　śjịj1 / sheq3"
+    },
+    "U+18D11": {
+      "title": "《掌中珠》· 替字对照",
+      "lines": [
+        [
+          "㘅鐵 · 㘅",
+          "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=31",
+          "N5217R"
+        ],
+        [
+          "原校读",
+          "https://unicode.org/L2/L2016/16095-n4724-tangut.pdf#page=13",
+          "N4724"
+        ],
+        [
+          "𗱔　xã1 / han1"
+        ]
+      ],
+      "note": "仅一项可用的替字读法。保留异体与专字之疑，不把替字音归给本字。",
+      "doc": "fourth",
+      "tracks": [
+        [
+          "李栏 𗱔",
+          [
+            "bccba14b75ceaa3a5ece15ab2b2eb9a80e321f3ccbfb5dc7925b21f93b1b7a3d"
+          ]
+        ]
+      ],
+      "paired": false,
+      "search": " 㘅鐵 · 㘅 原校读 𗱔　xã1 / han1"
+    },
+    "U+187FA": {
+      "title": "反切与同音组",
+      "lines": [
+        [
+          "反切　𗑓 𗜜",
+          "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=14",
+          "N5217R"
+        ],
+        [
+          "同组　𗕧 𗜻 𗷔"
+        ]
+      ],
+      "note": "仅听同组参照字。经文反切与同组材料未能统一，不按多数决定本字读音。",
+      "doc": "fourth",
+      "tracks": [
+        [
+          "𗕧 dwu2",
+          [
+            "1e6eacc84817e176262b10214d78f97a61898b41b6c335b79c9d0d0c8021d885"
+          ]
+        ],
+        [
+          "𗷔 twu1",
+          [
+            "5da9f16830808c40a4c447114d6da63de8453a785a9af0a21ff249776f7b1dc8"
+          ]
+        ]
+      ],
+      "paired": false,
+      "search": " 反切　𗑓 𗜜 同组　𗕧 𗜻 𗷔"
+    },
+    "U+18D16": {
+      "title": "丁本 73b · 图版定位",
+      "lines": [
+        [
+          "𘚈 𗜦",
+          "https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=38",
+          "N5217R 图 33"
+        ],
+        [
+          "𘚈 𗊏",
+          "https://www.unicode.org/wg2/docs/n5286_TwoTangutIdeographs.pdf#page=7",
+          "另字 𘴞 · N5286"
+        ]
+      ],
+      "note": "两份提案涉及不同字头。图框定位未过留出检验，不能据此移植反切或调类。",
+      "doc": "fourth",
+      "tracks": [],
+      "paired": false,
+      "search": " 𘚈 𗜦 𘚈 𗊏"
+    },
+    "U+18D1D": {
+      "title": "字典原注",
+      "lines": [
+        [
+          "聲韻不詳",
+          "https://www.unicode.org/wg2/docs/n5286_TwoTangutIdeographs.pdf#page=3",
+          "N5286 图 1"
+        ]
+      ],
+      "note": "识字有分歧，字典未给声韵。",
+      "doc": "fourth",
+      "tracks": [],
+      "paired": false,
+      "search": " 聲韻不詳"
+    }
+  },
+  "unknown_grade": 93,
+  "unknown_in_queue": 65,
+  "playable": 6021,
+  "silent": [
+    "U+17026",
+    "U+17034",
+    "U+170D0",
+    "U+17100",
+    "U+17107",
+    "U+17185",
+    "U+171E5",
+    "U+1720E",
+    "U+17216",
+    "U+17252",
+    "U+172B2",
+    "U+172E7",
+    "U+172F4",
+    "U+17313",
+    "U+17315",
+    "U+17316",
+    "U+17324",
+    "U+1736F",
+    "U+173AA",
+    "U+173CD",
+    "U+173D7",
+    "U+173E7",
+    "U+1748A",
+    "U+174CC",
+    "U+174EF",
+    "U+17513",
+    "U+1751F",
+    "U+17583",
+    "U+176F3",
+    "U+176FD",
+    "U+1770C",
+    "U+1771B",
+    "U+1773A",
+    "U+17745",
+    "U+177B9",
+    "U+17847",
+    "U+1784A",
+    "U+1784C",
+    "U+17856",
+    "U+17872",
+    "U+1789C",
+    "U+17917",
+    "U+1798D",
+    "U+179A8",
+    "U+179C2",
+    "U+179C4",
+    "U+17A00",
+    "U+17A1F",
+    "U+17A43",
+    "U+17A7A",
+    "U+17AC6",
+    "U+17AD8",
+    "U+17ADD",
+    "U+17AEA",
+    "U+17B3D",
+    "U+17B59",
+    "U+17B70",
+    "U+17B9C",
+    "U+17C15",
+    "U+17C32",
+    "U+17C5F",
+    "U+17CD7",
+    "U+17CF0",
+    "U+17D36",
+    "U+17D8C",
+    "U+17D92",
+    "U+17DAC",
+    "U+17DCB",
+    "U+17DD2",
+    "U+17DD5",
+    "U+17DF0",
+    "U+17DFD",
+    "U+17E27",
+    "U+17E52",
+    "U+17E92",
+    "U+17E9B",
+    "U+17EE5",
+    "U+17FB0",
+    "U+17FB3",
+    "U+18028",
+    "U+18031",
+    "U+1804B",
+    "U+1808A",
+    "U+180B5",
+    "U+18110",
+    "U+18166",
+    "U+1817D",
+    "U+18189",
+    "U+18190",
+    "U+181A5",
+    "U+1823F",
+    "U+182A5",
+    "U+182F7",
+    "U+1837F",
+    "U+18382",
+    "U+18385",
+    "U+183C5",
+    "U+18403",
+    "U+18433",
+    "U+18443",
+    "U+1845A",
+    "U+18477",
+    "U+184A0",
+    "U+184E7",
+    "U+184F4",
+    "U+18506",
+    "U+1859D",
+    "U+185A1",
+    "U+185BD",
+    "U+185D1",
+    "U+185E6",
+    "U+1869E",
+    "U+186A7",
+    "U+186C4",
+    "U+186E0",
+    "U+186FC",
+    "U+1873F",
+    "U+18749",
+    "U+1875D",
+    "U+18769",
+    "U+1876B",
+    "U+187ED",
+    "U+187EE",
+    "U+187EF",
+    "U+187F0",
+    "U+187F2",
+    "U+187F3",
+    "U+187F4",
+    "U+187F5",
+    "U+187F6",
+    "U+187F7",
+    "U+187F8",
+    "U+187F9",
+    "U+187FA",
+    "U+187FD",
+    "U+187FE",
+    "U+187FF",
+    "U+18D09",
+    "U+18D0A",
+    "U+18D0B",
+    "U+18D0E",
+    "U+18D0F",
+    "U+18D10",
+    "U+18D11",
+    "U+18D12",
+    "U+18D13",
+    "U+18D14",
+    "U+18D15",
+    "U+18D16",
+    "U+18D17",
+    "U+18D18",
+    "U+18D19",
+    "U+18D1A",
+    "U+18D1B",
+    "U+18D1D",
+    "U+18D20"
+  ],
+  "new": []
+}

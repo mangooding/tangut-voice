@@ -1,0 +1,507 @@
+{
+  "setup": {
+    "eSpeak_NG": "1.52.0",
+    "seed": 1729,
+    "speed": 108,
+    "pitch_parameter": 53,
+    "target_Hz": 135,
+    "sampling_Hz": 22050,
+    "filter": "Butterworth order 2, 68–7800 Hz, causal",
+    "trim": 0.002,
+    "pad": [
+      1000,
+      1700
+    ],
+    "praat": "6.1.38",
+    "python": "3.12.13",
+    "os": "Windows",
+    "dependencies": {
+      "espeakng-loader": "0.2.4",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "praat-parselmouth": "0.4.7"
+    },
+    "source_sha256": {
+      "scripts/segments.py": "8f6c77bbf9c4425082ea5e1a7fd55594ca883374b007a47a7851a61a67c36082",
+      "scripts/phonemes.py": "f4ba3477a333b46d6bc26b96f71734830e412519221cefd175681fa55e545c58",
+      "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+      "synthesis/engine.py": "a8a5186e79ac8877eff32ab4d93b9e63fd758464f4da9864ab1ca2bd995a71ca",
+      "docs/segment-plan.md": "b9e2961d065717aa7f67fa00dbb0806221211f5b2e6288c92d29437f975142ea",
+      "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f",
+      "scripts/edition_audio.py": "ee74bf905f259d46af2e76731836eb28381af851bc007b1826caf68a6665ab02",
+      "docs/fourth-plan.md": "a55c8f38fdf7409abef86b3aafa510e98ef82be69be250265cfa3b231efda077",
+      "reports/editions.tsv": "5b66f9b2d8032774e477e163124c405071ba85ef01eb16827baf69ca523f0d31"
+    },
+    "limits": [
+      4500,
+      5000,
+      5500
+    ],
+    "step": 0.005,
+    "n": 5,
+    "window": 0.025,
+    "preemphasis": 50,
+    "min_frames": 3,
+    "required_Hz": 80,
+    "slice": "floor(2N/5):ceil(3N/5)"
+  },
+  "pairs": {
+    "t": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "t'ak",
+          "target": "tak",
+          "ipa": "tˈak",
+          "issues": [],
+          "sha256": "924ee25d129f609428282b1c2fdffa8b32e5d52a8c5ee5d3eff9ddc5681a06a5",
+          "metrics": {
+            "samples": 11552,
+            "ms": 524,
+            "voiced": 47,
+            "start_hz": 135.08,
+            "end_hz": 135.04,
+            "mid_F1_hz": 802.9,
+            "mid_F2_hz": 1394.0,
+            "mid_pairs": 11,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/editions/tak.wav",
+          "window_seconds": [
+            0.1769501133786848,
+            0.22695011337868481
+          ],
+          "F1": {
+            "4500": {
+              "frames": 11,
+              "Hz": 835.1621067525938
+            },
+            "5000": {
+              "frames": 11,
+              "Hz": 802.9201263258072
+            },
+            "5500": {
+              "frames": 11,
+              "Hz": 804.8862787777821
+            }
+          }
+        },
+        {
+          "voice": "es",
+          "ph": "t'@k",
+          "target": "tək",
+          "ipa": "tˈək",
+          "issues": [],
+          "sha256": "c6c2f63ab1540896aa8b5b57b802c0e59f421ab47a60b5f191c0a7fb99daf262",
+          "metrics": {
+            "samples": 10376,
+            "ms": 471,
+            "voiced": 39,
+            "start_hz": 134.89,
+            "end_hz": 135.1,
+            "mid_F1_hz": 513.4,
+            "mid_F2_hz": 1439.6,
+            "mid_pairs": 11,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/editions/tschwak.wav",
+          "window_seconds": [
+            0.15278344671201816,
+            0.19278344671201816
+          ],
+          "F1": {
+            "4500": {
+              "frames": 9,
+              "Hz": 509.8072925150925
+            },
+            "5000": {
+              "frames": 9,
+              "Hz": 513.358346362781
+            },
+            "5500": {
+              "frames": 9,
+              "Hz": 519.0768787904963
+            }
+          }
+        }
+      ],
+      "observed": {
+        "passed": true,
+        "delta_Hz": [
+          325.3548142375013,
+          289.5617799630262,
+          285.8093999872858
+        ]
+      },
+      "swapped": {
+        "passed": false,
+        "delta_Hz": [
+          -325.3548142375013,
+          -289.5617799630262,
+          -285.8093999872858
+        ]
+      },
+      "copy_a": {
+        "passed": false,
+        "delta_Hz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "copy_schwa": {
+        "passed": false,
+        "delta_Hz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "m": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "m'ak",
+          "target": "mak",
+          "ipa": "mˈak",
+          "issues": [],
+          "sha256": "f2ff55d5728230a59ca53605a63d9cf83d49b4e63dd594a92132ca8ac4195315",
+          "metrics": {
+            "samples": 13695,
+            "ms": 621,
+            "voiced": 73,
+            "start_hz": 135.03,
+            "end_hz": 134.96,
+            "mid_F1_hz": 783.0,
+            "mid_F2_hz": 1398.0,
+            "mid_pairs": 17,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/editions/mak.wav",
+          "window_seconds": [
+            0.20304421768707487,
+            0.2730442176870749
+          ],
+          "F1": {
+            "4500": {
+              "frames": 15,
+              "Hz": 799.8507243579893
+            },
+            "5000": {
+              "frames": 15,
+              "Hz": 786.1067545763791
+            },
+            "5500": {
+              "frames": 15,
+              "Hz": 788.3480091591235
+            }
+          }
+        },
+        {
+          "voice": "es",
+          "ph": "m'@k",
+          "target": "mək",
+          "ipa": "mˈək",
+          "issues": [],
+          "sha256": "d270c1cf20d5f2bc01ce69edd55a6d4318fc33721d7b40b96300401993346b5b",
+          "metrics": {
+            "samples": 12496,
+            "ms": 567,
+            "voiced": 62,
+            "start_hz": 135.01,
+            "end_hz": 134.98,
+            "mid_F1_hz": 523.0,
+            "mid_F2_hz": 1387.8,
+            "mid_pairs": 14,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/editions/mschwak.wav",
+          "window_seconds": [
+            0.17835600907029478,
+            0.24335600907029478
+          ],
+          "F1": {
+            "4500": {
+              "frames": 14,
+              "Hz": 518.7543330252888
+            },
+            "5000": {
+              "frames": 14,
+              "Hz": 522.9734286224093
+            },
+            "5500": {
+              "frames": 14,
+              "Hz": 528.4462329885469
+            }
+          }
+        }
+      ],
+      "observed": {
+        "passed": true,
+        "delta_Hz": [
+          281.0963913327005,
+          263.1333259539698,
+          259.9017761705767
+        ]
+      },
+      "swapped": {
+        "passed": false,
+        "delta_Hz": [
+          -281.0963913327005,
+          -263.1333259539698,
+          -259.9017761705767
+        ]
+      },
+      "copy_a": {
+        "passed": false,
+        "delta_Hz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "copy_schwa": {
+        "passed": false,
+        "delta_Hz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "l": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "l'ak",
+          "target": "lak",
+          "ipa": "lˈak",
+          "issues": [],
+          "sha256": "cc09e58dec42e0d421b75b38569fcd233ff8e7957b48c380f466062f4cff60b5",
+          "metrics": {
+            "samples": 13036,
+            "ms": 591,
+            "voiced": 68,
+            "start_hz": 134.93,
+            "end_hz": 135.08,
+            "mid_F1_hz": 781.8,
+            "mid_F2_hz": 1399.9,
+            "mid_pairs": 16,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/editions/lak.wav",
+          "window_seconds": [
+            0.18810090702947843,
+            0.2531009070294784
+          ],
+          "F1": {
+            "4500": {
+              "frames": 14,
+              "Hz": 798.187434041716
+            },
+            "5000": {
+              "frames": 14,
+              "Hz": 784.0330586584328
+            },
+            "5500": {
+              "frames": 14,
+              "Hz": 785.7131879426042
+            }
+          }
+        },
+        {
+          "voice": "es",
+          "ph": "l'@k",
+          "target": "lək",
+          "ipa": "lˈək",
+          "issues": [],
+          "sha256": "2145263e587423b5e3c5a0f7b0607e7cc45825e8516d7d3d66587f369fffd690",
+          "metrics": {
+            "samples": 11821,
+            "ms": 536,
+            "voiced": 56,
+            "start_hz": 135.01,
+            "end_hz": 135.09,
+            "mid_F1_hz": 507.2,
+            "mid_F2_hz": 1417.3,
+            "mid_pairs": 12,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/editions/lschwak.wav",
+          "window_seconds": [
+            0.1630498866213152,
+            0.2180498866213152
+          ],
+          "F1": {
+            "4500": {
+              "frames": 12,
+              "Hz": 503.39250318306244
+            },
+            "5000": {
+              "frames": 12,
+              "Hz": 507.2398758624153
+            },
+            "5500": {
+              "frames": 12,
+              "Hz": 512.9135222979835
+            }
+          }
+        }
+      ],
+      "observed": {
+        "passed": true,
+        "delta_Hz": [
+          294.7949308586535,
+          276.79318279601745,
+          272.79966564462075
+        ]
+      },
+      "swapped": {
+        "passed": false,
+        "delta_Hz": [
+          -294.7949308586535,
+          -276.79318279601745,
+          -272.79966564462075
+        ]
+      },
+      "copy_a": {
+        "passed": false,
+        "delta_Hz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "copy_schwa": {
+        "passed": false,
+        "delta_Hz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "tsjw": {
+      "items": [
+        {
+          "voice": "es",
+          "ph": "tsjw'ak",
+          "target": "tsjwak",
+          "ipa": "tsjwˈak",
+          "issues": [],
+          "sha256": "b26a55554fe1bca8082c24e584bbc2ef170050e869e39e0b39debc579b32deee",
+          "metrics": {
+            "samples": 17364,
+            "ms": 787,
+            "voiced": 81,
+            "start_hz": 135.04,
+            "end_hz": 134.97,
+            "mid_F1_hz": 736.4,
+            "mid_F2_hz": 1317.8,
+            "mid_pairs": 17,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/editions/tsjwak.wav",
+          "window_seconds": [
+            0.34374149659863945,
+            0.42374149659863947
+          ],
+          "F1": {
+            "4500": {
+              "frames": 17,
+              "Hz": 744.9688539379237
+            },
+            "5000": {
+              "frames": 17,
+              "Hz": 736.3753740821292
+            },
+            "5500": {
+              "frames": 17,
+              "Hz": 738.8630834260766
+            }
+          }
+        },
+        {
+          "voice": "es",
+          "ph": "tsjw'@k",
+          "target": "tsjwək",
+          "ipa": "tsjwˈək",
+          "issues": [],
+          "sha256": "0e6060a9aa835145542d3098c24420e0097cf1270e3f2147a7a50027ec3bf940",
+          "metrics": {
+            "samples": 16389,
+            "ms": 743,
+            "voiced": 72,
+            "start_hz": 134.96,
+            "end_hz": 134.91,
+            "mid_F1_hz": 444.7,
+            "mid_F2_hz": 1044.4,
+            "mid_pairs": 16,
+            "VOT_ms": null,
+            "peak": 0.849976
+          },
+          "file": "audio/editions/tsjwschwak.wav",
+          "window_seconds": [
+            0.3216326530612245,
+            0.3966326530612245
+          ],
+          "F1": {
+            "4500": {
+              "frames": 16,
+              "Hz": 439.4845850522279
+            },
+            "5000": {
+              "frames": 16,
+              "Hz": 444.7217970006734
+            },
+            "5500": {
+              "frames": 16,
+              "Hz": 460.58275388734296
+            }
+          }
+        }
+      ],
+      "observed": {
+        "passed": true,
+        "delta_Hz": [
+          305.48426888569577,
+          291.65357708145575,
+          278.28032953873367
+        ]
+      },
+      "swapped": {
+        "passed": false,
+        "delta_Hz": [
+          -305.48426888569577,
+          -291.65357708145575,
+          -278.28032953873367
+        ]
+      },
+      "copy_a": {
+        "passed": false,
+        "delta_Hz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "copy_schwa": {
+        "passed": false,
+        "delta_Hz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "passed": true
+}

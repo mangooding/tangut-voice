@@ -28,6 +28,12 @@ Tangut Voice 按码位对齐、筛选和注记，另用 eSpeak NG 及 Praat 合�
 - 《将进酒》据李白原诗首四句的现代试译，提供者已确认有权公开原 AI 试诵及其音色。按原文件标签提取字头、分组和拟音。见[逐字校读](docs/recitation.md)。公开播放与原音色再授权是两项不同的权利，未包含声音模型和音色文件。
 - 单条引证、衍生字体、开放两栏与第三方程序各按对应条款使用。仓库公开没有改变受限输入的使用条件。原编者未为整个交接包指定统一的再许可条款。
 
+## 第四轮校读与等长实验
+
+- 英、日、中维基词典贡献者的五套表和 36 条原条见[固定修订及指纹](reports/primary-followup.json)。[93 字原标记](reports/primary-followup.tsv)和[缺音表](reports/silent-fourth.tsv)经拆分、筛选和加注，以 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 共享。三站同表内容相同，不作独立旁证。
+- 李范文 2012 年论文原页、字典补遗影印见[逐条校读及来源](docs/editions.md)。[合写](docs/abbreviations.md)和[词位、反切与图版](docs/fourth.md)仅引个例和定位，未分发第三方原图、词典或整表。UTN 42、N4724、N5217R、N5286 版本和指纹见[输入](reports/recovery.json)。
+- [新合成的元音对照](audio/editions)、[由既有开放样音截取的等长对照](audio/windows)和[第四轮索引](reports/fourth.json)按 CC BY-SA 4.0 发布，来源、测量和波形指纹见[复算文档](docs/fourth.md)。不包含真人录制或第三方语音引擎程序。
+
 ## 字库与字形
 
 - [inventory.tsv](https://raw.githubusercontent.com/mangooding/tangut-atlas/3c71b5020a42d712e45be0f770949ae13aecdc03/data/inventory.tsv) 据万彬上述十九订稿，提取全部行的码位并校对字符，不按拆字状态删行。校验和见 [核验记录](reports/font.json)。[Unicode License v3](assets/UNICODE-LICENSE.txt) 随附。

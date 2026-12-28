@@ -3,6 +3,9 @@ const assert=require('node:assert/strict'), fs=require('node:fs'), vm=require('n
 const html=fs.readFileSync(__dirname+'/../index.html','utf8');
 const elements={};
 class Element {
+  focus(){}
+  showModal(){this.open=true}
+  close(){this.open=false;this.onclose?.()}
   constructor(){this.style={};this.value='';this.children=[]}
   setAttribute(k,v){this[k]=v}
   replaceChildren(...nodes){this.children=nodes}
@@ -29,7 +32,7 @@ elements.query.value='U+17365';elements.query.oninput();assert.ok(elements.ms.in
 elements.query.value='no-match';elements.query.oninput();assert.equal(elements.body.hidden,true);
 elements.reset.onclick();
 const candidates=JSON.parse(fs.readFileSync(__dirname+'/../data/candidate.json','utf8'));
-assert.equal(run('sounds.length'),1565);
+assert.equal(run('sounds.length'),1611);
 elements.filter.value='all';elements.filter.onchange();
 for(const mode of ['flat','normal','candidate']){
  elements[mode].onclick({target:{id:mode}});
@@ -65,7 +68,7 @@ elements.reset.onclick();elements.query.value='𘚢';elements.query.oninput();
 assert.ok(elements.rime.innerHTML.includes('反切注'));
 assert.equal(run('poem.lines.flatMap(l=>l.tokens).length'),34);
 assert.equal(run('poem.url'),'data:audio/mpeg;base64,'+fs.readFileSync(__dirname+'/../recordings/将进酒-西夏语男声试诵.mp3').toString('base64'));
-for(const [key,count] of Object.entries({playable:6021,silent:156,other:20,different:4788,recent:15,study:13})){
+for(const [key,count] of Object.entries({playable:6021,silent:156,other:20,different:4788,recent:15,study:13,witness:12,unknown:93})){
  elements.reset.onclick();elements.filter.value=key;elements.filter.onchange();
  assert.equal(run('pool.length'),count,key);
 }
@@ -113,4 +116,70 @@ for(const [code,buttons] of Object.entries({'U+17002':2,'U+17070':1,'U+17000':2,
   assert.equal(queue.length,2);assert.ok(queue[0]!==queue[1]);
  }
 }
-console.log('OK: 6,021 playable heads, 156 withheld, 1,565 distinct WAVs, seven experiment groups, filters, queue and stop');
+const dig=s=>require('node:crypto').createHash('sha256').update(Buffer.from(s.split(',')[1],'base64')).digest('hex');
+const fourth=JSON.parse(fs.readFileSync(__dirname+'/../reports/fourth.json','utf8'));
+elements.witnessBtn.onclick();
+assert.equal(run('current.code'),'U+187EF');
+queue=[];elements.contextActions.children[2].onclick();
+run('player.onended();player.onended()');
+assert.deepEqual(queue.map(dig),fourth.context['U+187EF'].tracks.map(t=>t[1][0]));
+for(const [code,context] of Object.entries(fourth.context)){
+ elements.query.value=code;elements.query.oninput();
+ assert.equal(elements.contextCard.hidden,false);
+ assert.equal(elements.cols.querySelectorAll().length,0);
+ for(const [i,[label,ids]] of context.tracks.entries()){
+  queue=[];elements.contextActions.children[i].onclick();
+  for(const id of ids)run('player.onended()');
+  assert.deepEqual(queue.map(dig),ids,label);
+ }
+}
+elements.reset.onclick();
+assert.equal(elements.contextCard.hidden,true);
+for(const code of run('Object.keys(bank.ungraded)')){
+ elements.query.value=code;elements.query.oninput();
+ assert.match(elements.cols.innerHTML,/等别未定 · 原上标/);
+ assert.doesNotMatch(elements.cols.innerHTML,/等别 [1-4]/);
+}
+elements.query.value='⁴??';elements.query.oninput();assert.equal(run('current.code'),'U+171E5');
+elements.reset.onclick();
+elements.testBtn.onclick();
+assert.equal(run('deck.length'),22);
+assert.equal(run('new Set(deck.map(p=>p.hashes.join())).size'),22);
+elements.testPlayers.children[0].onclick();
+const interrupted=run('player.onended');
+elements.testStop.onclick();interrupted();assert.equal(run('heard.size'),0);
+for(let n=0;n<22;n++){
+ const buttons=elements.testChoices.children;
+ queue=[];
+ for(const b of elements.testPlayers.children){
+  b.onclick();assert.ok(buttons.every(c=>c.disabled));run('player.onended()');
+ }
+ assert.ok(buttons.every(c=>!c.disabled));
+ const correct=queue.indexOf(queue[2]);assert.ok(correct===0||correct===1);
+ const choice=n===0?2:n===1?1-correct:correct;
+ buttons[choice].onclick();
+ assert.equal(run('results.at(-1).match'),n===0?null:n!==1);
+ assert.deepEqual(queue.slice(0,2).map(dig),JSON.parse(run('JSON.stringify(results.at(-1).sha256)')));
+ buttons[choice].onclick();assert.equal(run('results.length'),n+1);
+ elements.testNext.onclick();
+}
+assert.equal(elements.testExport.hidden,false);
+assert.match(elements.testAnswer.textContent,/匹配 20 组，未匹配 1 组，无法分辨 1 组/);
+for(const [type,n] of [['ng',16],['tense',6]]){
+ elements.testType.value=type;elements.testType.onchange();
+ assert.equal(run('deck.length'),n);assert.equal(run('results.length'),0);
+ assert.ok(elements.testHint.textContent.includes(type==='ng'?'有 13 组':'有 6 组'));
+}
+elements.testType.value='all';elements.testMode.value='window';elements.testMode.onchange();
+for(let n=0;n<22;n++){
+ queue=[];
+ for(const b of elements.testPlayers.children){b.onclick();run('player.onended()')}
+ assert.notEqual(queue[0],queue[1]);assert.ok(queue.indexOf(queue[2])<2);
+ for(const url of queue)assert.equal(Buffer.from(url.split(',')[1],'base64').readUInt32LE(40),3528*2);
+ elements.testChoices.children[2].onclick();
+ assert.equal(run('results.at(-1).mode'),'window');
+ assert.deepEqual(queue.slice(0,2).map(dig),JSON.parse(run('JSON.stringify(results.at(-1).sha256)')));
+ elements.testNext.onclick();
+}
+elements.closeTest.onclick();assert.equal(run('deck.length'),0);
+console.log('OK: 6,021 playable heads, 156 withheld, 1,611 WAVs, 12 source panels, 93 unknown grades, 44 ABX trials');

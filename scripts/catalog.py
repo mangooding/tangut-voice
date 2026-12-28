@@ -39,7 +39,9 @@ def classify(value, system):
     out = {"raw": value, "state": state, "tone_class": None, "grade": None, "tone_value": None}
     if value and system == "miyake":
         out["final_digit"] = value[-1] if value[-1].isdigit() else None
-        if value[-1] in "1234" and state == "recorded":
+        # With <sub>?</sub> the flattened suffix came from a superscript.
+        # A '?' in the segment alone does not invalidate an explicit grade.
+        if re.fullmatch(r"[^<>]+[1-4]", value):
             out["grade"] = int(value[-1])
     elif value and value[-1] in "12":
         out["tone_class"] = int(value[-1])

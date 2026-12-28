@@ -6,6 +6,10 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import wave
+if __package__:
+    from .fourth import attach, ungraded
+else:
+    from fourth import attach, ungraded
 
 ROOT = Path(__file__).resolve().parents[1]
 SYSTEMS = ['Li', 'Gong', 'Miyake']
@@ -76,7 +80,7 @@ def add_experiments(audio, listening, sounds):
     nasal = json.loads((ROOT/'reports/nasal.json').read_bytes())
     lab['ng'] = dict(codes=['U+175DA'],sounds=[verified(r) for group in
         (nasal['calibration']['es']['a'], nasal['target']) for r in group['items']])
-    return change['playable']
+    return attach(listening, verified, nasal, tense)
 
 
 def render(audio, site=None):
@@ -153,7 +157,9 @@ def render(audio, site=None):
                 raise ValueError('Damaged library clip: '+clip[0])
             clip[0] = sounds.setdefault(raw, len(sounds))
         coverage = add_experiments(audio, listening, sounds)
+    listening['ungraded'] = ungraded(source['records'])
     page = (ROOT/'scripts/reader.html').read_text('utf-8')
+    page = page.replace('@@ABX@@', (ROOT/'scripts/abx.js').read_text('utf-8'))
     def safe(data):
         return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     return (page.replace('@@FONT@@', asset((ROOT/'assets/Tangut.woff2').read_bytes(), 'font/woff2', 'woff2'))

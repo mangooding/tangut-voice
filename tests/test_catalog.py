@@ -27,6 +27,23 @@ class Catalog(unittest.TestCase):
         self.assertIsNone(classify("sa", "li_fanwen")["tone_class"])
         self.assertNotEqual(classify(None, OPEN[0])["state"], classify("", OPEN[0])["state"])
 
+    def test_miyake_unknown_subscript_is_independent_of_segment(self):
+        pairs = json.loads((ROOT / "data/open-readings.json").read_bytes())["records"]
+        readings = {code: classify(raw, "miyake") for code, (_, raw) in pairs.items() if raw}
+        unknown = {code: row for code, row in readings.items() if "<sub>?</sub>" in row["raw"]}
+        self.assertEqual(len(unknown), 93)
+        self.assertEqual({row["final_digit"] for row in unknown.values()}, set("0124"))
+        for code, row in unknown.items():
+            self.assertEqual(row["state"], "uncertain", code)
+            self.assertIsNone(row["grade"], code)
+            self.assertIsNone(row["tone_class"], code)
+        self.assertEqual(sum(row["grade"] is not None for row in readings.values()), 5967)
+        self.assertEqual(
+            {code: (row["raw"], row["grade"]) for code, row in readings.items()
+             if row["state"] == "uncertain" and code not in unknown},
+            {"U+17F76": ("?uq1", 1), "U+183F5": ("?a3", 3), "U+18477": ("?aq4", 4)},
+        )
+
     def test_quarantine_and_duplicates(self):
         rows = [[str(i), "𗀀", code, ""]+[""]*36 for i, code in enumerate(
             ["U+17000", "U+17000", "U+17001", ""])]

@@ -1,6 +1,12 @@
-# 西夏语音研究交接 · 2026-12-27
+# 西夏语音研究交接 · 2026-12-28
 
 [公开站点](https://mangooding.github.io/tangut-voice/) · [独立仓库](https://github.com/mangooding/tangut-voice) · [试听两栏](https://mangooding.github.io/tangut-voice/#U+17002)
+
+## 第四轮 · 版本对照与自测
+
+- [研究结果与复算](../docs/fourth.md)。字头可听 6,021 / 6,177，[156 字缺音](../reports/silent-fourth.tsv)。[三站复核](../docs/primary-followup.md)五张表分别同源，93 字恢复未知等别，包括缺音表的 65 字。12 字提供文献对照，其中 7 字可听版本、分写或参照波形。未以替字补读。丁本 73b 定位未过，6077 两版元音差异通过工程检验。
+- [辨音自测](https://mangooding.github.io/tangut-voice/#abx)含 16 组 ŋ/g 和 6 组紧张标记，整音节中 19 组有稳定时长差。22 组均另提供 160 ms 片段，活动跨度差不超过 4 ms。未采集真人作答。新增 2 条版本音和 44 条等长片段，网页共 1,611 条去重 WAV。42 项本地 Python 测试和 Node 两档共 44 题通过。
+- 下一步按[路线图](../ROADMAP.md)核原条的同音、文海索引及原书。真机、真人和需许可的材料见[独立清单](../docs/pending.md)。历轮记录中的浏览器报告按各版的提交查看。
 
 ## 第三轮 · 补音与反例
 
