@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-28T06:24:42+00:00",
+  "utc": "2026-12-30T13:58:31+00:00",
   "url": "file:index.html",
   "host": "Windows 10.0.19045 AMD64",
   "playwright": "1.66.1",
@@ -16,7 +16,7 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "a531c148f49dc8d0df02f0451b9292f7ed30b58c5c0876a2761524ee5bc04b53",
+      "html_sha256": "a8e8805197c1a22a4edddab71b3d951d2d4e5f5712ce7bfeeb5902854956e684",
       "hash_source": "local file",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -60,12 +60,17 @@
         610,
         515,
         622,
-        455,
-        403,
-        403,
+        511,
+        444,
+        511,
         160,
         160,
-        160
+        160,
+        718,
+        718,
+        718,
+        557,
+        523
       ],
       "playback_order": [
         "three sample modes × 3",
@@ -79,7 +84,10 @@
         "U+187F0 expansion × 3",
         "U+18D0F witness × 1",
         "tense ABX × 3",
-        "ŋ/g window ABX × 3"
+        "ŋ/g window ABX × 3",
+        "U+18403 × 3",
+        "U+17D36 × 1",
+        "U+170D0 waist only × 1"
       ],
       "unknown_grade_checked": "U+171E5",
       "abx_abstention": true,
@@ -87,8 +95,8 @@
         "U+18D20",
         "U+187F0"
       ],
-      "playable_filter": 6021,
-      "recovered_filter": 15,
+      "playable_filter": 6023,
+      "recovered_filter": 17,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -102,7 +110,7 @@
         "height": 900
       },
       "status": 200,
-      "html_sha256": "a531c148f49dc8d0df02f0451b9292f7ed30b58c5c0876a2761524ee5bc04b53",
+      "html_sha256": "a8e8805197c1a22a4edddab71b3d951d2d4e5f5712ce7bfeeb5902854956e684",
       "hash_source": "local file",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -146,12 +154,17 @@
         610,
         515,
         622,
-        455,
-        403,
-        403,
+        463,
+        531,
+        531,
         160,
         160,
-        160
+        160,
+        718,
+        718,
+        718,
+        557,
+        523
       ],
       "playback_order": [
         "three sample modes × 3",
@@ -165,7 +178,10 @@
         "U+187F0 expansion × 3",
         "U+18D0F witness × 1",
         "tense ABX × 3",
-        "ŋ/g window ABX × 3"
+        "ŋ/g window ABX × 3",
+        "U+18403 × 3",
+        "U+17D36 × 1",
+        "U+170D0 waist only × 1"
       ],
       "unknown_grade_checked": "U+171E5",
       "abx_abstention": true,
@@ -173,8 +189,8 @@
         "U+18D20",
         "U+187F0"
       ],
-      "playable_filter": 6021,
-      "recovered_filter": 15,
+      "playable_filter": 6023,
+      "recovered_filter": 17,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -188,7 +204,7 @@
         "height": 839
       },
       "status": 200,
-      "html_sha256": "a531c148f49dc8d0df02f0451b9292f7ed30b58c5c0876a2761524ee5bc04b53",
+      "html_sha256": "a8e8805197c1a22a4edddab71b3d951d2d4e5f5712ce7bfeeb5902854956e684",
       "hash_source": "local file",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -232,12 +248,17 @@
         610,
         515,
         622,
-        463,
-        531,
-        531,
+        403,
+        455,
+        455,
         160,
         160,
-        160
+        160,
+        718,
+        718,
+        718,
+        557,
+        523
       ],
       "playback_order": [
         "three sample modes × 3",
@@ -251,7 +272,10 @@
         "U+187F0 expansion × 3",
         "U+18D0F witness × 1",
         "tense ABX × 3",
-        "ŋ/g window ABX × 3"
+        "ŋ/g window ABX × 3",
+        "U+18403 × 3",
+        "U+17D36 × 1",
+        "U+170D0 waist only × 1"
       ],
       "unknown_grade_checked": "U+171E5",
       "abx_abstention": true,
@@ -259,8 +283,8 @@
         "U+18D20",
         "U+187F0"
       ],
-      "playable_filter": 6021,
-      "recovered_filter": 15,
+      "playable_filter": 6023,
+      "recovered_filter": 17,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
@@ -274,7 +298,7 @@
         "height": 659
       },
       "status": 200,
-      "html_sha256": "a531c148f49dc8d0df02f0451b9292f7ed30b58c5c0876a2761524ee5bc04b53",
+      "html_sha256": "a8e8805197c1a22a4edddab71b3d951d2d4e5f5712ce7bfeeb5902854956e684",
       "hash_source": "local file",
       "rendered_font": {
         "familyName": "Tangut Voice Serif",
@@ -318,12 +342,17 @@
         610,
         515,
         622,
-        531,
-        463,
-        463,
+        423,
+        473,
+        473,
         160,
         160,
-        160
+        160,
+        718,
+        718,
+        718,
+        557,
+        523
       ],
       "playback_order": [
         "three sample modes × 3",
@@ -337,7 +366,10 @@
         "U+187F0 expansion × 3",
         "U+18D0F witness × 1",
         "tense ABX × 3",
-        "ŋ/g window ABX × 3"
+        "ŋ/g window ABX × 3",
+        "U+18403 × 3",
+        "U+17D36 × 1",
+        "U+170D0 waist only × 1"
       ],
       "unknown_grade_checked": "U+171E5",
       "abx_abstention": true,
@@ -345,8 +377,8 @@
         "U+18D20",
         "U+187F0"
       ],
-      "playable_filter": 6021,
-      "recovered_filter": 15,
+      "playable_filter": 6023,
+      "recovered_filter": 17,
       "mp3_duration_s": 14.270833,
       "verse_tokens": 34,
       "audio_prefetch": false
