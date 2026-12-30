@@ -7,7 +7,8 @@
 - [本轮核查](../docs/six.md)从原缺音表 154 个字开始，核完 [19 字 22 条转写](../reports/secondary-six.tsv)。新增 𗏍、𗬽、𘅦 三个无调试读，常规单字可听 6,026 / 6,177。[151 字余表](../reports/silent-six.tsv)含其他体系 16 字、残缺 63 字和空项 72 字。对照不计额外字头。
 - [克劳森校勘](../docs/new-source6.md)定位 54 字 57 条，另复核英藏资料、《掌中珠》及韵书的位置。记号证据见[索氏](../docs/sofronov6.md)与[西田](../docs/nishida6.md)。尚未取得两套原字表全部图版。下一步先查 𘎅、𘎌 的义项，勿将同条、异体或误写当独立支持。
 - [起音外推](../reports/transfer6.json)中 ŋ/d 与 ŋ/b 同样被判正，da 的 ə 组有缺测。不能据此确认第二音为 g。保留既有样音。[紧张度](../docs/tense6.md)的 6 个旧对照按同一时刻复核，3 对有反例。真人、真机及额外授权仍见[外部清单](../docs/pending.md)。
-- 发布与验证记录见本节后续回执。过往各轮浏览器原始报告保存在对应版本的 Git 历史。
+- [部署 7dd143c](https://github.com/mangooding/tangut-voice/actions/runs/52777190309)通过。59 项本地 Python 测试、浏览器脚本逻辑及正式构建均通过。内存不足时请顺序运行。网页按需加载 1,742 份 WAV。首页 920,959 字节，单文件离线页 61,920,935 字节，超过 GitHub 的 50 MiB 建议值。[匿名下载](../reports/browser-downloads.json)核首页、离线版和新增三字的 WAV，均为 HTTP 200 且与本地 SHA-256 一致。
+- [离线](../reports/browser-local.json)和[线上](../reports/browser-https.json)均在 Chrome、Edge、Chrome 模拟的 Pixel 7 与 iPhone 15 验证完整字体，每种环境均有 6,177 个字形、50 次 WAV 自然播放结束、试诵播放，未发现水平溢出。第 27–29 次为随机 A/B/X，逐组核实 A、B 属于同一对且 X 时长与其中一个相符。其他位置的时长与离线同一配置一致。过往各轮浏览器原始报告保存在对应版本的 Git 历史。
 
 ## 第五轮 · 原书定位、气尾和起音复验
 
