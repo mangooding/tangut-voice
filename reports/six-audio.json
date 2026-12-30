@@ -1,0 +1,5763 @@
+{
+  "setup": {
+    "eSpeak_NG": "1.52.0",
+    "seed": 1729,
+    "speed": 108,
+    "pitch_parameter": 53,
+    "target_Hz": 135,
+    "sampling_Hz": 22050,
+    "filter": "Butterworth order 2, 68–7800 Hz, causal",
+    "trim": 0.002,
+    "pad": [
+      1000,
+      1700
+    ],
+    "praat": "6.1.38",
+    "python": "3.12.13",
+    "os": "Windows",
+    "dependencies": {
+      "espeakng-loader": "0.2.4",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "praat-parselmouth": "0.4.7"
+    },
+    "source_sha256": {
+      "scripts/segments.py": "8f6c77bbf9c4425082ea5e1a7fd55594ca883374b007a47a7851a61a67c36082",
+      "scripts/phonemes.py": "f4ba3477a333b46d6bc26b96f71734830e412519221cefd175681fa55e545c58",
+      "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+      "synthesis/engine.py": "a8a5186e79ac8877eff32ab4d93b9e63fd758464f4da9864ab1ca2bd995a71ca",
+      "docs/segment-plan.md": "b9e2961d065717aa7f67fa00dbb0806221211f5b2e6288c92d29437f975142ea",
+      "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f",
+      "scripts/six_audio.py": "9494d17d5ed4ee112849ab2c85bf8bad57f0af31059e2cb19d0b7e926c953f92",
+      "scripts/tense.py": "d4944d1cbd66fa2f8aca3c53952e5cab636813624bd23a450f1568b80e83f73b",
+      "scripts/breathy.py": "17b93f8744db77d463484fce1d53982ceab5ca26b4006c28e68902c667bf9dc7",
+      "scripts/windows_abx.py": "295965eabc93b472aa7241f045f4d557fa90b8c8e05bdafe23c535d97be232cb",
+      "scripts/onset5.py": "05dd5f1bd21d01ae386655f659ba604aad906de3a76db69ee041c97a83cb665e",
+      "docs/six-plan.md": "113cc57ba2e5d1f547c1488a70b977e9b9c70bf9dd148d2c51dac6118c5e34df",
+      "reports/secondary-sources.tsv": "8302b8d8d7a3dc0dad3f54efa7349cf00e5479e6131ee65f4ac1c6b92c7a1444"
+    }
+  },
+  "tense": {
+    "cases": {
+      "thi": {
+        "voice": "es",
+        "ph": "th'i",
+        "target": "thi",
+        "ipa": "thˈi",
+        "issues": [],
+        "sha256": "e7409aad874108477ddc08b801ff1627b333452929521b54321dd6f4490c2955",
+        "metrics": {
+          "samples": 12182,
+          "ms": 552,
+          "voiced": 59,
+          "start_hz": 135.01,
+          "end_hz": 135.01,
+          "mid_F1_hz": 288.7,
+          "mid_F2_hz": 2272.8,
+          "mid_pairs": 15,
+          "VOT_ms": null,
+          "peak": 0.790649
+        },
+        "file": "audio/six/e7409aad874108477ddc08b801ff1627b333452929521b54321dd6f4490c2955.wav",
+        "first_active": 992,
+        "first_voiced_s": 0.16873582766439907,
+        "lag_ms": 123.74716553287979,
+        "samples": 12182,
+        "test": {
+          "bounds": {
+            "first_sample": 3721,
+            "last_sample": 10115,
+            "cut_sample": 8964,
+            "gain": 1.328262721837702,
+            "taper_samples": 265
+          },
+          "files": {
+            "A": {
+              "sha256": "e7409aad874108477ddc08b801ff1627b333452929521b54321dd6f4490c2955",
+              "metrics": {
+                "samples": 12182,
+                "ms": 552,
+                "voiced": 59,
+                "start_hz": 135.01,
+                "end_hz": 135.01,
+                "mid_F1_hz": 288.7,
+                "mid_F2_hz": 2272.8,
+                "mid_pairs": 15,
+                "VOT_ms": null,
+                "peak": 0.790649
+              },
+              "gate": [],
+              "centers": [
+                6279,
+                6918,
+                7557
+              ],
+              "median_F0_hz": 135.0041,
+              "local_F0_hz": [
+                135.196,
+                135.0517,
+                135.1867
+              ],
+              "span_ms": 290.0,
+              "rms_dbfs": -12.9939,
+              "H1_H2_dB": {
+                "40": [
+                  -9.1903,
+                  -9.2443,
+                  -9.2878
+                ],
+                "50": [
+                  -9.2542,
+                  -9.2702,
+                  -9.2808
+                ],
+                "60": [
+                  -9.237,
+                  -9.2759,
+                  -9.2682
+                ]
+              },
+              "median_dB": {
+                "40": -9.2443,
+                "50": -9.2702,
+                "60": -9.2682
+              },
+              "file": "audio/six/e7409aad874108477ddc08b801ff1627b333452929521b54321dd6f4490c2955.wav"
+            },
+            "B": {
+              "sha256": "39ff538e504f115603fdc19efe2abaf0f880c45fa397a2d0d9d4363058f6dcfe",
+              "metrics": {
+                "samples": 12182,
+                "ms": 552,
+                "voiced": 59,
+                "start_hz": 135.01,
+                "end_hz": 134.95,
+                "mid_F1_hz": 300.2,
+                "mid_F2_hz": 2274.2,
+                "mid_pairs": 15,
+                "VOT_ms": null,
+                "peak": 0.81958
+              },
+              "gate": [],
+              "centers": [
+                6279,
+                6918,
+                7557
+              ],
+              "median_F0_hz": 134.9923,
+              "local_F0_hz": [
+                135.1962,
+                135.0514,
+                135.1873
+              ],
+              "span_ms": 290.0,
+              "rms_dbfs": -13.0065,
+              "H1_H2_dB": {
+                "40": [
+                  -15.1278,
+                  -15.221,
+                  -15.2706
+                ],
+                "50": [
+                  -15.2397,
+                  -15.2641,
+                  -15.2719
+                ],
+                "60": [
+                  -15.1432,
+                  -15.2712,
+                  -15.2567
+                ]
+              },
+              "median_dB": {
+                "40": -15.221,
+                "50": -15.2641,
+                "60": -15.2567
+              },
+              "file": "audio/six/39ff538e504f115603fdc19efe2abaf0f880c45fa397a2d0d9d4363058f6dcfe.wav"
+            },
+            "C": {
+              "sha256": "0b3d6694f9ae2b61b34c85a2e872f9caa33e976ba06dcbdd79b4d53ebc745a66",
+              "metrics": {
+                "samples": 11031,
+                "ms": 500,
+                "voiced": 47,
+                "start_hz": 135.09,
+                "end_hz": 135.1,
+                "mid_F1_hz": 288.1,
+                "mid_F2_hz": 2274.7,
+                "mid_pairs": 11,
+                "VOT_ms": null,
+                "peak": 0.790649
+              },
+              "gate": [],
+              "centers": [
+                6279,
+                6918,
+                7557
+              ],
+              "median_F0_hz": 135.01,
+              "local_F0_hz": [
+                135.2178,
+                135.0205,
+                135.1526
+              ],
+              "span_ms": 230.0,
+              "rms_dbfs": -12.9939,
+              "H1_H2_dB": {
+                "40": [
+                  -9.1902,
+                  -9.244,
+                  -9.2881
+                ],
+                "50": [
+                  -9.2541,
+                  -9.27,
+                  -9.2813
+                ],
+                "60": [
+                  -9.2366,
+                  -9.2758,
+                  -9.2688
+                ]
+              },
+              "median_dB": {
+                "40": -9.244,
+                "50": -9.27,
+                "60": -9.2688
+              },
+              "file": "audio/six/0b3d6694f9ae2b61b34c85a2e872f9caa33e976ba06dcbdd79b4d53ebc745a66.wav"
+            },
+            "D": {
+              "sha256": "2863150657bec4c87829b5e0d28f7f1ece49d9ad7f844aa343f28bf2eb6b30d5",
+              "metrics": {
+                "samples": 11031,
+                "ms": 500,
+                "voiced": 47,
+                "start_hz": 135.09,
+                "end_hz": 135.1,
+                "mid_F1_hz": 299.3,
+                "mid_F2_hz": 2276.0,
+                "mid_pairs": 11,
+                "VOT_ms": null,
+                "peak": 0.81958
+              },
+              "gate": [],
+              "centers": [
+                6279,
+                6918,
+                7557
+              ],
+              "median_F0_hz": 135.0182,
+              "local_F0_hz": [
+                135.2181,
+                135.0203,
+                135.1533
+              ],
+              "span_ms": 230.0,
+              "rms_dbfs": -13.0065,
+              "H1_H2_dB": {
+                "40": [
+                  -15.1277,
+                  -15.2206,
+                  -15.2708
+                ],
+                "50": [
+                  -15.2396,
+                  -15.2639,
+                  -15.2724
+                ],
+                "60": [
+                  -15.1428,
+                  -15.2713,
+                  -15.2573
+                ]
+              },
+              "median_dB": {
+                "40": -15.2206,
+                "50": -15.2639,
+                "60": -15.2573
+              },
+              "file": "audio/six/2863150657bec4c87829b5e0d28f7f1ece49d9ad7f844aa343f28bf2eb6b30d5.wav"
+            },
+            "gain_only": {
+              "sha256": "93b460025c9fc96b95305bd074cd141ecf8e1fbc5a86ee99cefe298880a6f1e4",
+              "metrics": {
+                "samples": 12182,
+                "ms": 552,
+                "voiced": 59,
+                "start_hz": 135.01,
+                "end_hz": 135.01,
+                "mid_F1_hz": 288.7,
+                "mid_F2_hz": 2272.8,
+                "mid_pairs": 15,
+                "VOT_ms": null,
+                "peak": 0.396271
+              },
+              "gate": [],
+              "centers": [
+                6279,
+                6918,
+                7557
+              ],
+              "median_F0_hz": 135.0041,
+              "local_F0_hz": [
+                135.196,
+                135.0517,
+                135.1867
+              ],
+              "span_ms": 290.0,
+              "rms_dbfs": -18.994,
+              "H1_H2_dB": {
+                "40": [
+                  -9.1904,
+                  -9.2442,
+                  -9.2879
+                ],
+                "50": [
+                  -9.2544,
+                  -9.2702,
+                  -9.2809
+                ],
+                "60": [
+                  -9.2371,
+                  -9.2758,
+                  -9.2683
+                ]
+              },
+              "median_dB": {
+                "40": -9.2442,
+                "50": -9.2702,
+                "60": -9.2683
+              },
+              "file": "audio/six/93b460025c9fc96b95305bd074cd141ecf8e1fbc5a86ee99cefe298880a6f1e4.wav"
+            }
+          },
+          "differences": {
+            "A": {
+              "drop_dB": {
+                "40": 0.0,
+                "50": 0.0,
+                "60": 0.0
+              },
+              "shortening_pct": 0.0,
+              "delta_F0_hz": 0.0,
+              "delta_rms_dB": 0.0,
+              "delta_F1_hz": 0.0,
+              "delta_F2_hz": 0.0,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": true,
+              "matched": true
+            },
+            "B": {
+              "drop_dB": {
+                "40": 5.9767,
+                "50": 5.9939,
+                "60": 5.9885
+              },
+              "shortening_pct": 0.0,
+              "delta_F0_hz": -0.0118,
+              "delta_rms_dB": -0.0126,
+              "delta_F1_hz": 11.5,
+              "delta_F2_hz": 1.4,
+              "spectral": true,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": false,
+              "duration_unchanged": true,
+              "matched": true
+            },
+            "C": {
+              "drop_dB": {
+                "40": -0.0003,
+                "50": -0.0002,
+                "60": 0.0006
+              },
+              "shortening_pct": 20.69,
+              "delta_F0_hz": 0.0059,
+              "delta_rms_dB": 0.0,
+              "delta_F1_hz": -0.6,
+              "delta_F2_hz": 1.9,
+              "spectral": false,
+              "duration": true,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": false,
+              "matched": true
+            },
+            "D": {
+              "drop_dB": {
+                "40": 5.9763,
+                "50": 5.9937,
+                "60": 5.9891
+              },
+              "shortening_pct": 20.69,
+              "delta_F0_hz": 0.0141,
+              "delta_rms_dB": -0.0126,
+              "delta_F1_hz": 10.6,
+              "delta_F2_hz": 3.2,
+              "spectral": true,
+              "duration": true,
+              "joint": true,
+              "spectrum_unchanged": false,
+              "duration_unchanged": false,
+              "matched": true
+            },
+            "gain_only": {
+              "drop_dB": {
+                "40": -0.0001,
+                "50": 0.0,
+                "60": 0.0001
+              },
+              "shortening_pct": 0.0,
+              "delta_F0_hz": 0.0,
+              "delta_rms_dB": -6.0001,
+              "delta_F1_hz": 0.0,
+              "delta_F2_hz": 0.0,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": true,
+              "matched": false
+            },
+            "reverse": {
+              "drop_dB": {
+                "40": -5.9763,
+                "50": -5.9937,
+                "60": -5.9891
+              },
+              "shortening_pct": -26.087,
+              "delta_F0_hz": -0.0141,
+              "delta_rms_dB": 0.0126,
+              "delta_F1_hz": -10.6,
+              "delta_F2_hz": -3.2,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": false,
+              "duration_unchanged": false,
+              "matched": true
+            }
+          },
+          "checks": {
+            "quality": true,
+            "spectrum_only": true,
+            "time_only": true,
+            "joint": true,
+            "gain_invariant": true,
+            "reject_negatives": true
+          },
+          "passed": true
+        }
+      },
+      "tsi": {
+        "voice": "es",
+        "ph": "ts'i",
+        "target": "tsi",
+        "ipa": "tsˈi",
+        "issues": [],
+        "sha256": "b20ec1becdcf4a79ec71c1ba27b2477a1626eaf69628a508fd5563c343beb9d3",
+        "metrics": {
+          "samples": 11843,
+          "ms": 537,
+          "voiced": 55,
+          "start_hz": 135.02,
+          "end_hz": 135.08,
+          "mid_F1_hz": 288.9,
+          "mid_F2_hz": 2273.2,
+          "mid_pairs": 11,
+          "VOT_ms": null,
+          "peak": 0.779694
+        },
+        "file": "audio/six/b20ec1becdcf4a79ec71c1ba27b2477a1626eaf69628a508fd5563c343beb9d3.wav",
+        "first_active": 926,
+        "first_voiced_s": 0.1735487528344671,
+        "lag_ms": 131.5532879818594,
+        "samples": 11843,
+        "test": {
+          "bounds": {
+            "first_sample": 3827,
+            "last_sample": 9780,
+            "cut_sample": 8708,
+            "gain": 1.3337822675460977,
+            "taper_samples": 265
+          },
+          "files": {
+            "A": {
+              "sha256": "b20ec1becdcf4a79ec71c1ba27b2477a1626eaf69628a508fd5563c343beb9d3",
+              "metrics": {
+                "samples": 11843,
+                "ms": 537,
+                "voiced": 55,
+                "start_hz": 135.02,
+                "end_hz": 135.08,
+                "mid_F1_hz": 288.9,
+                "mid_F2_hz": 2273.2,
+                "mid_pairs": 11,
+                "VOT_ms": null,
+                "peak": 0.779694
+              },
+              "gate": [],
+              "centers": [
+                6208,
+                6803,
+                7399
+              ],
+              "median_F0_hz": 135.0488,
+              "local_F0_hz": [
+                134.8312,
+                135.0292,
+                134.8795
+              ],
+              "span_ms": 270.0,
+              "rms_dbfs": -13.6414,
+              "H1_H2_dB": {
+                "40": [
+                  -9.2767,
+                  -9.2523,
+                  -9.2528
+                ],
+                "50": [
+                  -9.2238,
+                  -9.2771,
+                  -9.2266
+                ],
+                "60": [
+                  -9.235,
+                  -9.2648,
+                  -9.2082
+                ]
+              },
+              "median_dB": {
+                "40": -9.2528,
+                "50": -9.2266,
+                "60": -9.235
+              },
+              "file": "audio/six/b20ec1becdcf4a79ec71c1ba27b2477a1626eaf69628a508fd5563c343beb9d3.wav"
+            },
+            "B": {
+              "sha256": "70cd7df6da9c544026ef29f5eb571dc5296767e7d02a466e5acde91d5073e0ea",
+              "metrics": {
+                "samples": 11843,
+                "ms": 537,
+                "voiced": 55,
+                "start_hz": 135.02,
+                "end_hz": 135.06,
+                "mid_F1_hz": 300.4,
+                "mid_F2_hz": 2274.3,
+                "mid_pairs": 11,
+                "VOT_ms": null,
+                "peak": 0.813354
+              },
+              "gate": [],
+              "centers": [
+                6208,
+                6803,
+                7399
+              ],
+              "median_F0_hz": 135.0448,
+              "local_F0_hz": [
+                134.8308,
+                135.0293,
+                134.8791
+              ],
+              "span_ms": 270.0,
+              "rms_dbfs": -13.6118,
+              "H1_H2_dB": {
+                "40": [
+                  -15.3362,
+                  -15.2134,
+                  -15.252
+                ],
+                "50": [
+                  -15.1574,
+                  -15.2716,
+                  -15.2213
+                ],
+                "60": [
+                  -15.0978,
+                  -15.25,
+                  -15.201
+                ]
+              },
+              "median_dB": {
+                "40": -15.252,
+                "50": -15.2213,
+                "60": -15.201
+              },
+              "file": "audio/six/70cd7df6da9c544026ef29f5eb571dc5296767e7d02a466e5acde91d5073e0ea.wav"
+            },
+            "C": {
+              "sha256": "3bcfb75a5ce3097a192fc8ae8a633f30c978706f0bcb0706417646a6517d9a17",
+              "metrics": {
+                "samples": 10771,
+                "ms": 488,
+                "voiced": 45,
+                "start_hz": 134.98,
+                "end_hz": 135.01,
+                "mid_F1_hz": 287.6,
+                "mid_F2_hz": 2274.3,
+                "mid_pairs": 9,
+                "VOT_ms": null,
+                "peak": 0.779694
+              },
+              "gate": [],
+              "centers": [
+                6208,
+                6803,
+                7399
+              ],
+              "median_F0_hz": 135.0099,
+              "local_F0_hz": [
+                134.9112,
+                135.0553,
+                134.905
+              ],
+              "span_ms": 220.0,
+              "rms_dbfs": -13.6414,
+              "H1_H2_dB": {
+                "40": [
+                  -9.2768,
+                  -9.2524,
+                  -9.253
+                ],
+                "50": [
+                  -9.2243,
+                  -9.2772,
+                  -9.2269
+                ],
+                "60": [
+                  -9.2361,
+                  -9.2648,
+                  -9.2086
+                ]
+              },
+              "median_dB": {
+                "40": -9.253,
+                "50": -9.2269,
+                "60": -9.2361
+              },
+              "file": "audio/six/3bcfb75a5ce3097a192fc8ae8a633f30c978706f0bcb0706417646a6517d9a17.wav"
+            },
+            "D": {
+              "sha256": "e277a0b41c970f968fcd42881b04e0bd98eacd8c3e7c1e9fb31f6fb0751b16e4",
+              "metrics": {
+                "samples": 10771,
+                "ms": 488,
+                "voiced": 45,
+                "start_hz": 134.98,
+                "end_hz": 135.01,
+                "mid_F1_hz": 298.4,
+                "mid_F2_hz": 2275.4,
+                "mid_pairs": 9,
+                "VOT_ms": null,
+                "peak": 0.813354
+              },
+              "gate": [],
+              "centers": [
+                6208,
+                6803,
+                7399
+              ],
+              "median_F0_hz": 135.0184,
+              "local_F0_hz": [
+                134.911,
+                135.0555,
+                134.9048
+              ],
+              "span_ms": 220.0,
+              "rms_dbfs": -13.6118,
+              "H1_H2_dB": {
+                "40": [
+                  -15.3362,
+                  -15.2136,
+                  -15.2523
+                ],
+                "50": [
+                  -15.1578,
+                  -15.2718,
+                  -15.2216
+                ],
+                "60": [
+                  -15.0993,
+                  -15.25,
+                  -15.2014
+                ]
+              },
+              "median_dB": {
+                "40": -15.2523,
+                "50": -15.2216,
+                "60": -15.2014
+              },
+              "file": "audio/six/e277a0b41c970f968fcd42881b04e0bd98eacd8c3e7c1e9fb31f6fb0751b16e4.wav"
+            },
+            "gain_only": {
+              "sha256": "b175880a683df6621a2fe503786c9eacfef57d7453eaacdba07747633bcd01d1",
+              "metrics": {
+                "samples": 11843,
+                "ms": 537,
+                "voiced": 55,
+                "start_hz": 135.02,
+                "end_hz": 135.08,
+                "mid_F1_hz": 288.9,
+                "mid_F2_hz": 2273.2,
+                "mid_pairs": 11,
+                "VOT_ms": null,
+                "peak": 0.390778
+              },
+              "gate": [],
+              "centers": [
+                6208,
+                6803,
+                7399
+              ],
+              "median_F0_hz": 135.0488,
+              "local_F0_hz": [
+                134.8312,
+                135.0292,
+                134.8795
+              ],
+              "span_ms": 270.0,
+              "rms_dbfs": -19.6414,
+              "H1_H2_dB": {
+                "40": [
+                  -9.2769,
+                  -9.2524,
+                  -9.2527
+                ],
+                "50": [
+                  -9.2239,
+                  -9.2772,
+                  -9.2265
+                ],
+                "60": [
+                  -9.2351,
+                  -9.2649,
+                  -9.2082
+                ]
+              },
+              "median_dB": {
+                "40": -9.2527,
+                "50": -9.2265,
+                "60": -9.2351
+              },
+              "file": "audio/six/b175880a683df6621a2fe503786c9eacfef57d7453eaacdba07747633bcd01d1.wav"
+            }
+          },
+          "differences": {
+            "A": {
+              "drop_dB": {
+                "40": 0.0,
+                "50": 0.0,
+                "60": 0.0
+              },
+              "shortening_pct": 0.0,
+              "delta_F0_hz": 0.0,
+              "delta_rms_dB": 0.0,
+              "delta_F1_hz": 0.0,
+              "delta_F2_hz": 0.0,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": true,
+              "matched": true
+            },
+            "B": {
+              "drop_dB": {
+                "40": 5.9992,
+                "50": 5.9947,
+                "60": 5.966
+              },
+              "shortening_pct": 0.0,
+              "delta_F0_hz": -0.004,
+              "delta_rms_dB": 0.0296,
+              "delta_F1_hz": 11.5,
+              "delta_F2_hz": 1.1,
+              "spectral": true,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": false,
+              "duration_unchanged": true,
+              "matched": true
+            },
+            "C": {
+              "drop_dB": {
+                "40": 0.0002,
+                "50": 0.0003,
+                "60": 0.0011
+              },
+              "shortening_pct": 18.519,
+              "delta_F0_hz": -0.0389,
+              "delta_rms_dB": 0.0,
+              "delta_F1_hz": -1.3,
+              "delta_F2_hz": 1.1,
+              "spectral": false,
+              "duration": true,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": false,
+              "matched": true
+            },
+            "D": {
+              "drop_dB": {
+                "40": 5.9995,
+                "50": 5.995,
+                "60": 5.9664
+              },
+              "shortening_pct": 18.519,
+              "delta_F0_hz": -0.0304,
+              "delta_rms_dB": 0.0296,
+              "delta_F1_hz": 9.5,
+              "delta_F2_hz": 2.2,
+              "spectral": true,
+              "duration": true,
+              "joint": true,
+              "spectrum_unchanged": false,
+              "duration_unchanged": false,
+              "matched": true
+            },
+            "gain_only": {
+              "drop_dB": {
+                "40": -0.0001,
+                "50": -0.0001,
+                "60": 0.0001
+              },
+              "shortening_pct": 0.0,
+              "delta_F0_hz": 0.0,
+              "delta_rms_dB": -6.0,
+              "delta_F1_hz": 0.0,
+              "delta_F2_hz": 0.0,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": true,
+              "matched": false
+            },
+            "reverse": {
+              "drop_dB": {
+                "40": -5.9995,
+                "50": -5.995,
+                "60": -5.9664
+              },
+              "shortening_pct": -22.727,
+              "delta_F0_hz": 0.0304,
+              "delta_rms_dB": -0.0296,
+              "delta_F1_hz": -9.5,
+              "delta_F2_hz": -2.2,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": false,
+              "duration_unchanged": false,
+              "matched": true
+            }
+          },
+          "checks": {
+            "quality": true,
+            "spectrum_only": true,
+            "time_only": true,
+            "joint": true,
+            "gain_invariant": true,
+            "reject_negatives": true
+          },
+          "passed": true
+        }
+      },
+      "tshi": {
+        "voice": "es",
+        "ph": "tsh'i",
+        "target": "tshi",
+        "ipa": "tshˈi",
+        "issues": [],
+        "sha256": "4c8f91856e64b9032d2b8b093104e7d211c5a4a98e9ea458f501c3a40dd8b8b5",
+        "metrics": {
+          "samples": 13541,
+          "ms": 614,
+          "voiced": 61,
+          "start_hz": 135.06,
+          "end_hz": 135.02,
+          "mid_F1_hz": 290.0,
+          "mid_F2_hz": 2272.4,
+          "mid_pairs": 13,
+          "VOT_ms": null,
+          "peak": 0.770966
+        },
+        "file": "audio/six/4c8f91856e64b9032d2b8b093104e7d211c5a4a98e9ea458f501c3a40dd8b8b5.wav",
+        "first_active": 948,
+        "first_voiced_s": 0.23205215419501132,
+        "lag_ms": 189.05895691609976,
+        "samples": 13541,
+        "test": {
+          "bounds": {
+            "first_sample": 5117,
+            "last_sample": 11732,
+            "cut_sample": 10541,
+            "gain": 1.3281774768150845,
+            "taper_samples": 265
+          },
+          "files": {
+            "A": {
+              "sha256": "4c8f91856e64b9032d2b8b093104e7d211c5a4a98e9ea458f501c3a40dd8b8b5",
+              "metrics": {
+                "samples": 13541,
+                "ms": 614,
+                "voiced": 61,
+                "start_hz": 135.06,
+                "end_hz": 135.02,
+                "mid_F1_hz": 290.0,
+                "mid_F2_hz": 2272.4,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.770966
+              },
+              "gate": [],
+              "centers": [
+                7763,
+                8425,
+                9086
+              ],
+              "median_F0_hz": 135.0082,
+              "local_F0_hz": [
+                135.0695,
+                134.8965,
+                134.8421
+              ],
+              "span_ms": 300.0,
+              "rms_dbfs": -12.6803,
+              "H1_H2_dB": {
+                "40": [
+                  -9.1882,
+                  -9.2921,
+                  -9.3375
+                ],
+                "50": [
+                  -9.24,
+                  -9.3522,
+                  -9.3481
+                ],
+                "60": [
+                  -9.2355,
+                  -9.3343,
+                  -9.3228
+                ]
+              },
+              "median_dB": {
+                "40": -9.2921,
+                "50": -9.3481,
+                "60": -9.3228
+              },
+              "file": "audio/six/4c8f91856e64b9032d2b8b093104e7d211c5a4a98e9ea458f501c3a40dd8b8b5.wav"
+            },
+            "B": {
+              "sha256": "d810ff8331d153443a604528afa4e41f5ae7371725d487d06d35ef30b23c3e8c",
+              "metrics": {
+                "samples": 13541,
+                "ms": 614,
+                "voiced": 59,
+                "start_hz": 135.07,
+                "end_hz": 135.13,
+                "mid_F1_hz": 301.5,
+                "mid_F2_hz": 2274.2,
+                "mid_pairs": 15,
+                "VOT_ms": null,
+                "peak": 0.830902
+              },
+              "gate": [],
+              "centers": [
+                7763,
+                8425,
+                9086
+              ],
+              "median_F0_hz": 135.0081,
+              "local_F0_hz": [
+                135.0695,
+                134.8967,
+                134.8418
+              ],
+              "span_ms": 290.0,
+              "rms_dbfs": -12.7328,
+              "H1_H2_dB": {
+                "40": [
+                  -15.1189,
+                  -15.2292,
+                  -15.3289
+                ],
+                "50": [
+                  -15.2189,
+                  -15.3644,
+                  -15.3637
+                ],
+                "60": [
+                  -15.1579,
+                  -15.3296,
+                  -15.3268
+                ]
+              },
+              "median_dB": {
+                "40": -15.2292,
+                "50": -15.3637,
+                "60": -15.3268
+              },
+              "file": "audio/six/d810ff8331d153443a604528afa4e41f5ae7371725d487d06d35ef30b23c3e8c.wav"
+            },
+            "C": {
+              "sha256": "4186e6a412c17c104552ca0a710546aa8c42bebe279d4aa9fcda9a29e927abcf",
+              "metrics": {
+                "samples": 12350,
+                "ms": 560,
+                "voiced": 49,
+                "start_hz": 135.08,
+                "end_hz": 135.0,
+                "mid_F1_hz": 287.3,
+                "mid_F2_hz": 2273.9,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.770966
+              },
+              "gate": [],
+              "centers": [
+                7763,
+                8425,
+                9086
+              ],
+              "median_F0_hz": 135.0011,
+              "local_F0_hz": [
+                135.0486,
+                134.9148,
+                134.8251
+              ],
+              "span_ms": 240.0,
+              "rms_dbfs": -12.6803,
+              "H1_H2_dB": {
+                "40": [
+                  -9.1882,
+                  -9.2921,
+                  -9.3373
+                ],
+                "50": [
+                  -9.2399,
+                  -9.3523,
+                  -9.348
+                ],
+                "60": [
+                  -9.2354,
+                  -9.3344,
+                  -9.3227
+                ]
+              },
+              "median_dB": {
+                "40": -9.2921,
+                "50": -9.348,
+                "60": -9.3227
+              },
+              "file": "audio/six/4186e6a412c17c104552ca0a710546aa8c42bebe279d4aa9fcda9a29e927abcf.wav"
+            },
+            "D": {
+              "sha256": "5acd5d5073b7405a54a71aab1ad180e0bc3ac708a022e359896de5d8ec4a00e5",
+              "metrics": {
+                "samples": 12350,
+                "ms": 560,
+                "voiced": 49,
+                "start_hz": 135.08,
+                "end_hz": 135.0,
+                "mid_F1_hz": 298.5,
+                "mid_F2_hz": 2275.0,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.830902
+              },
+              "gate": [],
+              "centers": [
+                7763,
+                8425,
+                9086
+              ],
+              "median_F0_hz": 135.0011,
+              "local_F0_hz": [
+                135.0485,
+                134.915,
+                134.8247
+              ],
+              "span_ms": 240.0,
+              "rms_dbfs": -12.7328,
+              "H1_H2_dB": {
+                "40": [
+                  -15.1189,
+                  -15.2292,
+                  -15.3287
+                ],
+                "50": [
+                  -15.2187,
+                  -15.3646,
+                  -15.3636
+                ],
+                "60": [
+                  -15.1578,
+                  -15.3296,
+                  -15.3268
+                ]
+              },
+              "median_dB": {
+                "40": -15.2292,
+                "50": -15.3636,
+                "60": -15.3268
+              },
+              "file": "audio/six/5acd5d5073b7405a54a71aab1ad180e0bc3ac708a022e359896de5d8ec4a00e5.wav"
+            },
+            "gain_only": {
+              "sha256": "51f14b8055895f02d07f04213b50f7bcc9eef6746b8ba601d9745b6e7f06ccd2",
+              "metrics": {
+                "samples": 13541,
+                "ms": 614,
+                "voiced": 61,
+                "start_hz": 135.06,
+                "end_hz": 135.02,
+                "mid_F1_hz": 290.0,
+                "mid_F2_hz": 2272.4,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.386383
+              },
+              "gate": [],
+              "centers": [
+                7763,
+                8425,
+                9086
+              ],
+              "median_F0_hz": 135.0082,
+              "local_F0_hz": [
+                135.0695,
+                134.8965,
+                134.8421
+              ],
+              "span_ms": 300.0,
+              "rms_dbfs": -18.6803,
+              "H1_H2_dB": {
+                "40": [
+                  -9.1882,
+                  -9.292,
+                  -9.3374
+                ],
+                "50": [
+                  -9.2399,
+                  -9.3521,
+                  -9.348
+                ],
+                "60": [
+                  -9.2355,
+                  -9.3342,
+                  -9.3227
+                ]
+              },
+              "median_dB": {
+                "40": -9.292,
+                "50": -9.348,
+                "60": -9.3227
+              },
+              "file": "audio/six/51f14b8055895f02d07f04213b50f7bcc9eef6746b8ba601d9745b6e7f06ccd2.wav"
+            }
+          },
+          "differences": {
+            "A": {
+              "drop_dB": {
+                "40": 0.0,
+                "50": 0.0,
+                "60": 0.0
+              },
+              "shortening_pct": 0.0,
+              "delta_F0_hz": 0.0,
+              "delta_rms_dB": 0.0,
+              "delta_F1_hz": 0.0,
+              "delta_F2_hz": 0.0,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": true,
+              "matched": true
+            },
+            "B": {
+              "drop_dB": {
+                "40": 5.9371,
+                "50": 6.0156,
+                "60": 6.004
+              },
+              "shortening_pct": 3.333,
+              "delta_F0_hz": -0.0001,
+              "delta_rms_dB": -0.0525,
+              "delta_F1_hz": 11.5,
+              "delta_F2_hz": 1.8,
+              "spectral": true,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": false,
+              "duration_unchanged": true,
+              "matched": true
+            },
+            "C": {
+              "drop_dB": {
+                "40": 0.0,
+                "50": -0.0001,
+                "60": -0.0001
+              },
+              "shortening_pct": 20.0,
+              "delta_F0_hz": -0.0071,
+              "delta_rms_dB": 0.0,
+              "delta_F1_hz": -2.7,
+              "delta_F2_hz": 1.5,
+              "spectral": false,
+              "duration": true,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": false,
+              "matched": true
+            },
+            "D": {
+              "drop_dB": {
+                "40": 5.9371,
+                "50": 6.0155,
+                "60": 6.004
+              },
+              "shortening_pct": 20.0,
+              "delta_F0_hz": -0.0071,
+              "delta_rms_dB": -0.0525,
+              "delta_F1_hz": 8.5,
+              "delta_F2_hz": 2.6,
+              "spectral": true,
+              "duration": true,
+              "joint": true,
+              "spectrum_unchanged": false,
+              "duration_unchanged": false,
+              "matched": true
+            },
+            "gain_only": {
+              "drop_dB": {
+                "40": -0.0001,
+                "50": -0.0001,
+                "60": -0.0001
+              },
+              "shortening_pct": 0.0,
+              "delta_F0_hz": 0.0,
+              "delta_rms_dB": -6.0,
+              "delta_F1_hz": 0.0,
+              "delta_F2_hz": 0.0,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": true,
+              "duration_unchanged": true,
+              "matched": false
+            },
+            "reverse": {
+              "drop_dB": {
+                "40": -5.9371,
+                "50": -6.0155,
+                "60": -6.004
+              },
+              "shortening_pct": -25.0,
+              "delta_F0_hz": 0.0071,
+              "delta_rms_dB": 0.0525,
+              "delta_F1_hz": -8.5,
+              "delta_F2_hz": -2.6,
+              "spectral": false,
+              "duration": false,
+              "joint": false,
+              "spectrum_unchanged": false,
+              "duration_unchanged": false,
+              "matched": true
+            }
+          },
+          "checks": {
+            "quality": true,
+            "spectrum_only": true,
+            "time_only": true,
+            "joint": true,
+            "gain_invariant": true,
+            "reject_negatives": true
+          },
+          "passed": true
+        }
+      },
+      "tsa": {
+        "voice": "es",
+        "ph": "ts'a",
+        "target": "tsa",
+        "ipa": "tsˈa",
+        "issues": [],
+        "sha256": "0d875236264170750b5549172e6bcc0f8cfe8d035cd287dcadb244dc00e610a0",
+        "metrics": {
+          "samples": 11840,
+          "ms": 537,
+          "voiced": 55,
+          "start_hz": 135.11,
+          "end_hz": 135.1,
+          "mid_F1_hz": 805.6,
+          "mid_F2_hz": 1394.8,
+          "mid_pairs": 11,
+          "VOT_ms": null,
+          "peak": 0.73999
+        },
+        "file": "audio/six/0d875236264170750b5549172e6bcc0f8cfe8d035cd287dcadb244dc00e610a0.wav",
+        "first_active": 926,
+        "first_voiced_s": 0.17348072562358277,
+        "lag_ms": 131.48526077097506,
+        "samples": 11840
+      },
+      "tsha": {
+        "voice": "es",
+        "ph": "tsh'a",
+        "target": "tsha",
+        "ipa": "tshˈa",
+        "issues": [],
+        "sha256": "7948263b5246471270e4511f0fd847d0dcf0a7a38c6fddf1fbd32e52bb8d80cd",
+        "metrics": {
+          "samples": 13809,
+          "ms": 626,
+          "voiced": 57,
+          "start_hz": 134.98,
+          "end_hz": 134.93,
+          "mid_F1_hz": 805.0,
+          "mid_F2_hz": 1394.0,
+          "mid_pairs": 13,
+          "VOT_ms": null,
+          "peak": 0.798828
+        },
+        "file": "audio/six/7948263b5246471270e4511f0fd847d0dcf0a7a38c6fddf1fbd32e52bb8d80cd.wav",
+        "first_active": 970,
+        "first_voiced_s": 0.2531292517006803,
+        "lag_ms": 209.13832199546488,
+        "samples": 13809
+      },
+      "tsu": {
+        "voice": "es",
+        "ph": "ts'u",
+        "target": "tsu",
+        "ipa": "tsˈu",
+        "issues": [],
+        "sha256": "3c1e97c9f8b6252c5714d4b6216a6ddeb0adbc46435f624d220b16cd0ccdbb7b",
+        "metrics": {
+          "samples": 12069,
+          "ms": 547,
+          "voiced": 56,
+          "start_hz": 134.97,
+          "end_hz": 134.98,
+          "mid_F1_hz": 405.4,
+          "mid_F2_hz": 733.7,
+          "mid_pairs": 12,
+          "VOT_ms": null,
+          "peak": 0.704895
+        },
+        "file": "audio/six/3c1e97c9f8b6252c5714d4b6216a6ddeb0adbc46435f624d220b16cd0ccdbb7b.wav",
+        "first_active": 926,
+        "first_voiced_s": 0.1736734693877551,
+        "lag_ms": 131.67800453514738,
+        "samples": 12069
+      },
+      "tshu": {
+        "voice": "es",
+        "ph": "tsh'u",
+        "target": "tshu",
+        "ipa": "tshˈu",
+        "issues": [],
+        "sha256": "5f4bb01b8e07ae52e415e6cf69681acd7879ff257c3d9bc14a290ef161ce9e4f",
+        "metrics": {
+          "samples": 14247,
+          "ms": 646,
+          "voiced": 59,
+          "start_hz": 135.07,
+          "end_hz": 134.89,
+          "mid_F1_hz": 387.3,
+          "mid_F2_hz": 789.4,
+          "mid_pairs": 15,
+          "VOT_ms": null,
+          "peak": 0.78653
+        },
+        "file": "audio/six/5f4bb01b8e07ae52e415e6cf69681acd7879ff257c3d9bc14a290ef161ce9e4f.wav",
+        "first_active": 948,
+        "first_voiced_s": 0.2680612244897959,
+        "lag_ms": 225.06802721088434,
+        "samples": 14247
+      }
+    },
+    "aspiration": {
+      "a": {
+        "actual": {
+          "diff_ms": 77.65306122448982,
+          "passed": true
+        },
+        "reverse": {
+          "diff_ms": -77.65306122448982,
+          "passed": false
+        },
+        "copy_a": {
+          "diff_ms": 0.0,
+          "passed": false
+        },
+        "copy_b": {
+          "diff_ms": 0.0,
+          "passed": false
+        },
+        "passed": true
+      },
+      "u": {
+        "actual": {
+          "diff_ms": 93.39002267573696,
+          "passed": true
+        },
+        "reverse": {
+          "diff_ms": -93.39002267573696,
+          "passed": false
+        },
+        "copy_a": {
+          "diff_ms": 0.0,
+          "passed": false
+        },
+        "copy_b": {
+          "diff_ms": 0.0,
+          "passed": false
+        },
+        "passed": true
+      },
+      "i": {
+        "actual": {
+          "diff_ms": 57.50566893424036,
+          "passed": true
+        },
+        "reverse": {
+          "diff_ms": -57.50566893424036,
+          "passed": false
+        },
+        "copy_a": {
+          "diff_ms": 0.0,
+          "passed": false
+        },
+        "copy_b": {
+          "diff_ms": 0.0,
+          "passed": false
+        },
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  "final": {
+    "cases": {
+      "m": {
+        "voice": "fr",
+        "ph": "m'I",
+        "target": "mɪ",
+        "ipa": "mˈɪ",
+        "issues": [],
+        "sha256": "489d4c0d2de55e125097125f68900c31bd82ef219a78aa27cea03324a68014db",
+        "metrics": {
+          "samples": 10015,
+          "ms": 454,
+          "voiced": 61,
+          "start_hz": 134.99,
+          "end_hz": 134.79,
+          "mid_F1_hz": 404.9,
+          "mid_F2_hz": 1926.6,
+          "mid_pairs": 13,
+          "VOT_ms": null,
+          "peak": 0.707062
+        },
+        "file": "audio/six/489d4c0d2de55e125097125f68900c31bd82ef219a78aa27cea03324a68014db.wav",
+        "first_active": 948,
+        "first_voiced_s": 0.062097505668934225,
+        "lag_ms": 19.10430839002266,
+        "samples": 10015,
+        "f2": {
+          "4500": {
+            "frames": 22,
+            "q25": 1115.6001113873824
+          },
+          "5000": {
+            "frames": 21,
+            "q25": 1117.676030430866
+          },
+          "5500": {
+            "frames": 21,
+            "q25": 1119.327632905801
+          }
+        },
+        "tail": {
+          "start": 5228,
+          "end": 7984,
+          "files": {
+            "base": {
+              "file": "audio/six/489d4c0d2de55e125097125f68900c31bd82ef219a78aa27cea03324a68014db.wav",
+              "sha256": "489d4c0d2de55e125097125f68900c31bd82ef219a78aa27cea03324a68014db",
+              "metrics": {
+                "samples": 10015,
+                "ms": 454,
+                "voiced": 61,
+                "start_hz": 134.99,
+                "end_hz": 134.79,
+                "mid_F1_hz": 404.9,
+                "mid_F2_hz": 1926.6,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.707062
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9752203047857718,
+                "frames": 12,
+                "Hz": 134.8952832388784
+              }
+            },
+            "mixed": {
+              "file": "audio/six/4651fcf2f5ad9798a8135a711d4ace7c8d9fe0cf01f101712735426dddeb501e.wav",
+              "sha256": "4651fcf2f5ad9798a8135a711d4ace7c8d9fe0cf01f101712735426dddeb501e",
+              "metrics": {
+                "samples": 10015,
+                "ms": 454,
+                "voiced": 60,
+                "start_hz": 134.99,
+                "end_hz": 134.96,
+                "mid_F1_hz": 406.0,
+                "mid_F2_hz": 1926.6,
+                "mid_pairs": 12,
+                "VOT_ms": null,
+                "peak": 0.718658
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.6709354607589434,
+                "frames": 12,
+                "Hz": 135.12907576257356
+              }
+            },
+            "air": {
+              "file": "audio/six/a8a0d9c20b48a940cf035a69a87a0ecdad127b3fecd545a39a3880c197049049.wav",
+              "sha256": "a8a0d9c20b48a940cf035a69a87a0ecdad127b3fecd545a39a3880c197049049",
+              "metrics": {
+                "samples": 10015,
+                "ms": 454,
+                "voiced": 40,
+                "start_hz": 134.95,
+                "end_hz": 134.9,
+                "mid_F1_hz": 382.4,
+                "mid_F2_hz": 1283.0,
+                "mid_pairs": 8,
+                "VOT_ms": null,
+                "peak": 0.652222
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.0823572823656196,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "same_prefix_and_length": true,
+          "trials": {
+            "actual": {
+              "drop": 0.3042848440268284,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.3042848440268284,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.8928630224201523,
+              "passed": false
+            }
+          },
+          "passed": true
+        }
+      },
+      "n": {
+        "voice": "fr",
+        "ph": "n'I",
+        "target": "nɪ",
+        "ipa": "nˈɪ",
+        "issues": [],
+        "sha256": "d82b29a7e57557c27e08e87dfd773b1af6f79afc65808217263f390533d42126",
+        "metrics": {
+          "samples": 10271,
+          "ms": 466,
+          "voiced": 63,
+          "start_hz": 134.98,
+          "end_hz": 134.97,
+          "mid_F1_hz": 402.3,
+          "mid_F2_hz": 1936.7,
+          "mid_pairs": 15,
+          "VOT_ms": null,
+          "peak": 0.706482
+        },
+        "file": "audio/six/d82b29a7e57557c27e08e87dfd773b1af6f79afc65808217263f390533d42126.wav",
+        "first_active": 904,
+        "first_voiced_s": 0.06290249433106578,
+        "lag_ms": 21.90476190476192,
+        "samples": 10271,
+        "f2": {
+          "4500": {
+            "frames": 22,
+            "q25": 1731.4859854867234
+          },
+          "5000": {
+            "frames": 22,
+            "q25": 1717.1707330742363
+          },
+          "5500": {
+            "frames": 22,
+            "q25": 1726.6098742238273
+          }
+        },
+        "tail": {
+          "start": 5467,
+          "end": 8223,
+          "files": {
+            "base": {
+              "file": "audio/six/d82b29a7e57557c27e08e87dfd773b1af6f79afc65808217263f390533d42126.wav",
+              "sha256": "d82b29a7e57557c27e08e87dfd773b1af6f79afc65808217263f390533d42126",
+              "metrics": {
+                "samples": 10271,
+                "ms": 466,
+                "voiced": 63,
+                "start_hz": 134.98,
+                "end_hz": 134.97,
+                "mid_F1_hz": 402.3,
+                "mid_F2_hz": 1936.7,
+                "mid_pairs": 15,
+                "VOT_ms": null,
+                "peak": 0.706482
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9778043729837026,
+                "frames": 13,
+                "Hz": 134.9085629140027
+              }
+            },
+            "mixed": {
+              "file": "audio/six/8e28e6d089b5616edc981883d1c7bdf109fb8f2ed4a9907cba12da3e634fdb37.wav",
+              "sha256": "8e28e6d089b5616edc981883d1c7bdf109fb8f2ed4a9907cba12da3e634fdb37",
+              "metrics": {
+                "samples": 10271,
+                "ms": 466,
+                "voiced": 62,
+                "start_hz": 134.98,
+                "end_hz": 134.97,
+                "mid_F1_hz": 402.3,
+                "mid_F2_hz": 1937.5,
+                "mid_pairs": 14,
+                "VOT_ms": null,
+                "peak": 0.706482
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.746365767612958,
+                "frames": 13,
+                "Hz": 135.02157066009207
+              }
+            },
+            "air": {
+              "file": "audio/six/9bc7062e6f72be25df3417f3a20d65c4a0d7098c554679548ec1b62fba52e7ca.wav",
+              "sha256": "9bc7062e6f72be25df3417f3a20d65c4a0d7098c554679548ec1b62fba52e7ca",
+              "metrics": {
+                "samples": 10271,
+                "ms": 466,
+                "voiced": 42,
+                "start_hz": 135.03,
+                "end_hz": 134.98,
+                "mid_F1_hz": 398.0,
+                "mid_F2_hz": 1944.0,
+                "mid_pairs": 10,
+                "VOT_ms": null,
+                "peak": 0.706451
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.0818242597044396,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "same_prefix_and_length": true,
+          "trials": {
+            "actual": {
+              "drop": 0.23143860537074457,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.23143860537074457,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.895980113279263,
+              "passed": false
+            }
+          },
+          "passed": true
+        }
+      },
+      "rw": {
+        "voice": "fr",
+        "ph": "rw'I",
+        "target": "ʁwɪ",
+        "ipa": "ʁwˈɪ",
+        "issues": [],
+        "sha256": "d49833a06616317885de03b5d939dba7a2a744459b0cb292e6f3c6f5836aa967",
+        "metrics": {
+          "samples": 11137,
+          "ms": 505,
+          "voiced": 71,
+          "start_hz": 135.05,
+          "end_hz": 135.1,
+          "mid_F1_hz": 387.3,
+          "mid_F2_hz": 1268.1,
+          "mid_pairs": 15,
+          "VOT_ms": null,
+          "peak": 0.714874
+        },
+        "file": "audio/six/d49833a06616317885de03b5d939dba7a2a744459b0cb292e6f3c6f5836aa967.wav",
+        "first_active": 948,
+        "first_voiced_s": 0.06253968253968255,
+        "lag_ms": 19.546485260770982,
+        "samples": 11137,
+        "f2": {
+          "4500": {
+            "frames": 24,
+            "q25": 848.9930357020414
+          },
+          "5000": {
+            "frames": 24,
+            "q25": 866.6275975675138
+          },
+          "5500": {
+            "frames": 25,
+            "q25": 908.4827321970635
+          }
+        },
+        "tail": {
+          "start": 6340,
+          "end": 9096,
+          "files": {
+            "base": {
+              "file": "audio/six/d49833a06616317885de03b5d939dba7a2a744459b0cb292e6f3c6f5836aa967.wav",
+              "sha256": "d49833a06616317885de03b5d939dba7a2a744459b0cb292e6f3c6f5836aa967",
+              "metrics": {
+                "samples": 11137,
+                "ms": 505,
+                "voiced": 71,
+                "start_hz": 135.05,
+                "end_hz": 135.1,
+                "mid_F1_hz": 387.3,
+                "mid_F2_hz": 1268.1,
+                "mid_pairs": 15,
+                "VOT_ms": null,
+                "peak": 0.714874
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9741372543396871,
+                "frames": 13,
+                "Hz": 134.98758762802655
+              }
+            },
+            "mixed": {
+              "file": "audio/six/b0cf1863fef350a308f7b15f576b53f72f4f86ebc434830932e99edc335c8eba.wav",
+              "sha256": "b0cf1863fef350a308f7b15f576b53f72f4f86ebc434830932e99edc335c8eba",
+              "metrics": {
+                "samples": 11137,
+                "ms": 505,
+                "voiced": 70,
+                "start_hz": 135.05,
+                "end_hz": 135.18,
+                "mid_F1_hz": 386.8,
+                "mid_F2_hz": 1226.8,
+                "mid_pairs": 14,
+                "VOT_ms": null,
+                "peak": 0.714874
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.7350304180226283,
+                "frames": 13,
+                "Hz": 134.88192001749135
+              }
+            },
+            "air": {
+              "file": "audio/six/f296965b75cfdae6724ff446c60bbb58d9b2a4e9424f9161422fc1c213f67d0b.wav",
+              "sha256": "f296965b75cfdae6724ff446c60bbb58d9b2a4e9424f9161422fc1c213f67d0b",
+              "metrics": {
+                "samples": 11137,
+                "ms": 505,
+                "voiced": 50,
+                "start_hz": 135.03,
+                "end_hz": 134.97,
+                "mid_F1_hz": 389.7,
+                "mid_F2_hz": 863.9,
+                "mid_pairs": 10,
+                "VOT_ms": null,
+                "peak": 0.714874
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.08071462712823439,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "same_prefix_and_length": true,
+          "trials": {
+            "actual": {
+              "drop": 0.23910683631705887,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.23910683631705887,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.8934226272114527,
+              "passed": false
+            }
+          },
+          "passed": true
+        }
+      },
+      "ndZw": {
+        "voice": "fr",
+        "ph": "ndZw'I",
+        "target": "ndʒwɪ",
+        "ipa": "ndʒwˈɪ",
+        "issues": [],
+        "sha256": "36aeae860fe13c720ba5b79fb005298dfba6308c7d25b3dc76d712fc641757d1",
+        "metrics": {
+          "samples": 11403,
+          "ms": 517,
+          "voiced": 70,
+          "start_hz": 134.95,
+          "end_hz": 135.08,
+          "mid_F1_hz": 386.6,
+          "mid_F2_hz": 1272.9,
+          "mid_pairs": 14,
+          "VOT_ms": null,
+          "peak": 0.733398
+        },
+        "file": "audio/six/36aeae860fe13c720ba5b79fb005298dfba6308c7d25b3dc76d712fc641757d1.wav",
+        "first_active": 904,
+        "first_voiced_s": 0.05857142857142855,
+        "lag_ms": 17.573696145124696,
+        "samples": 11403,
+        "f2": {
+          "4500": {
+            "frames": 26,
+            "q25": 778.8623647988156
+          },
+          "5000": {
+            "frames": 26,
+            "q25": 832.4267685433531
+          },
+          "5500": {
+            "frames": 26,
+            "q25": 2317.2220722423026
+          }
+        },
+        "tail": {
+          "start": 6694,
+          "end": 9450,
+          "files": {
+            "base": {
+              "file": "audio/six/36aeae860fe13c720ba5b79fb005298dfba6308c7d25b3dc76d712fc641757d1.wav",
+              "sha256": "36aeae860fe13c720ba5b79fb005298dfba6308c7d25b3dc76d712fc641757d1",
+              "metrics": {
+                "samples": 11403,
+                "ms": 517,
+                "voiced": 70,
+                "start_hz": 134.95,
+                "end_hz": 135.08,
+                "mid_F1_hz": 386.6,
+                "mid_F2_hz": 1272.9,
+                "mid_pairs": 14,
+                "VOT_ms": null,
+                "peak": 0.733398
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9697061044833716,
+                "frames": 13,
+                "Hz": 135.0375012143657
+              }
+            },
+            "mixed": {
+              "file": "audio/six/15a729e0ca5da1b0a20adcaa1be00ae854d2c7dbae32e48587a2c912397f7d82.wav",
+              "sha256": "15a729e0ca5da1b0a20adcaa1be00ae854d2c7dbae32e48587a2c912397f7d82",
+              "metrics": {
+                "samples": 11403,
+                "ms": 517,
+                "voiced": 68,
+                "start_hz": 134.96,
+                "end_hz": 135.12,
+                "mid_F1_hz": 388.4,
+                "mid_F2_hz": 1188.0,
+                "mid_pairs": 16,
+                "VOT_ms": null,
+                "peak": 0.729553
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.6719790897625666,
+                "frames": 13,
+                "Hz": 135.12526455381388
+              }
+            },
+            "air": {
+              "file": "audio/six/2b4e824595edcbb1622312bb9be801b7cda09efc15a6f0037f03536c9098ab83.wav",
+              "sha256": "2b4e824595edcbb1622312bb9be801b7cda09efc15a6f0037f03536c9098ab83",
+              "metrics": {
+                "samples": 11403,
+                "ms": 517,
+                "voiced": 49,
+                "start_hz": 134.88,
+                "end_hz": 135.0,
+                "mid_F1_hz": 393.0,
+                "mid_F2_hz": 846.1,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.715698
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.08218996055961349,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "same_prefix_and_length": true,
+          "trials": {
+            "actual": {
+              "drop": 0.297727014720805,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.297727014720805,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.8875161439237581,
+              "passed": false
+            }
+          },
+          "passed": true
+        }
+      },
+      "r": {
+        "voice": "fr",
+        "ph": "r'I",
+        "target": "ʁɪ",
+        "ipa": "ʁˈɪ",
+        "issues": [],
+        "sha256": "3d67a8ed39fbd3c315c51de03722856465b4e9f6ad9e770b37a4cb352d6afa8f",
+        "metrics": {
+          "samples": 12027,
+          "ms": 545,
+          "voiced": 79,
+          "start_hz": 134.95,
+          "end_hz": 135.0,
+          "mid_F1_hz": 505.9,
+          "mid_F2_hz": 1625.0,
+          "mid_pairs": 19,
+          "VOT_ms": null,
+          "peak": 0.733643
+        },
+        "file": "audio/six/3d67a8ed39fbd3c315c51de03722856465b4e9f6ad9e770b37a4cb352d6afa8f.wav",
+        "first_active": 926,
+        "first_voiced_s": 0.06272108843537418,
+        "lag_ms": 20.725623582766467,
+        "samples": 12027,
+        "f2": {
+          "4500": {
+            "frames": 27,
+            "q25": 935.593467500915
+          },
+          "5000": {
+            "frames": 27,
+            "q25": 964.7501332053889
+          },
+          "5500": {
+            "frames": 27,
+            "q25": 979.436217414765
+          }
+        }
+      },
+      "ndZ": {
+        "voice": "fr",
+        "ph": "ndZ'I",
+        "target": "ndʒɪ",
+        "ipa": "ndʒˈɪ",
+        "issues": [],
+        "sha256": "fa279b9265d7834f3c99c61feca2e217a8407e6fe4e967015cbc206a3e543c00",
+        "metrics": {
+          "samples": 9366,
+          "ms": 425,
+          "voiced": 47,
+          "start_hz": 134.83,
+          "end_hz": 134.91,
+          "mid_F1_hz": 405.2,
+          "mid_F2_hz": 1925.3,
+          "mid_pairs": 11,
+          "VOT_ms": null,
+          "peak": 0.694122
+        },
+        "file": "audio/six/fa279b9265d7834f3c99c61feca2e217a8407e6fe4e967015cbc206a3e543c00.wav",
+        "first_active": 904,
+        "first_voiced_s": 0.10238095238095239,
+        "lag_ms": 61.38321995464854,
+        "samples": 9366,
+        "f2": {
+          "4500": {
+            "frames": 16,
+            "q25": 2004.3587117114778
+          },
+          "5000": {
+            "frames": 16,
+            "q25": 2000.2456957180325
+          },
+          "5500": {
+            "frames": 16,
+            "q25": 2007.6457196057695
+          }
+        }
+      },
+      "dZw": {
+        "voice": "fr",
+        "ph": "dZw'I",
+        "target": "dʒwɪ",
+        "ipa": "dʒwˈɪ",
+        "issues": [],
+        "sha256": "ad29e716d902ff2a79c7ab3cb07f50e6630ef08b6c1d50d9446010cd3a863490",
+        "metrics": {
+          "samples": 10439,
+          "ms": 473,
+          "voiced": 65,
+          "start_hz": 134.9,
+          "end_hz": 134.97,
+          "mid_F1_hz": 391.8,
+          "mid_F2_hz": 1519.6,
+          "mid_pairs": 13,
+          "VOT_ms": null,
+          "peak": 0.704468
+        },
+        "file": "audio/six/ad29e716d902ff2a79c7ab3cb07f50e6630ef08b6c1d50d9446010cd3a863490.wav",
+        "first_active": 926,
+        "first_voiced_s": 0.07171201814058957,
+        "lag_ms": 29.71655328798186,
+        "samples": 10439,
+        "f2": {
+          "4500": {
+            "frames": 22,
+            "q25": 721.7629548014174
+          },
+          "5000": {
+            "frames": 22,
+            "q25": 794.5579788923808
+          },
+          "5500": {
+            "frames": 22,
+            "q25": 1199.1167280638508
+          }
+        }
+      }
+    },
+    "glides": {
+      "rw": {
+        "actual": {
+          "growth_ms": -40.36281179138322,
+          "lower_Hz": {
+            "4500": 86.60043179887361,
+            "5000": 98.1225356378751,
+            "5500": 70.95348521770154
+          },
+          "passed": false
+        },
+        "reverse": {
+          "growth_ms": 40.36281179138322,
+          "lower_Hz": {
+            "4500": -86.60043179887361,
+            "5000": -98.1225356378751,
+            "5500": -70.95348521770154
+          },
+          "passed": false
+        },
+        "copy_a": {
+          "growth_ms": 0.0,
+          "lower_Hz": {
+            "4500": 0.0,
+            "5000": 0.0,
+            "5500": 0.0
+          },
+          "passed": false
+        },
+        "copy_b": {
+          "growth_ms": 0.0,
+          "lower_Hz": {
+            "4500": 0.0,
+            "5000": 0.0,
+            "5500": 0.0
+          },
+          "passed": false
+        },
+        "passed": false
+      },
+      "ndZw": {
+        "actual": {
+          "growth_ms": 92.38095238095238,
+          "lower_Hz": {
+            "4500": 1225.4963469126621,
+            "5000": 1167.8189271746794,
+            "5500": -309.5763526365331
+          },
+          "passed": false
+        },
+        "reverse": {
+          "growth_ms": -92.38095238095238,
+          "lower_Hz": {
+            "4500": -1225.4963469126621,
+            "5000": -1167.8189271746794,
+            "5500": 309.5763526365331
+          },
+          "passed": false
+        },
+        "copy_a": {
+          "growth_ms": 0.0,
+          "lower_Hz": {
+            "4500": 0.0,
+            "5000": 0.0,
+            "5500": 0.0
+          },
+          "passed": false
+        },
+        "copy_b": {
+          "growth_ms": 0.0,
+          "lower_Hz": {
+            "4500": 0.0,
+            "5000": 0.0,
+            "5500": 0.0
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    "nasal": {
+      "actual": {
+        "growth_ms": 43.718820861678005,
+        "earlier_ms": 12.142857142857164,
+        "passed": false
+      },
+      "reverse": {
+        "growth_ms": -43.718820861678005,
+        "earlier_ms": -12.142857142857164,
+        "passed": false
+      },
+      "copy_a": {
+        "growth_ms": 0.0,
+        "earlier_ms": 0.0,
+        "passed": false
+      },
+      "copy_b": {
+        "growth_ms": 0.0,
+        "earlier_ms": 0.0,
+        "passed": false
+      },
+      "passed": false
+    },
+    "passed": {
+      "rw": false,
+      "ndZw": false
+    }
+  },
+  "onsets": {
+    "samples": {
+      "es:a": {
+        "ng": [
+          {
+            "voice": "es",
+            "ph": "N'a",
+            "target": "ŋa",
+            "ipa": "ŋˈa",
+            "issues": [],
+            "sha256": "aada2769255669729a3f415ff4ec2b95f96dcc19331f596a7105ca65f8d6211d",
+            "metrics": {
+              "samples": 12531,
+              "ms": 568,
+              "voiced": 83,
+              "start_hz": 134.96,
+              "end_hz": 134.95,
+              "mid_F1_hz": 785.5,
+              "mid_F2_hz": 1401.3,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.835022
+            },
+            "file": "audio/six/aada2769255669729a3f415ff4ec2b95f96dcc19331f596a7105ca65f8d6211d.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "g'a",
+            "target": "ɡa",
+            "ipa": "ɡˈa",
+            "issues": [],
+            "sha256": "52588f080def3ee66060b5e09f3b88c252fff1d761db16a597c7af293c64c4b6",
+            "metrics": {
+              "samples": 10101,
+              "ms": 458,
+              "voiced": 60,
+              "start_hz": 134.86,
+              "end_hz": 134.9,
+              "mid_F1_hz": 782.6,
+              "mid_F2_hz": 1402.9,
+              "mid_pairs": 12,
+              "VOT_ms": null,
+              "peak": 0.745819
+            },
+            "file": "audio/six/52588f080def3ee66060b5e09f3b88c252fff1d761db16a597c7af293c64c4b6.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "es",
+            "ph": "n'a",
+            "target": "na",
+            "ipa": "nˈa",
+            "issues": [],
+            "sha256": "b846da3d9f8300022b2d045a1dfb9f3ebb7823254f248cd558dadc2aa66eb574",
+            "metrics": {
+              "samples": 12132,
+              "ms": 550,
+              "voiced": 79,
+              "start_hz": 135.02,
+              "end_hz": 135.02,
+              "mid_F1_hz": 797.0,
+              "mid_F2_hz": 1402.7,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.803131
+            },
+            "file": "audio/six/b846da3d9f8300022b2d045a1dfb9f3ebb7823254f248cd558dadc2aa66eb574.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "d'a",
+            "target": "da",
+            "ipa": "dˈa",
+            "issues": [],
+            "sha256": "f5ee8ac31dbdb64b07a41445336ec162c349066f433ad3f59d2a73cad967695b",
+            "metrics": {
+              "samples": 9859,
+              "ms": 447,
+              "voiced": 58,
+              "start_hz": 134.73,
+              "end_hz": 134.96,
+              "mid_F1_hz": 780.5,
+              "mid_F2_hz": 1404.2,
+              "mid_pairs": 14,
+              "VOT_ms": null,
+              "peak": 0.722565
+            },
+            "file": "audio/six/f5ee8ac31dbdb64b07a41445336ec162c349066f433ad3f59d2a73cad967695b.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "es",
+            "ph": "m'a",
+            "target": "ma",
+            "ipa": "mˈa",
+            "issues": [],
+            "sha256": "2e60140c0968f7d94e048e25248d6c00d72f0bbd62b8eb7934fa643f8c7bc2af",
+            "metrics": {
+              "samples": 11913,
+              "ms": 540,
+              "voiced": 79,
+              "start_hz": 135.03,
+              "end_hz": 134.9,
+              "mid_F1_hz": 785.2,
+              "mid_F2_hz": 1399.6,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.766541
+            },
+            "file": "audio/six/2e60140c0968f7d94e048e25248d6c00d72f0bbd62b8eb7934fa643f8c7bc2af.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "b'a",
+            "target": "ba",
+            "ipa": "bˈa",
+            "issues": [],
+            "sha256": "8eb6d904baa8c2ddc98bbad25284974194dc98b74246ead7530f2cd0e802d640",
+            "metrics": {
+              "samples": 10758,
+              "ms": 488,
+              "voiced": 66,
+              "start_hz": 135.14,
+              "end_hz": 135.03,
+              "mid_F1_hz": 775.9,
+              "mid_F2_hz": 1410.2,
+              "mid_pairs": 14,
+              "VOT_ms": null,
+              "peak": 0.771698
+            },
+            "file": "audio/six/8eb6d904baa8c2ddc98bbad25284974194dc98b74246ead7530f2cd0e802d640.wav"
+          }
+        ]
+      },
+      "es:i": {
+        "ng": [
+          {
+            "voice": "es",
+            "ph": "N'i",
+            "target": "ŋi",
+            "ipa": "ŋˈi",
+            "issues": [],
+            "sha256": "1d68f2468dae8e5764f7ecc576dfa69fba8584123c30814fec24dc9501e4e449",
+            "metrics": {
+              "samples": 12776,
+              "ms": 579,
+              "voiced": 85,
+              "start_hz": 135.0,
+              "end_hz": 135.01,
+              "mid_F1_hz": 293.1,
+              "mid_F2_hz": 2275.1,
+              "mid_pairs": 17,
+              "VOT_ms": null,
+              "peak": 0.75705
+            },
+            "file": "audio/six/1d68f2468dae8e5764f7ecc576dfa69fba8584123c30814fec24dc9501e4e449.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "g'i",
+            "target": "ɡi",
+            "ipa": "ɡˈi",
+            "issues": [],
+            "sha256": "ea94d7b691cf6945091ace6daef336afa24e68de6d70f8c7ab8e702077479bd4",
+            "metrics": {
+              "samples": 10083,
+              "ms": 457,
+              "voiced": 63,
+              "start_hz": 134.83,
+              "end_hz": 134.94,
+              "mid_F1_hz": 289.2,
+              "mid_F2_hz": 2274.0,
+              "mid_pairs": 15,
+              "VOT_ms": null,
+              "peak": 0.714294
+            },
+            "file": "audio/six/ea94d7b691cf6945091ace6daef336afa24e68de6d70f8c7ab8e702077479bd4.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "es",
+            "ph": "n'i",
+            "target": "ni",
+            "ipa": "nˈi",
+            "issues": [],
+            "sha256": "aff18a521c1cad53784e777116e143e66ddc9cb490c4af2355851192d08f2502",
+            "metrics": {
+              "samples": 12128,
+              "ms": 550,
+              "voiced": 80,
+              "start_hz": 135.03,
+              "end_hz": 135.08,
+              "mid_F1_hz": 290.2,
+              "mid_F2_hz": 2272.0,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.751587
+            },
+            "file": "audio/six/aff18a521c1cad53784e777116e143e66ddc9cb490c4af2355851192d08f2502.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "d'i",
+            "target": "di",
+            "ipa": "dˈi",
+            "issues": [],
+            "sha256": "bef2eb7293b3d9496199ce27d93e439a50d5d56633c38898a03a331e6b29eade",
+            "metrics": {
+              "samples": 9835,
+              "ms": 446,
+              "voiced": 59,
+              "start_hz": 134.83,
+              "end_hz": 134.99,
+              "mid_F1_hz": 288.9,
+              "mid_F2_hz": 2271.8,
+              "mid_pairs": 15,
+              "VOT_ms": null,
+              "peak": 0.667419
+            },
+            "file": "audio/six/bef2eb7293b3d9496199ce27d93e439a50d5d56633c38898a03a331e6b29eade.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "es",
+            "ph": "m'i",
+            "target": "mi",
+            "ipa": "mˈi",
+            "issues": [],
+            "sha256": "dee31c1b4fff8d1aef9c9e90a1b5d47193994804315630982b90eab664ae8797",
+            "metrics": {
+              "samples": 11900,
+              "ms": 540,
+              "voiced": 78,
+              "start_hz": 134.97,
+              "end_hz": 135.1,
+              "mid_F1_hz": 288.3,
+              "mid_F2_hz": 2274.0,
+              "mid_pairs": 18,
+              "VOT_ms": null,
+              "peak": 0.738647
+            },
+            "file": "audio/six/dee31c1b4fff8d1aef9c9e90a1b5d47193994804315630982b90eab664ae8797.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "b'i",
+            "target": "bi",
+            "ipa": "bˈi",
+            "issues": [],
+            "sha256": "bc1b6d05e06e8ed416f461cf26caeb7b9f5db9415d2e045ffc77a89b5a446664",
+            "metrics": {
+              "samples": 10975,
+              "ms": 498,
+              "voiced": 72,
+              "start_hz": 135.04,
+              "end_hz": 134.91,
+              "mid_F1_hz": 289.1,
+              "mid_F2_hz": 2272.4,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.696411
+            },
+            "file": "audio/six/bc1b6d05e06e8ed416f461cf26caeb7b9f5db9415d2e045ffc77a89b5a446664.wav"
+          }
+        ]
+      },
+      "es:u": {
+        "ng": [
+          {
+            "voice": "es",
+            "ph": "N'u",
+            "target": "ŋu",
+            "ipa": "ŋˈu",
+            "issues": [],
+            "sha256": "19868ba2319a1b5411f8ee3c912ce01e2a98a2a8bf57ca6e3ca401f6669b83ee",
+            "metrics": {
+              "samples": 13033,
+              "ms": 591,
+              "voiced": 90,
+              "start_hz": 134.98,
+              "end_hz": 135.01,
+              "mid_F1_hz": 362.0,
+              "mid_F2_hz": 781.3,
+              "mid_pairs": 18,
+              "VOT_ms": null,
+              "peak": 0.790863
+            },
+            "file": "audio/six/19868ba2319a1b5411f8ee3c912ce01e2a98a2a8bf57ca6e3ca401f6669b83ee.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "g'u",
+            "target": "ɡu",
+            "ipa": "ɡˈu",
+            "issues": [],
+            "sha256": "b70785e5a39f7ebb621c91552fe4b49fb6b621987f66a00861a41c12b1d567d3",
+            "metrics": {
+              "samples": 10329,
+              "ms": 468,
+              "voiced": 63,
+              "start_hz": 134.94,
+              "end_hz": 135.1,
+              "mid_F1_hz": 375.4,
+              "mid_F2_hz": 710.4,
+              "mid_pairs": 15,
+              "VOT_ms": null,
+              "peak": 0.694794
+            },
+            "file": "audio/six/b70785e5a39f7ebb621c91552fe4b49fb6b621987f66a00861a41c12b1d567d3.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "es",
+            "ph": "n'u",
+            "target": "nu",
+            "ipa": "nˈu",
+            "issues": [],
+            "sha256": "68d08f4979d84b6c327fcaa14c6485b4e401528f1c38eba38165ccee6ea58c41",
+            "metrics": {
+              "samples": 12111,
+              "ms": 549,
+              "voiced": 81,
+              "start_hz": 134.97,
+              "end_hz": 135.12,
+              "mid_F1_hz": 360.7,
+              "mid_F2_hz": 769.5,
+              "mid_pairs": 17,
+              "VOT_ms": null,
+              "peak": 0.743011
+            },
+            "file": "audio/six/68d08f4979d84b6c327fcaa14c6485b4e401528f1c38eba38165ccee6ea58c41.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "d'u",
+            "target": "du",
+            "ipa": "dˈu",
+            "issues": [],
+            "sha256": "5303bbae3408f1ca71fed4aa8c88c166a6db5bdcd275d319b9b6ee4d01381dde",
+            "metrics": {
+              "samples": 10101,
+              "ms": 458,
+              "voiced": 62,
+              "start_hz": 134.84,
+              "end_hz": 134.91,
+              "mid_F1_hz": 375.5,
+              "mid_F2_hz": 727.8,
+              "mid_pairs": 14,
+              "VOT_ms": null,
+              "peak": 0.689117
+            },
+            "file": "audio/six/5303bbae3408f1ca71fed4aa8c88c166a6db5bdcd275d319b9b6ee4d01381dde.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "es",
+            "ph": "m'u",
+            "target": "mu",
+            "ipa": "mˈu",
+            "issues": [],
+            "sha256": "45b9c4721b61b09ebcd067e2473bbb2f8a55f45da9f55a4363f2e7e23024a3de",
+            "metrics": {
+              "samples": 11938,
+              "ms": 541,
+              "voiced": 79,
+              "start_hz": 135.02,
+              "end_hz": 135.01,
+              "mid_F1_hz": 360.6,
+              "mid_F2_hz": 773.5,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.745667
+            },
+            "file": "audio/six/45b9c4721b61b09ebcd067e2473bbb2f8a55f45da9f55a4363f2e7e23024a3de.wav"
+          },
+          {
+            "voice": "es",
+            "ph": "b'u",
+            "target": "bu",
+            "ipa": "bˈu",
+            "issues": [],
+            "sha256": "8de0ce6d2029fd00c3ca0b179d00dcef7e3f76b680a35c5cbcb03f6d0646c6c3",
+            "metrics": {
+              "samples": 10998,
+              "ms": 499,
+              "voiced": 71,
+              "start_hz": 135.04,
+              "end_hz": 134.96,
+              "mid_F1_hz": 372.3,
+              "mid_F2_hz": 703.3,
+              "mid_pairs": 15,
+              "VOT_ms": null,
+              "peak": 0.699615
+            },
+            "file": "audio/six/8de0ce6d2029fd00c3ca0b179d00dcef7e3f76b680a35c5cbcb03f6d0646c6c3.wav"
+          }
+        ]
+      },
+      "pl:a": {
+        "ng": [
+          {
+            "voice": "pl",
+            "ph": "N'a",
+            "target": "ŋa",
+            "ipa": "ŋˈa",
+            "issues": [],
+            "sha256": "f5c03987ca9a21c6c9ca7531fa454a6b3a738c7f3a4b125f014b45ca49a43bf1",
+            "metrics": {
+              "samples": 13155,
+              "ms": 597,
+              "voiced": 90,
+              "start_hz": 135.0,
+              "end_hz": 135.03,
+              "mid_F1_hz": 811.2,
+              "mid_F2_hz": 1299.4,
+              "mid_pairs": 18,
+              "VOT_ms": null,
+              "peak": 0.696899
+            },
+            "file": "audio/six/f5c03987ca9a21c6c9ca7531fa454a6b3a738c7f3a4b125f014b45ca49a43bf1.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "g'a",
+            "target": "ɡa",
+            "ipa": "ɡˈa",
+            "issues": [],
+            "sha256": "14b0b6c0bae3df2243a127e26072a85eb593223779a4d67f160c6898137f80a2",
+            "metrics": {
+              "samples": 10373,
+              "ms": 470,
+              "voiced": 62,
+              "start_hz": 135.12,
+              "end_hz": 134.98,
+              "mid_F1_hz": 849.8,
+              "mid_F2_hz": 1286.0,
+              "mid_pairs": 14,
+              "VOT_ms": null,
+              "peak": 0.621216
+            },
+            "file": "audio/six/14b0b6c0bae3df2243a127e26072a85eb593223779a4d67f160c6898137f80a2.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "pl",
+            "ph": "n'a",
+            "target": "na",
+            "ipa": "nˈa",
+            "issues": [],
+            "sha256": "3244b78690cda6e7bb8314efbfffdc40c204b46d0410b55c3c630e828a57ea0c",
+            "metrics": {
+              "samples": 12697,
+              "ms": 576,
+              "voiced": 84,
+              "start_hz": 135.02,
+              "end_hz": 135.02,
+              "mid_F1_hz": 818.4,
+              "mid_F2_hz": 1297.2,
+              "mid_pairs": 20,
+              "VOT_ms": null,
+              "peak": 0.665375
+            },
+            "file": "audio/six/3244b78690cda6e7bb8314efbfffdc40c204b46d0410b55c3c630e828a57ea0c.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "d'a",
+            "target": "da",
+            "ipa": "dˈa",
+            "issues": [],
+            "sha256": "30fd180690989a5df1afcf389857cbf5acfd5f9156518276a431fef208ab3cd9",
+            "metrics": {
+              "samples": 10138,
+              "ms": 460,
+              "voiced": 62,
+              "start_hz": 134.98,
+              "end_hz": 135.03,
+              "mid_F1_hz": 857.2,
+              "mid_F2_hz": 1285.7,
+              "mid_pairs": 14,
+              "VOT_ms": null,
+              "peak": 0.622681
+            },
+            "file": "audio/six/30fd180690989a5df1afcf389857cbf5acfd5f9156518276a431fef208ab3cd9.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "pl",
+            "ph": "m'a",
+            "target": "ma",
+            "ipa": "mˈa",
+            "issues": [],
+            "sha256": "8e4e575f57ac3808af929a75a33d5cbe4549d4d1cfaf815084b75e0501614057",
+            "metrics": {
+              "samples": 12485,
+              "ms": 566,
+              "voiced": 83,
+              "start_hz": 135.05,
+              "end_hz": 135.01,
+              "mid_F1_hz": 815.4,
+              "mid_F2_hz": 1290.0,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.635498
+            },
+            "file": "audio/six/8e4e575f57ac3808af929a75a33d5cbe4549d4d1cfaf815084b75e0501614057.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "b'a",
+            "target": "ba",
+            "ipa": "bˈa",
+            "issues": [],
+            "sha256": "595f7b0e144cefa38830e4c7a38126f0aef527047cf8798b048810bf99b98705",
+            "metrics": {
+              "samples": 11072,
+              "ms": 502,
+              "voiced": 71,
+              "start_hz": 135.07,
+              "end_hz": 134.96,
+              "mid_F1_hz": 843.8,
+              "mid_F2_hz": 1287.4,
+              "mid_pairs": 15,
+              "VOT_ms": null,
+              "peak": 0.618164
+            },
+            "file": "audio/six/595f7b0e144cefa38830e4c7a38126f0aef527047cf8798b048810bf99b98705.wav"
+          }
+        ]
+      },
+      "pl:i": {
+        "ng": [
+          {
+            "voice": "pl",
+            "ph": "N'i",
+            "target": "ŋi",
+            "ipa": "ŋˈi",
+            "issues": [],
+            "sha256": "a9bb9a9e50751392b42f70fc2400ccc385452dbec6a6a933806699286394aace",
+            "metrics": {
+              "samples": 12362,
+              "ms": 561,
+              "voiced": 83,
+              "start_hz": 135.04,
+              "end_hz": 134.98,
+              "mid_F1_hz": 292.5,
+              "mid_F2_hz": 2345.9,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.769928
+            },
+            "file": "audio/six/a9bb9a9e50751392b42f70fc2400ccc385452dbec6a6a933806699286394aace.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "g'i",
+            "target": "ɡi",
+            "ipa": "ɡˈi",
+            "issues": [],
+            "sha256": "62ce546a3174bfe3814b92255ab33cbac117487103e86e9fad4442a1f8f579a8",
+            "metrics": {
+              "samples": 9889,
+              "ms": 448,
+              "voiced": 58,
+              "start_hz": 134.99,
+              "end_hz": 134.97,
+              "mid_F1_hz": 278.5,
+              "mid_F2_hz": 2327.0,
+              "mid_pairs": 14,
+              "VOT_ms": null,
+              "peak": 0.707184
+            },
+            "file": "audio/six/62ce546a3174bfe3814b92255ab33cbac117487103e86e9fad4442a1f8f579a8.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "pl",
+            "ph": "n'i",
+            "target": "ni",
+            "ipa": "nˈi",
+            "issues": [],
+            "sha256": "74722c5a5d63b7f52c98ce791e9251348fd2502a6198cae7ef83a22fb537da2f",
+            "metrics": {
+              "samples": 11957,
+              "ms": 542,
+              "voiced": 80,
+              "start_hz": 134.97,
+              "end_hz": 134.96,
+              "mid_F1_hz": 282.4,
+              "mid_F2_hz": 2324.4,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.755371
+            },
+            "file": "audio/six/74722c5a5d63b7f52c98ce791e9251348fd2502a6198cae7ef83a22fb537da2f.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "d'i",
+            "target": "di",
+            "ipa": "dˈi",
+            "issues": [],
+            "sha256": "015f7a3ab9ddf678d002510448621c7a576ab6ae599476ef9899661b5bf0986e",
+            "metrics": {
+              "samples": 9644,
+              "ms": 437,
+              "voiced": 57,
+              "start_hz": 135.07,
+              "end_hz": 135.01,
+              "mid_F1_hz": 278.7,
+              "mid_F2_hz": 2328.2,
+              "mid_pairs": 13,
+              "VOT_ms": null,
+              "peak": 0.704437
+            },
+            "file": "audio/six/015f7a3ab9ddf678d002510448621c7a576ab6ae599476ef9899661b5bf0986e.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "pl",
+            "ph": "m'i",
+            "target": "mi",
+            "ipa": "mˈi",
+            "issues": [],
+            "sha256": "b315c3fcc0f3b94c36c243d82d84d98d932ba45c6556c51cc32f04e265005b88",
+            "metrics": {
+              "samples": 11708,
+              "ms": 531,
+              "voiced": 79,
+              "start_hz": 134.97,
+              "end_hz": 135.18,
+              "mid_F1_hz": 281.0,
+              "mid_F2_hz": 2325.7,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.747253
+            },
+            "file": "audio/six/b315c3fcc0f3b94c36c243d82d84d98d932ba45c6556c51cc32f04e265005b88.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "b'i",
+            "target": "bi",
+            "ipa": "bˈi",
+            "issues": [],
+            "sha256": "f72abc534c4c06bf19169e08e6cee301c5bb054a9112b5d51b3a3ff8928af1df",
+            "metrics": {
+              "samples": 10530,
+              "ms": 478,
+              "voiced": 65,
+              "start_hz": 134.91,
+              "end_hz": 135.03,
+              "mid_F1_hz": 277.6,
+              "mid_F2_hz": 2325.8,
+              "mid_pairs": 13,
+              "VOT_ms": null,
+              "peak": 0.684418
+            },
+            "file": "audio/six/f72abc534c4c06bf19169e08e6cee301c5bb054a9112b5d51b3a3ff8928af1df.wav"
+          }
+        ]
+      },
+      "pl:u": {
+        "ng": [
+          {
+            "voice": "pl",
+            "ph": "N'u",
+            "target": "ŋu",
+            "ipa": "ŋˈu",
+            "issues": [],
+            "sha256": "2b292c60dcf87f25f2bd1f6a97687ef17a25072d16f107bd0abb09be520c5ac7",
+            "metrics": {
+              "samples": 12635,
+              "ms": 573,
+              "voiced": 85,
+              "start_hz": 135.02,
+              "end_hz": 134.98,
+              "mid_F1_hz": 367.8,
+              "mid_F2_hz": 757.6,
+              "mid_pairs": 17,
+              "VOT_ms": null,
+              "peak": 0.691376
+            },
+            "file": "audio/six/2b292c60dcf87f25f2bd1f6a97687ef17a25072d16f107bd0abb09be520c5ac7.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "g'u",
+            "target": "ɡu",
+            "ipa": "ɡˈu",
+            "issues": [],
+            "sha256": "bef0133c6303ffeeb6f4f55d7df21f2da62cb73ca39f83d3518ba41f890d2645",
+            "metrics": {
+              "samples": 10152,
+              "ms": 460,
+              "voiced": 60,
+              "start_hz": 134.89,
+              "end_hz": 134.93,
+              "mid_F1_hz": 369.5,
+              "mid_F2_hz": 739.5,
+              "mid_pairs": 12,
+              "VOT_ms": null,
+              "peak": 0.626984
+            },
+            "file": "audio/six/bef0133c6303ffeeb6f4f55d7df21f2da62cb73ca39f83d3518ba41f890d2645.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "pl",
+            "ph": "n'u",
+            "target": "nu",
+            "ipa": "nˈu",
+            "issues": [],
+            "sha256": "7c0756b6ef3b841af6a1850d19dc0587c081a4e5ac3692245b56c1f9fb92ec55",
+            "metrics": {
+              "samples": 11969,
+              "ms": 543,
+              "voiced": 78,
+              "start_hz": 135.03,
+              "end_hz": 135.04,
+              "mid_F1_hz": 365.4,
+              "mid_F2_hz": 743.3,
+              "mid_pairs": 18,
+              "VOT_ms": null,
+              "peak": 0.660828
+            },
+            "file": "audio/six/7c0756b6ef3b841af6a1850d19dc0587c081a4e5ac3692245b56c1f9fb92ec55.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "d'u",
+            "target": "du",
+            "ipa": "dˈu",
+            "issues": [],
+            "sha256": "7411604f48f5c0dca542ba9fbfc0ef128c09542737bd92ba201858397702a5c5",
+            "metrics": {
+              "samples": 9909,
+              "ms": 449,
+              "voiced": 59,
+              "start_hz": 134.95,
+              "end_hz": 135.02,
+              "mid_F1_hz": 365.7,
+              "mid_F2_hz": 742.4,
+              "mid_pairs": 15,
+              "VOT_ms": null,
+              "peak": 0.606293
+            },
+            "file": "audio/six/7411604f48f5c0dca542ba9fbfc0ef128c09542737bd92ba201858397702a5c5.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "pl",
+            "ph": "m'u",
+            "target": "mu",
+            "ipa": "mˈu",
+            "issues": [],
+            "sha256": "400ae900a38351bdcf2806e294b5f6861988ed9ff87ff8588995460cf0cde8ea",
+            "metrics": {
+              "samples": 11769,
+              "ms": 534,
+              "voiced": 76,
+              "start_hz": 135.06,
+              "end_hz": 135.03,
+              "mid_F1_hz": 364.3,
+              "mid_F2_hz": 741.5,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.663361
+            },
+            "file": "audio/six/400ae900a38351bdcf2806e294b5f6861988ed9ff87ff8588995460cf0cde8ea.wav"
+          },
+          {
+            "voice": "pl",
+            "ph": "b'u",
+            "target": "bu",
+            "ipa": "bˈu",
+            "issues": [],
+            "sha256": "5cfa8b72eca79fdc494b7f7ef7c69eb55ac9550554ee81ce9369c600134c150a",
+            "metrics": {
+              "samples": 10838,
+              "ms": 492,
+              "voiced": 69,
+              "start_hz": 135.07,
+              "end_hz": 135.06,
+              "mid_F1_hz": 366.2,
+              "mid_F2_hz": 743.4,
+              "mid_pairs": 17,
+              "VOT_ms": null,
+              "peak": 0.620911
+            },
+            "file": "audio/six/5cfa8b72eca79fdc494b7f7ef7c69eb55ac9550554ee81ce9369c600134c150a.wav"
+          }
+        ]
+      },
+      "en:a": {
+        "ng": [
+          {
+            "voice": "en",
+            "ph": "N'a",
+            "target": "ŋa",
+            "ipa": "ŋˈa",
+            "issues": [],
+            "sha256": "3dfda7e80d1fb51113dec9e3c3ab9b5f88510ab917d69aa79404d3e7a7749ef7",
+            "metrics": {
+              "samples": 14617,
+              "ms": 663,
+              "voiced": 104,
+              "start_hz": 135.03,
+              "end_hz": 134.97,
+              "mid_F1_hz": 812.6,
+              "mid_F2_hz": 1309.9,
+              "mid_pairs": 24,
+              "VOT_ms": null,
+              "peak": 0.693176
+            },
+            "file": "audio/six/3dfda7e80d1fb51113dec9e3c3ab9b5f88510ab917d69aa79404d3e7a7749ef7.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "g'a",
+            "target": "ɡa",
+            "ipa": "ɡˈa",
+            "issues": [],
+            "sha256": "9b151add727be7cc02266abbdcd624125e06f70ff4af4dad59481aedebaee36b",
+            "metrics": {
+              "samples": 11303,
+              "ms": 513,
+              "voiced": 72,
+              "start_hz": 134.84,
+              "end_hz": 134.98,
+              "mid_F1_hz": 859.4,
+              "mid_F2_hz": 1286.3,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.621582
+            },
+            "file": "audio/six/9b151add727be7cc02266abbdcd624125e06f70ff4af4dad59481aedebaee36b.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "en",
+            "ph": "n'a",
+            "target": "na",
+            "ipa": "nˈa",
+            "issues": [],
+            "sha256": "aa177532d66573ae0cd7908b464b002dcce1357c4f5524745861853d990199c2",
+            "metrics": {
+              "samples": 14444,
+              "ms": 655,
+              "voiced": 100,
+              "start_hz": 134.98,
+              "end_hz": 135.0,
+              "mid_F1_hz": 829.3,
+              "mid_F2_hz": 1298.1,
+              "mid_pairs": 20,
+              "VOT_ms": null,
+              "peak": 0.658936
+            },
+            "file": "audio/six/aa177532d66573ae0cd7908b464b002dcce1357c4f5524745861853d990199c2.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "d'a",
+            "target": "da",
+            "ipa": "dˈa",
+            "issues": [],
+            "sha256": "11fd6d501ca4d2a696c04a9279885d0b9c99576fb5dfdff522a6b236967d544e",
+            "metrics": {
+              "samples": 11071,
+              "ms": 502,
+              "voiced": 71,
+              "start_hz": 134.97,
+              "end_hz": 134.95,
+              "mid_F1_hz": 855.9,
+              "mid_F2_hz": 1287.1,
+              "mid_pairs": 15,
+              "VOT_ms": null,
+              "peak": 0.611359
+            },
+            "file": "audio/six/11fd6d501ca4d2a696c04a9279885d0b9c99576fb5dfdff522a6b236967d544e.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "en",
+            "ph": "m'a",
+            "target": "ma",
+            "ipa": "mˈa",
+            "issues": [],
+            "sha256": "13792babcddd64b0c41cb6bb7a7d7ce9975f79aa5d61ece510d2e46147bff23a",
+            "metrics": {
+              "samples": 13978,
+              "ms": 634,
+              "voiced": 96,
+              "start_hz": 134.97,
+              "end_hz": 134.99,
+              "mid_F1_hz": 813.3,
+              "mid_F2_hz": 1281.4,
+              "mid_pairs": 20,
+              "VOT_ms": null,
+              "peak": 0.631927
+            },
+            "file": "audio/six/13792babcddd64b0c41cb6bb7a7d7ce9975f79aa5d61ece510d2e46147bff23a.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "b'a",
+            "target": "ba",
+            "ipa": "bˈa",
+            "issues": [],
+            "sha256": "15670124e5ce52b1b0c4717c30f611a073d825a7f295cd48947ea1bf1133e342",
+            "metrics": {
+              "samples": 12202,
+              "ms": 553,
+              "voiced": 80,
+              "start_hz": 135.02,
+              "end_hz": 134.93,
+              "mid_F1_hz": 818.9,
+              "mid_F2_hz": 1291.6,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.646576
+            },
+            "file": "audio/six/15670124e5ce52b1b0c4717c30f611a073d825a7f295cd48947ea1bf1133e342.wav"
+          }
+        ]
+      },
+      "en:i": {
+        "ng": [
+          {
+            "voice": "en",
+            "ph": "N'i",
+            "target": "ŋi",
+            "ipa": "ŋˈi",
+            "issues": [],
+            "sha256": "ba27427d99f0518f10657adc508dbd6212eeed2741ef6812a396a38f10e35b14",
+            "metrics": {
+              "samples": 14375,
+              "ms": 652,
+              "voiced": 101,
+              "start_hz": 134.99,
+              "end_hz": 135.03,
+              "mid_F1_hz": 396.4,
+              "mid_F2_hz": 2033.4,
+              "mid_pairs": 21,
+              "VOT_ms": null,
+              "peak": 0.713531
+            },
+            "file": "audio/six/ba27427d99f0518f10657adc508dbd6212eeed2741ef6812a396a38f10e35b14.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "g'i",
+            "target": "ɡi",
+            "ipa": "ɡˈi",
+            "issues": [],
+            "sha256": "9f7625c7eaed1d9210c1cfecf118a6784c996eb31b6ac1d683326bea35d3ec29",
+            "metrics": {
+              "samples": 10782,
+              "ms": 489,
+              "voiced": 66,
+              "start_hz": 134.78,
+              "end_hz": 135.02,
+              "mid_F1_hz": 387.1,
+              "mid_F2_hz": 1967.3,
+              "mid_pairs": 14,
+              "VOT_ms": null,
+              "peak": 0.63559
+            },
+            "file": "audio/six/9f7625c7eaed1d9210c1cfecf118a6784c996eb31b6ac1d683326bea35d3ec29.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "en",
+            "ph": "n'i",
+            "target": "ni",
+            "ipa": "nˈi",
+            "issues": [],
+            "sha256": "9758cb479225c48ef87c4a8042590e14df3c007c1e89204f4f45d3c036908430",
+            "metrics": {
+              "samples": 13712,
+              "ms": 622,
+              "voiced": 94,
+              "start_hz": 135.07,
+              "end_hz": 134.96,
+              "mid_F1_hz": 384.4,
+              "mid_F2_hz": 1967.7,
+              "mid_pairs": 22,
+              "VOT_ms": null,
+              "peak": 0.694061
+            },
+            "file": "audio/six/9758cb479225c48ef87c4a8042590e14df3c007c1e89204f4f45d3c036908430.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "d'i",
+            "target": "di",
+            "ipa": "dˈi",
+            "issues": [],
+            "sha256": "b6ad306470fa24e132d65d48d18417e2e1f1fce391d88e8b93885efe7e3d99be",
+            "metrics": {
+              "samples": 10818,
+              "ms": 491,
+              "voiced": 68,
+              "start_hz": 134.86,
+              "end_hz": 135.06,
+              "mid_F1_hz": 386.9,
+              "mid_F2_hz": 1966.5,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.638153
+            },
+            "file": "audio/six/b6ad306470fa24e132d65d48d18417e2e1f1fce391d88e8b93885efe7e3d99be.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "en",
+            "ph": "m'i",
+            "target": "mi",
+            "ipa": "mˈi",
+            "issues": [],
+            "sha256": "46c3220d8c3ed84b35377039c4e01c84e9d5689add3077f3651971793791709a",
+            "metrics": {
+              "samples": 13490,
+              "ms": 612,
+              "voiced": 93,
+              "start_hz": 134.94,
+              "end_hz": 135.0,
+              "mid_F1_hz": 383.7,
+              "mid_F2_hz": 1964.6,
+              "mid_pairs": 21,
+              "VOT_ms": null,
+              "peak": 0.672913
+            },
+            "file": "audio/six/46c3220d8c3ed84b35377039c4e01c84e9d5689add3077f3651971793791709a.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "b'i",
+            "target": "bi",
+            "ipa": "bˈi",
+            "issues": [],
+            "sha256": "febae60e598484e6bec01423966235fefb6a9caf0a1a0ffb120ed80d5c33fc45",
+            "metrics": {
+              "samples": 11907,
+              "ms": 540,
+              "voiced": 80,
+              "start_hz": 135.08,
+              "end_hz": 134.94,
+              "mid_F1_hz": 387.0,
+              "mid_F2_hz": 1967.7,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.647675
+            },
+            "file": "audio/six/febae60e598484e6bec01423966235fefb6a9caf0a1a0ffb120ed80d5c33fc45.wav"
+          }
+        ]
+      },
+      "en:u": {
+        "ng": [
+          {
+            "voice": "en",
+            "ph": "N'u",
+            "target": "ŋu",
+            "ipa": "ŋˈu",
+            "issues": [],
+            "sha256": "bea976f094b1e702005cbed63dcef6d6b8897a50cc1b501cd6c30c8983b2e242",
+            "metrics": {
+              "samples": 14840,
+              "ms": 673,
+              "voiced": 104,
+              "start_hz": 134.94,
+              "end_hz": 135.03,
+              "mid_F1_hz": 358.6,
+              "mid_F2_hz": 930.8,
+              "mid_pairs": 24,
+              "VOT_ms": null,
+              "peak": 0.712799
+            },
+            "file": "audio/six/bea976f094b1e702005cbed63dcef6d6b8897a50cc1b501cd6c30c8983b2e242.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "g'u",
+            "target": "ɡu",
+            "ipa": "ɡˈu",
+            "issues": [],
+            "sha256": "221982aa66cd2d63272fd52e03834306cd9502f5b3c368dc11a9c243a908768e",
+            "metrics": {
+              "samples": 11757,
+              "ms": 533,
+              "voiced": 74,
+              "start_hz": 134.92,
+              "end_hz": 135.02,
+              "mid_F1_hz": 356.2,
+              "mid_F2_hz": 861.0,
+              "mid_pairs": 18,
+              "VOT_ms": null,
+              "peak": 0.629486
+            },
+            "file": "audio/six/221982aa66cd2d63272fd52e03834306cd9502f5b3c368dc11a9c243a908768e.wav"
+          }
+        ],
+        "nd": [
+          {
+            "voice": "en",
+            "ph": "n'u",
+            "target": "nu",
+            "ipa": "nˈu",
+            "issues": [],
+            "sha256": "f68f5e5f58567cc61ea1cffe3ac91dfc63b744b0e409adb1c6a69d8b8d2f3242",
+            "metrics": {
+              "samples": 14228,
+              "ms": 645,
+              "voiced": 99,
+              "start_hz": 135.01,
+              "end_hz": 134.94,
+              "mid_F1_hz": 355.0,
+              "mid_F2_hz": 876.3,
+              "mid_pairs": 23,
+              "VOT_ms": null,
+              "peak": 0.660278
+            },
+            "file": "audio/six/f68f5e5f58567cc61ea1cffe3ac91dfc63b744b0e409adb1c6a69d8b8d2f3242.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "d'u",
+            "target": "du",
+            "ipa": "dˈu",
+            "issues": [],
+            "sha256": "14e4bdf29521533752c4177809f8c070da6aa68a904c96cfc61bab4441b1fadc",
+            "metrics": {
+              "samples": 11526,
+              "ms": 523,
+              "voiced": 76,
+              "start_hz": 134.99,
+              "end_hz": 135.07,
+              "mid_F1_hz": 356.0,
+              "mid_F2_hz": 836.2,
+              "mid_pairs": 16,
+              "VOT_ms": null,
+              "peak": 0.611755
+            },
+            "file": "audio/six/14e4bdf29521533752c4177809f8c070da6aa68a904c96cfc61bab4441b1fadc.wav"
+          }
+        ],
+        "mb": [
+          {
+            "voice": "en",
+            "ph": "m'u",
+            "target": "mu",
+            "ipa": "mˈu",
+            "issues": [],
+            "sha256": "6dd018ce60ebc3f1750f50afdd60fa46795ba836f79e028aa51e915bb36ad05c",
+            "metrics": {
+              "samples": 13787,
+              "ms": 625,
+              "voiced": 95,
+              "start_hz": 135.02,
+              "end_hz": 134.98,
+              "mid_F1_hz": 354.2,
+              "mid_F2_hz": 866.5,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.663971
+            },
+            "file": "audio/six/6dd018ce60ebc3f1750f50afdd60fa46795ba836f79e028aa51e915bb36ad05c.wav"
+          },
+          {
+            "voice": "en",
+            "ph": "b'u",
+            "target": "bu",
+            "ipa": "bˈu",
+            "issues": [],
+            "sha256": "435467894039d157ae4c93772fdacc6cca8aea546e2074c30a555a74be9fb7eb",
+            "metrics": {
+              "samples": 12671,
+              "ms": 575,
+              "voiced": 87,
+              "start_hz": 135.09,
+              "end_hz": 135.13,
+              "mid_F1_hz": 356.6,
+              "mid_F2_hz": 873.7,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.606476
+            },
+            "file": "audio/six/435467894039d157ae4c93772fdacc6cca8aea546e2074c30a555a74be9fb7eb.wav"
+          }
+        ]
+      }
+    },
+    "folds": {
+      "es:a": {
+        "training": [
+          "pl:i",
+          "pl:u",
+          "en:i",
+          "en:u"
+        ],
+        "base": {
+          "axis": [
+            24.806395147953854,
+            13.413854500863856,
+            -15.56340566978593,
+            -18.794217414989966,
+            5.248819130413542,
+            -4.966200870698785,
+            2.8771291747650483,
+            -7.022373998521603
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                12.2069838,
+                12.2098551,
+                12.6975117
+              ],
+              "swap": [
+                -12.2069838,
+                -12.2098551,
+                -12.6975117
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  12.2069838,
+                  12.2098551,
+                  12.6975117
+                ],
+                [
+                  12.2069838,
+                  12.2098551,
+                  12.6975117
+                ]
+              ]
+            },
+            "nd": {
+              "state": "forward",
+              "scores_dB": [
+                6.5225414,
+                5.3496164,
+                3.4908034
+              ],
+              "swap": [
+                -6.5225414,
+                -5.3496164,
+                -3.4908034
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  6.5225414,
+                  5.3496164,
+                  3.4908034
+                ],
+                [
+                  6.5225414,
+                  5.3496164,
+                  3.4908034
+                ]
+              ]
+            },
+            "mb": {
+              "state": "mixed",
+              "scores_dB": [
+                5.2126375,
+                2.1243406,
+                0.5507391
+              ],
+              "swap": [
+                -5.2126375,
+                -2.1243406,
+                -0.5507391
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.2126375,
+                  2.1243406,
+                  0.5507391
+                ],
+                [
+                  5.2126375,
+                  2.1243406,
+                  0.5507391
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            17.33769977841849,
+            1.2932204849789657,
+            -19.93754223918713,
+            -9.520141985083356,
+            5.0409638967980985,
+            -8.15196580227108,
+            16.43207208430458,
+            -2.494306217958544
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                9.1292367,
+                9.6866341,
+                10.6567661
+              ],
+              "swap": [
+                -9.1292367,
+                -9.6866341,
+                -10.6567661
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  9.1292367,
+                  9.6866341,
+                  10.6567661
+                ],
+                [
+                  9.1292367,
+                  9.6866341,
+                  10.6567661
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                4.750956,
+                3.6450903,
+                1.7923609
+              ],
+              "swap": [
+                -4.750956,
+                -3.6450903,
+                -1.7923609
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  4.750956,
+                  3.6450903,
+                  1.7923609
+                ],
+                [
+                  4.750956,
+                  3.6450903,
+                  1.7923609
+                ]
+              ]
+            },
+            "mb": {
+              "state": "reverse",
+              "scores_dB": [
+                -3.8146676,
+                -4.2259641,
+                -3.3126114
+              ],
+              "swap": [
+                3.8146676,
+                4.2259641,
+                3.3126114
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -3.8146676,
+                  -4.2259641,
+                  -3.3126114
+                ],
+                [
+                  -3.8146676,
+                  -4.2259641,
+                  -3.3126114
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "es:i": {
+        "training": [
+          "pl:a",
+          "pl:u",
+          "en:a",
+          "en:u"
+        ],
+        "base": {
+          "axis": [
+            24.386731174361348,
+            13.167720314537256,
+            -15.588101243536261,
+            -18.49728260735042,
+            5.406195112533202,
+            -4.986868104230904,
+            2.957398184775217,
+            -6.845792831089433
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                12.6620424,
+                12.3895405,
+                12.830542
+              ],
+              "swap": [
+                -12.6620424,
+                -12.3895405,
+                -12.830542
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  12.6620424,
+                  12.3895405,
+                  12.830542
+                ],
+                [
+                  12.6620424,
+                  12.3895405,
+                  12.830542
+                ]
+              ]
+            },
+            "nd": {
+              "state": "forward",
+              "scores_dB": [
+                5.9897297,
+                4.5703599,
+                3.4504869
+              ],
+              "swap": [
+                -5.9897297,
+                -4.5703599,
+                -3.4504869
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.9897297,
+                  4.5703599,
+                  3.4504869
+                ],
+                [
+                  5.9897297,
+                  4.5703599,
+                  3.4504869
+                ]
+              ]
+            },
+            "mb": {
+              "state": "forward",
+              "scores_dB": [
+                4.0960137,
+                3.6252703,
+                6.3078372
+              ],
+              "swap": [
+                -4.0960137,
+                -3.6252703,
+                -6.3078372
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  4.0960137,
+                  3.6252703,
+                  6.3078372
+                ],
+                [
+                  4.0960137,
+                  3.6252703,
+                  6.3078372
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            17.166026688417176,
+            2.2037140688835914,
+            -20.75736790922209,
+            -9.294139395464201,
+            4.934581370514888,
+            -8.03591113273796,
+            15.984000852919456,
+            -2.200904543310848
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                10.1182309,
+                10.1895119,
+                10.8092972
+              ],
+              "swap": [
+                -10.1182309,
+                -10.1895119,
+                -10.8092972
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  10.1182309,
+                  10.1895119,
+                  10.8092972
+                ],
+                [
+                  10.1182309,
+                  10.1895119,
+                  10.8092972
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                4.3387603,
+                2.7558985,
+                1.7494506
+              ],
+              "swap": [
+                -4.3387603,
+                -2.7558985,
+                -1.7494506
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  4.3387603,
+                  2.7558985,
+                  1.7494506
+                ],
+                [
+                  4.3387603,
+                  2.7558985,
+                  1.7494506
+                ]
+              ]
+            },
+            "mb": {
+              "state": "mixed",
+              "scores_dB": [
+                -3.9659522,
+                -3.9228991,
+                -1.6899022
+              ],
+              "swap": [
+                3.9659522,
+                3.9228991,
+                1.6899022
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -3.9659522,
+                  -3.9228991,
+                  -1.6899022
+                ],
+                [
+                  -3.9659522,
+                  -3.9228991,
+                  -1.6899022
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "es:u": {
+        "training": [
+          "pl:a",
+          "pl:i",
+          "en:a",
+          "en:i"
+        ],
+        "base": {
+          "axis": [
+            24.751042405618033,
+            13.605157077818154,
+            -17.986406494428678,
+            -19.25407748743792,
+            6.237886764528886,
+            -4.213065645326768,
+            3.40463082691921,
+            -6.545167447690907
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                12.3811172,
+                11.2255967,
+                12.1942131
+              ],
+              "swap": [
+                -12.3811172,
+                -11.2255967,
+                -12.1942131
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  12.3811172,
+                  11.2255967,
+                  12.1942131
+                ],
+                [
+                  12.3811172,
+                  11.2255967,
+                  12.1942131
+                ]
+              ]
+            },
+            "nd": {
+              "state": "forward",
+              "scores_dB": [
+                5.2682458,
+                4.7504966,
+                4.088469
+              ],
+              "swap": [
+                -5.2682458,
+                -4.7504966,
+                -4.088469
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.2682458,
+                  4.7504966,
+                  4.088469
+                ],
+                [
+                  5.2682458,
+                  4.7504966,
+                  4.088469
+                ]
+              ]
+            },
+            "mb": {
+              "state": "mixed",
+              "scores_dB": [
+                4.5259112,
+                2.1192389,
+                -0.0215956
+              ],
+              "swap": [
+                -4.5259112,
+                -2.1192389,
+                0.0215956
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  4.5259112,
+                  2.1192389,
+                  -0.0215956
+                ],
+                [
+                  4.5259112,
+                  2.1192389,
+                  -0.0215956
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            17.514487011856552,
+            1.5112552907602987,
+            -21.974330934782746,
+            -11.112860487968168,
+            6.559024795602763,
+            -7.4252160807273455,
+            16.991597032382472,
+            -2.063956627123816
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                9.6891543,
+                8.829902,
+                9.8690858
+              ],
+              "swap": [
+                -9.6891543,
+                -8.829902,
+                -9.8690858
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  9.6891543,
+                  8.829902,
+                  9.8690858
+                ],
+                [
+                  9.6891543,
+                  8.829902,
+                  9.8690858
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                3.3271418,
+                2.6077413,
+                1.9509656
+              ],
+              "swap": [
+                -3.3271418,
+                -2.6077413,
+                -1.9509656
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  3.3271418,
+                  2.6077413,
+                  1.9509656
+                ],
+                [
+                  3.3271418,
+                  2.6077413,
+                  1.9509656
+                ]
+              ]
+            },
+            "mb": {
+              "state": "reverse",
+              "scores_dB": [
+                -3.3138795,
+                -3.9960422,
+                -4.8138072
+              ],
+              "swap": [
+                3.3138795,
+                3.9960422,
+                4.8138072
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -3.3138795,
+                  -3.9960422,
+                  -4.8138072
+                ],
+                [
+                  -3.3138795,
+                  -3.9960422,
+                  -4.8138072
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pl:a": {
+        "training": [
+          "es:i",
+          "es:u",
+          "en:i",
+          "en:u"
+        ],
+        "base": {
+          "axis": [
+            21.917559204682263,
+            13.89714943308362,
+            -14.691690907535452,
+            -17.62876016930054,
+            5.479797672993898,
+            -5.062522619750734,
+            3.191324314808211,
+            -7.102856928981249
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                14.1071937,
+                14.4151818,
+                13.7486704
+              ],
+              "swap": [
+                -14.1071937,
+                -14.4151818,
+                -13.7486704
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  14.1071937,
+                  14.4151818,
+                  13.7486704
+                ],
+                [
+                  14.1071937,
+                  14.4151818,
+                  13.7486704
+                ]
+              ]
+            },
+            "nd": {
+              "state": "forward",
+              "scores_dB": [
+                5.7013887,
+                3.3763695,
+                3.425472
+              ],
+              "swap": [
+                -5.7013887,
+                -3.3763695,
+                -3.425472
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.7013887,
+                  3.3763695,
+                  3.425472
+                ],
+                [
+                  5.7013887,
+                  3.3763695,
+                  3.425472
+                ]
+              ]
+            },
+            "mb": {
+              "state": "mixed",
+              "scores_dB": [
+                5.0242088,
+                3.2079872,
+                1.4469998
+              ],
+              "swap": [
+                -5.0242088,
+                -3.2079872,
+                -1.4469998
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.0242088,
+                  3.2079872,
+                  1.4469998
+                ],
+                [
+                  5.0242088,
+                  3.2079872,
+                  1.4469998
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            14.937037388234446,
+            1.706638508396971,
+            -19.53999565784155,
+            -7.948197430872064,
+            5.198324997845091,
+            -8.351261690908435,
+            16.72803109452435,
+            -2.7305772093787977
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                11.1646574,
+                11.9541723,
+                11.5397893
+              ],
+              "swap": [
+                -11.1646574,
+                -11.9541723,
+                -11.5397893
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  11.1646574,
+                  11.9541723,
+                  11.5397893
+                ],
+                [
+                  11.1646574,
+                  11.9541723,
+                  11.5397893
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                4.0368035,
+                2.3093646,
+                1.4976778
+              ],
+              "swap": [
+                -4.0368035,
+                -2.3093646,
+                -1.4976778
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  4.0368035,
+                  2.3093646,
+                  1.4976778
+                ],
+                [
+                  4.0368035,
+                  2.3093646,
+                  1.4976778
+                ]
+              ]
+            },
+            "mb": {
+              "state": "mixed",
+              "scores_dB": [
+                -4.6826615,
+                -4.4266194,
+                -2.8156053
+              ],
+              "swap": [
+                4.6826615,
+                4.4266194,
+                2.8156053
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -4.6826615,
+                  -4.4266194,
+                  -2.8156053
+                ],
+                [
+                  -4.6826615,
+                  -4.4266194,
+                  -2.8156053
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pl:i": {
+        "training": [
+          "es:a",
+          "es:u",
+          "en:a",
+          "en:u"
+        ],
+        "base": {
+          "axis": [
+            21.18557429669469,
+            13.854345730637949,
+            -13.144062792266187,
+            -17.933848860383048,
+            5.627280285776727,
+            -5.302625486262022,
+            2.637397897470443,
+            -6.92406107166855
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                13.6102308,
+                13.8991099,
+                13.625609
+              ],
+              "swap": [
+                -13.6102308,
+                -13.8991099,
+                -13.625609
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  13.6102308,
+                  13.8991099,
+                  13.625609
+                ],
+                [
+                  13.6102308,
+                  13.8991099,
+                  13.625609
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                5.3904225,
+                3.4675831,
+                2.7318676
+              ],
+              "swap": [
+                -5.3904225,
+                -3.4675831,
+                -2.7318676
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.3904225,
+                  3.4675831,
+                  2.7318676
+                ],
+                [
+                  5.3904225,
+                  3.4675831,
+                  2.7318676
+                ]
+              ]
+            },
+            "mb": {
+              "state": "forward",
+              "scores_dB": [
+                5.9965015,
+                4.8552871,
+                7.7332327
+              ],
+              "swap": [
+                -5.9965015,
+                -4.8552871,
+                -7.7332327
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.9965015,
+                  4.8552871,
+                  7.7332327
+                ],
+                [
+                  5.9965015,
+                  4.8552871,
+                  7.7332327
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            13.963592111490307,
+            3.195774074655791,
+            -18.545950041235564,
+            -8.487113288766219,
+            5.105727505611545,
+            -8.29275046465253,
+            15.730021577275751,
+            -2.66930147437908
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                10.8192608,
+                10.9889171,
+                11.3281649
+              ],
+              "swap": [
+                -10.8192608,
+                -10.9889171,
+                -11.3281649
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  10.8192608,
+                  10.9889171,
+                  11.3281649
+                ],
+                [
+                  10.8192608,
+                  10.9889171,
+                  11.3281649
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                3.9732728,
+                2.6814665,
+                1.8471016
+              ],
+              "swap": [
+                -3.9732728,
+                -2.6814665,
+                -1.8471016
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  3.9732728,
+                  2.6814665,
+                  1.8471016
+                ],
+                [
+                  3.9732728,
+                  2.6814665,
+                  1.8471016
+                ]
+              ]
+            },
+            "mb": {
+              "state": "mixed",
+              "scores_dB": [
+                -4.0545431,
+                -4.0596482,
+                -1.4738573
+              ],
+              "swap": [
+                4.0545431,
+                4.0596482,
+                1.4738573
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -4.0545431,
+                  -4.0596482,
+                  -1.4738573
+                ],
+                [
+                  -4.0545431,
+                  -4.0596482,
+                  -1.4738573
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pl:u": {
+        "training": [
+          "es:a",
+          "es:i",
+          "en:a",
+          "en:i"
+        ],
+        "base": {
+          "axis": [
+            22.16769637345932,
+            13.966234530856502,
+            -16.021506407124903,
+            -18.677862925971205,
+            5.766697734269615,
+            -4.413915200755067,
+            3.6004889138072333,
+            -6.387833018541464
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                13.2452265,
+                13.2365045,
+                13.3807382
+              ],
+              "swap": [
+                -13.2452265,
+                -13.2365045,
+                -13.3807382
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  13.2452265,
+                  13.2365045,
+                  13.3807382
+                ],
+                [
+                  13.2452265,
+                  13.2365045,
+                  13.3807382
+                ]
+              ]
+            },
+            "nd": {
+              "state": "forward",
+              "scores_dB": [
+                6.4223843,
+                5.493337,
+                4.251314
+              ],
+              "swap": [
+                -6.4223843,
+                -5.493337,
+                -4.251314
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  6.4223843,
+                  5.493337,
+                  4.251314
+                ],
+                [
+                  6.4223843,
+                  5.493337,
+                  4.251314
+                ]
+              ]
+            },
+            "mb": {
+              "state": "mixed",
+              "scores_dB": [
+                4.4331557,
+                2.7936996,
+                1.0953055
+              ],
+              "swap": [
+                -4.4331557,
+                -2.7936996,
+                -1.0953055
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  4.4331557,
+                  2.7936996,
+                  1.0953055
+                ],
+                [
+                  4.4331557,
+                  2.7936996,
+                  1.0953055
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            14.940799619785032,
+            2.1747569974091765,
+            -20.52644320224842,
+            -9.035675511286408,
+            5.643371853797337,
+            -7.6323984509171225,
+            16.80251945016127,
+            -2.366930756700842
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                10.1359785,
+                10.4396594,
+                11.2979559
+              ],
+              "swap": [
+                -10.1359785,
+                -10.4396594,
+                -11.2979559
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  10.1359785,
+                  10.4396594,
+                  11.2979559
+                ],
+                [
+                  10.1359785,
+                  10.4396594,
+                  11.2979559
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                4.5988648,
+                4.1358969,
+                2.7970827
+              ],
+              "swap": [
+                -4.5988648,
+                -4.1358969,
+                -2.7970827
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  4.5988648,
+                  4.1358969,
+                  2.7970827
+                ],
+                [
+                  4.5988648,
+                  4.1358969,
+                  2.7970827
+                ]
+              ]
+            },
+            "mb": {
+              "state": "reverse",
+              "scores_dB": [
+                -4.9351382,
+                -4.9014586,
+                -5.5037536
+              ],
+              "swap": [
+                4.9351382,
+                4.9014586,
+                5.5037536
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -4.9351382,
+                  -4.9014586,
+                  -5.5037536
+                ],
+                [
+                  -4.9351382,
+                  -4.9014586,
+                  -5.5037536
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "en:a": {
+        "training": [
+          "es:i",
+          "es:u",
+          "pl:i",
+          "pl:u"
+        ],
+        "base": {
+          "axis": [
+            21.85990112915049,
+            13.860484166492604,
+            -13.948514344875166,
+            -18.07697628117126,
+            5.160355397990381,
+            -4.928436000620419,
+            2.9334617109297536,
+            -6.860275777896391
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                13.1228771,
+                13.470371,
+                13.5751354
+              ],
+              "swap": [
+                -13.1228771,
+                -13.470371,
+                -13.5751354
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  13.1228771,
+                  13.470371,
+                  13.5751354
+                ],
+                [
+                  13.1228771,
+                  13.470371,
+                  13.5751354
+                ]
+              ]
+            },
+            "nd": {
+              "state": "forward",
+              "scores_dB": [
+                5.0844229,
+                3.3724108,
+                3.1976111
+              ],
+              "swap": [
+                -5.0844229,
+                -3.3724108,
+                -3.1976111
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.0844229,
+                  3.3724108,
+                  3.1976111
+                ],
+                [
+                  5.0844229,
+                  3.3724108,
+                  3.1976111
+                ]
+              ]
+            },
+            "mb": {
+              "state": "forward",
+              "scores_dB": [
+                5.0037259,
+                4.0413001,
+                3.6133974
+              ],
+              "swap": [
+                -5.0037259,
+                -4.0413001,
+                -3.6133974
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.0037259,
+                  4.0413001,
+                  3.6133974
+                ],
+                [
+                  5.0037259,
+                  4.0413001,
+                  3.6133974
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            14.23255949867885,
+            1.7633060669069804,
+            -17.62501003343268,
+            -9.304803151218909,
+            5.288506513154028,
+            -6.737878069041209,
+            15.562292768872624,
+            -3.1789735939196886
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                10.0948057,
+                10.9306029,
+                11.6074096
+              ],
+              "swap": [
+                -10.0948057,
+                -10.9306029,
+                -11.6074096
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  10.0948057,
+                  10.9306029,
+                  11.6074096
+                ],
+                [
+                  10.0948057,
+                  10.9306029,
+                  11.6074096
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                1.4457678,
+                0.9420171,
+                0.7708994
+              ],
+              "swap": [
+                -1.4457678,
+                -0.9420171,
+                -0.7708994
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  1.4457678,
+                  0.9420171,
+                  0.7708994
+                ],
+                [
+                  1.4457678,
+                  0.9420171,
+                  0.7708994
+                ]
+              ]
+            },
+            "mb": {
+              "state": "reverse",
+              "scores_dB": [
+                -3.81571,
+                -4.0279117,
+                -4.4730747
+              ],
+              "swap": [
+                3.81571,
+                4.0279117,
+                4.4730747
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -3.81571,
+                  -4.0279117,
+                  -4.4730747
+                ],
+                [
+                  -3.81571,
+                  -4.0279117,
+                  -4.4730747
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "en:i": {
+        "training": [
+          "es:a",
+          "es:u",
+          "pl:a",
+          "pl:u"
+        ],
+        "base": {
+          "axis": [
+            21.820358898561114,
+            13.990566473368897,
+            -15.14398577601016,
+            -17.601910578427628,
+            5.20025862828895,
+            -4.612633943034954,
+            3.1496031154926385,
+            -6.802256818238865
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                14.3716349,
+                14.6914977,
+                13.8218701
+              ],
+              "swap": [
+                -14.3716349,
+                -14.6914977,
+                -13.8218701
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  14.3716349,
+                  14.6914977,
+                  13.8218701
+                ],
+                [
+                  14.3716349,
+                  14.6914977,
+                  13.8218701
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                5.4481367,
+                3.7902327,
+                2.9302775
+              ],
+              "swap": [
+                -5.4481367,
+                -3.7902327,
+                -2.9302775
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.4481367,
+                  3.7902327,
+                  2.9302775
+                ],
+                [
+                  5.4481367,
+                  3.7902327,
+                  2.9302775
+                ]
+              ]
+            },
+            "mb": {
+              "state": "forward",
+              "scores_dB": [
+                5.5961918,
+                4.2807537,
+                3.5012343
+              ],
+              "swap": [
+                -5.5961918,
+                -4.2807537,
+                -3.5012343
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.5961918,
+                  4.2807537,
+                  3.5012343
+                ],
+                [
+                  5.5961918,
+                  4.2807537,
+                  3.5012343
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            13.739989756657492,
+            4.553012597045152,
+            -18.84800974187928,
+            -9.097479784072544,
+            4.6266921443237825,
+            -6.807197147115039,
+            15.290835353256249,
+            -3.4578431782158128
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                12.1235311,
+                12.7657854,
+                12.1270665
+              ],
+              "swap": [
+                -12.1235311,
+                -12.7657854,
+                -12.1270665
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  12.1235311,
+                  12.7657854,
+                  12.1270665
+                ],
+                [
+                  12.1235311,
+                  12.7657854,
+                  12.1270665
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                2.9215671,
+                2.3534233,
+                1.7034248
+              ],
+              "swap": [
+                -2.9215671,
+                -2.3534233,
+                -1.7034248
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  2.9215671,
+                  2.3534233,
+                  1.7034248
+                ],
+                [
+                  2.9215671,
+                  2.3534233,
+                  1.7034248
+                ]
+              ]
+            },
+            "mb": {
+              "state": "reverse",
+              "scores_dB": [
+                -3.5437365,
+                -3.9095636,
+                -4.7966381
+              ],
+              "swap": [
+                3.5437365,
+                3.9095636,
+                4.7966381
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -3.5437365,
+                  -3.9095636,
+                  -4.7966381
+                ],
+                [
+                  -3.5437365,
+                  -3.9095636,
+                  -4.7966381
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "en:u": {
+        "training": [
+          "es:a",
+          "es:i",
+          "pl:a",
+          "pl:i"
+        ],
+        "base": {
+          "axis": [
+            22.371155423580916,
+            14.105651946372625,
+            -15.97683342356955,
+            -18.54732183804638,
+            5.731912913585965,
+            -4.445393771872473,
+            3.4149434467919573,
+            -6.6541146968430365
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                12.9256286,
+                12.8175409,
+                13.3666846
+              ],
+              "swap": [
+                -12.9256286,
+                -12.8175409,
+                -13.3666846
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  12.9256286,
+                  12.8175409,
+                  13.3666846
+                ],
+                [
+                  12.9256286,
+                  12.8175409,
+                  13.3666846
+                ]
+              ]
+            },
+            "nd": {
+              "state": "forward",
+              "scores_dB": [
+                5.8824908,
+                3.6017987,
+                3.4241908
+              ],
+              "swap": [
+                -5.8824908,
+                -3.6017987,
+                -3.4241908
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  5.8824908,
+                  3.6017987,
+                  3.4241908
+                ],
+                [
+                  5.8824908,
+                  3.6017987,
+                  3.4241908
+                ]
+              ]
+            },
+            "mb": {
+              "state": "mixed",
+              "scores_dB": [
+                4.7446322,
+                3.2672414,
+                2.7527691
+              ],
+              "swap": [
+                -4.7446322,
+                -3.2672414,
+                -2.7527691
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  4.7446322,
+                  3.2672414,
+                  2.7527691
+                ],
+                [
+                  4.7446322,
+                  3.2672414,
+                  2.7527691
+                ]
+              ]
+            }
+          }
+        },
+        "residual": {
+          "axis": [
+            14.570826631592329,
+            2.988554036792643,
+            -19.573500001845826,
+            -10.569463062407738,
+            5.996399203905318,
+            -6.295447308020772,
+            15.873201411005965,
+            -2.9905709110218894
+          ],
+          "tests": {
+            "ng": {
+              "state": "forward",
+              "scores_dB": [
+                10.1630902,
+                10.2164553,
+                11.4550553
+              ],
+              "swap": [
+                -10.1630902,
+                -10.2164553,
+                -11.4550553
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  10.1630902,
+                  10.2164553,
+                  11.4550553
+                ],
+                [
+                  10.1630902,
+                  10.2164553,
+                  11.4550553
+                ]
+              ]
+            },
+            "nd": {
+              "state": "mixed",
+              "scores_dB": [
+                2.2958801,
+                0.8271227,
+                1.4117346
+              ],
+              "swap": [
+                -2.2958801,
+                -0.8271227,
+                -1.4117346
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  2.2958801,
+                  0.8271227,
+                  1.4117346
+                ],
+                [
+                  2.2958801,
+                  0.8271227,
+                  1.4117346
+                ]
+              ]
+            },
+            "mb": {
+              "state": "reverse",
+              "scores_dB": [
+                -3.4691961,
+                -3.6883219,
+                -4.2144708
+              ],
+              "swap": [
+                3.4691961,
+                3.6883219,
+                4.2144708
+              ],
+              "copies": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "attenuation": [
+                [
+                  -3.4691961,
+                  -3.6883219,
+                  -4.2144708
+                ],
+                [
+                  -3.4691961,
+                  -3.6883219,
+                  -4.2144708
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "totals": {
+      "base": {
+        "ng": {
+          "forward": 9
+        },
+        "nd": {
+          "forward": 7,
+          "mixed": 2
+        },
+        "mb": {
+          "mixed": 5,
+          "forward": 4
+        }
+      },
+      "residual": {
+        "ng": {
+          "forward": 9
+        },
+        "nd": {
+          "mixed": 9
+        },
+        "mb": {
+          "reverse": 6,
+          "mixed": 3
+        }
+      }
+    },
+    "specific": true
+  }
+}
