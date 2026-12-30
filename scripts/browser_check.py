@@ -126,7 +126,7 @@ def check_audio(page, profile):
             document.querySelector('#status').textContent.includes('播放完毕')""", arg=count)
     page.locator("#reset").click()
     page.locator("#filter").select_option("playable")
-    require(page.evaluate("pool.length") == 6023, "Playable count mismatch")
+    require(page.evaluate("pool.length") == 6026, "Playable count mismatch")
     page.locator("#query").fill("U+17002")
     expect_result(page, chr(0x17002))
     page.locator("#listenBoth").click()
@@ -145,7 +145,7 @@ def check_audio(page, profile):
             page.locator("#cols button").count()==0, "Check the vajra source and abstention")
     page.locator("#recentBtn").click()
     expect_result(page, chr(0x173CC))
-    require(page.evaluate("pool.length") == 17, "Recovery filter mismatch")
+    require(page.evaluate("pool.length") == 20, "Recovery filter mismatch")
     page.locator('[data-clip="3"]').click()
     page.wait_for_function("audioEnds.length===13 && player.ended")
     page.locator("#query").fill("U+18D1F")
@@ -235,6 +235,39 @@ def check_audio(page, profile):
     expect_result(page, chr(0x17315))
     require("上声" in page.locator("#cols").inner_text(),"Missing tone class")
     page.locator("#reset").click()
+    page.locator("#sixBtn").click()
+    expect_result(page, chr(0x173cd))
+    require(page.evaluate("pool.length")==19 and page.locator("#sixCard").is_visible(),"Source review")
+    page.locator("#sixPlay .primary").click()
+    page.wait_for_function("audioEnds.length===42 && player.ended")
+    for offset,code in enumerate(("U+17B3D","U+18166"),43):
+        page.locator("#sixSwitch button").filter(has_text=chr(int(code[2:],16))).click()
+        expect_result(page,chr(int(code[2:],16)))
+        page.locator('[data-clip="3"]').click()
+        page.wait_for_function("n=>audioEnds.length===n && player.ended",arg=offset)
+    if profile in ("iphone","chrome"):
+        page.screenshot(path=ROOT / f"output/playwright/{profile}-six.png", full_page=True)
+    page.locator("#clauseBtn").click()
+    require(page.evaluate("pool.length")==54,"Clauson filter")
+    page.locator("#query").fill("#5276")
+    expect_result(page, chr(0x17252))
+    require("1935" in page.locator("#notes").inner_text() and page.locator("#sixCard").is_hidden() and
+            page.locator("#cols button").count()==0, "Spurious reading from error")
+    page.locator("#onsetBtn").click()
+    page.locator("#onsetSet").select_option("pl:u")
+    page.locator("#onsetPlay .primary").click()
+    page.wait_for_function("audioEnds.length===46 && player.ended")
+    require(page.evaluate("audioEnds.slice(-2).every(v=>Math.abs(v-160)<=1)"), "Wrong window durations")
+    if profile in ("iphone","chrome"):
+        page.screenshot(path=ROOT / f"output/playwright/{profile}-onset6.png",full_page=True)
+    page.locator("#onsetMode").select_option("sounds")
+    page.locator("#onsetPlay button").nth(1).click()
+    page.wait_for_function("audioEnds.length===48 && player.ended")
+    require(page.evaluate("audioEnds.slice(-2).every(v=>v>=280)"),"Expected full syllables")
+    page.locator("#crossPlay button").nth(1).click()
+    page.wait_for_function("audioEnds.length===50 && player.ended")
+    page.locator("#reset").click()
+    require(page.locator("#onset6").is_hidden(),"Onset panel stale")
     page.locator("#poemBtn").click()
     page.locator("#poemDialog").wait_for()
     require(page.locator("#lines button").count() == 34, "Incomplete recitation")
@@ -287,9 +320,11 @@ def run(pw, profile, url, text, search_codes):
                                "U+173CC × 1", "U+18D1F × 1", "ku A/D", "ŋ/g × 4",
                                "6077 × 2", "U+187F0 expansion × 3", "U+18D0F witness × 1",
                                "tense ABX × 3", "ŋ/g window ABX × 3", "U+18403 × 3",
-                               "U+17D36 × 1","U+170D0 waist only × 1"],
+                               "U+17D36 × 1","U+170D0 waist only × 1",
+                               "U+173CD × 5","U+17B3D × 1","U+18166 × 1",
+                               "pl:u aligned ŋ/g × 2","pl:u full n/d × 2","it:e counterexample ŋ/d × 2"],
             "unknown_grade_checked":"U+171E5", "abx_abstention":True,
-            "silent_checked": ["U+18D20", "U+187F0"], "playable_filter": 6023, "recovered_filter":17,
+            "silent_checked": ["U+18D20", "U+187F0"], "playable_filter": 6026, "recovered_filter":20, "reviewed_filter":19, "clauson_filter":54,
             "mp3_duration_s": seconds, "verse_tokens": 34, "audio_prefetch": False,
         }
     finally:

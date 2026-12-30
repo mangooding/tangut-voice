@@ -32,7 +32,7 @@ elements.query.value='U+17365';elements.query.oninput();assert.ok(elements.ms.in
 elements.query.value='no-match';elements.query.oninput();assert.equal(elements.body.hidden,true);
 elements.reset.onclick();
 const candidates=JSON.parse(fs.readFileSync(__dirname+'/../data/candidate.json','utf8'));
-assert.equal(run('sounds.length'),1618);
+assert.equal(run('sounds.length'),1742);
 elements.filter.value='all';elements.filter.onchange();
 for(const mode of ['flat','normal','candidate']){
  elements[mode].onclick({target:{id:mode}});
@@ -68,7 +68,7 @@ elements.reset.onclick();elements.query.value='𘚢';elements.query.oninput();
 assert.ok(elements.rime.innerHTML.includes('反切注'));
 assert.equal(run('poem.lines.flatMap(l=>l.tokens).length'),34);
 assert.equal(run('poem.url'),'data:audio/mpeg;base64,'+fs.readFileSync(__dirname+'/../recordings/将进酒-西夏语男声试诵.mp3').toString('base64'));
-for(const [key,count] of Object.entries({playable:6023,silent:154,other:22,different:4788,recent:17,study:13,witness:13,unknown:93,tail:2,locus:8})){
+for(const [key,count] of Object.entries({playable:6026,silent:151,other:25,different:4788,recent:20,six:19,clauson:54,study:13,witness:13,unknown:93,tail:2,locus:8})){
  elements.reset.onclick();elements.filter.value=key;elements.filter.onchange();
  assert.equal(run('pool.length'),count,key);
 }
@@ -84,6 +84,8 @@ const recovery=JSON.parse(fs.readFileSync(__dirname+'/../reports/recovery.json',
 for(const code of recovery.new)catalog.other[code]=recovery.records[code].reading;
 const fifth=JSON.parse(fs.readFileSync(__dirname+'/../reports/fifth.json','utf8'));
 for(const [code,record] of Object.entries(fifth.new))catalog.other[code]=record.reading;
+const six=JSON.parse(fs.readFileSync(__dirname+'/../reports/six.json','utf8'));
+for(const [code,record] of Object.entries(six.new))catalog.other[code]=record.reading;
 assert.deepEqual(JSON.parse(run('JSON.stringify(bank.other)')),catalog.other);
 for(const code of recovery.new){
  elements.query.value=code;elements.query.oninput();
@@ -93,7 +95,7 @@ for(const code of recovery.new){
  queue=[];run('play([3])');
  assert.ok(queue[0]==='data:audio/wav;base64,'+fs.readFileSync(__dirname+'/../'+row.file).toString('base64'),code);
 }
-for(const code of fifth.silent){
+for(const code of six.silent){
  elements.query.value=code;elements.query.oninput();
  assert.equal(elements.cols.querySelectorAll().length,0,code);
  assert.equal(elements.lab.hidden,true);
@@ -119,6 +121,45 @@ for(const [code,buttons] of Object.entries({'U+17002':2,'U+17070':1,'U+17000':2,
  }
 }
 const dig=s=>require('node:crypto').createHash('sha256').update(Buffer.from(s.split(',')[1],'base64')).digest('hex');
+for(const [code,rec] of Object.entries(six.new)){
+ elements.reset.onclick();elements.query.value=code;elements.query.oninput();
+ assert.equal(elements.cols.querySelectorAll().length,1);
+ assert.equal(elements.sixCard.hidden,false);
+ queue=[];run('play([3])');assert.equal(dig(queue[0]),rec.sha256);
+ assert.ok(elements.notes.innerHTML.includes(rec.source));
+}
+elements.sixBtn.onclick();assert.equal(run('current.code'),'U+173CD');
+assert.equal(elements.sixSwitch.children.length,3);
+for(const code of Object.keys(six.study)){
+ elements.query.value=code;elements.query.oninput();
+ assert.equal(elements.sixCard.hidden,!six.new[code]);
+ if(code==='U+17B3D')assert.ok(elements.notes.innerHTML.includes('ri̯ẹ'));
+}
+elements.clauseBtn.onclick();
+elements.query.value='#5276';elements.query.oninput();
+assert.equal(run('current.code'),'U+17252');
+assert.equal(elements.cols.querySelectorAll().length,0);
+assert.match(elements.lookup6.innerHTML,/5276/);
+elements.onsetBtn.onclick();assert.equal(elements.onset6.hidden,false);
+const onsetSamples=JSON.parse(fs.readFileSync(__dirname+'/../reports/six-audio.json','utf8')).onsets.samples;
+const onsetWindows=JSON.parse(fs.readFileSync(__dirname+'/../reports/windows6.json','utf8')).rows;
+for(const [key,group] of Object.entries(onsetSamples)){
+ elements.onsetSet.value=key;elements.onsetSet.onchange();
+ for(const mode of ['sounds','window']){
+  elements.onsetMode.value=mode;elements.onsetMode.onchange();
+  for(const [i,name] of ['ng','nd','mb'].entries()){
+   queue=[];elements.onsetPlay.children[i].onclick();run('player.onended()');run('player.onended()');
+   assert.deepEqual(queue.map(dig),group[name].map((row,j)=>mode==='sounds'?row.sha256:onsetWindows[key+':'+name+':'+j].sha256));
+  }
+ }
+}
+const counter=JSON.parse(fs.readFileSync(__dirname+'/../reports/transfer6.json','utf8')).sets['it:e'].items;
+for(const [i,key] of ['Ng','Nd','Nb','ng'].entries()){
+ queue=[];elements.crossPlay.children[i].onclick();run('player.onended()');run('player.onended()');
+ assert.deepEqual(queue.map(dig),[...key].map(c=>counter[c].sha256));
+}
+elements.reset.onclick();
+assert.equal(elements.onset6.hidden,true);
 const fourth=JSON.parse(fs.readFileSync(__dirname+'/../reports/fourth.json','utf8'));
 const breath=JSON.parse(fs.readFileSync(__dirname+'/../reports/breathy.json','utf8'));
 elements.tailBtn.onclick();
@@ -218,4 +259,4 @@ for(let n=0;n<22;n++){
  elements.testNext.onclick();
 }
 elements.closeTest.onclick();assert.equal(run('deck.length'),0);
-console.log('OK: 6,023 playable heads, 154 withheld, 1,618 WAVs, 13 source panels, 93 unknown grades, 44 ABX trials');
+console.log('OK: 6,026 playable heads, 151 withheld, 1,742 WAVs, 13 source panels, 93 unknown grades, 44 ABX trials');

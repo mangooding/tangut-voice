@@ -9,9 +9,11 @@ import wave
 if __package__:
     from .fourth import attach, ungraded
     from .fifth import apply as apply_fifth
+    from .six import apply as apply_six
 else:
     from fourth import attach, ungraded
     from fifth import apply as apply_fifth
+    from six import apply as apply_six
 
 ROOT = Path(__file__).resolve().parents[1]
 SYSTEMS = ['Li', 'Gong', 'Miyake']
@@ -83,7 +85,7 @@ def add_experiments(audio, listening, sounds):
     lab['ng'] = dict(codes=['U+175DA'],sounds=[verified(r) for group in
         (nasal['calibration']['es']['a'], nasal['target']) for r in group['items']])
     previous = attach(listening, verified, nasal, tense)
-    return apply_fifth(listening, verified, previous)
+    return apply_six(listening, verified, apply_fifth(listening, verified, previous))
 
 
 def render(audio, site=None, destination=None):

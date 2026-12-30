@@ -1,0 +1,1959 @@
+{
+  "sources": {
+    "1842": [
+      "https://www.babelstone.co.uk/Tangut/Or_12380_1842.html",
+      "d1e851bf60015dfd1cb52944f55660f6e2db8562c2137f12863c9a33b5d7bf8c"
+    ],
+    "3909": [
+      "https://www.babelstone.co.uk/Tangut/Or_12380_3909.html",
+      "427dbe806f5b1bf6645bb77e4e1162aeed4d699818440833c43d916685652ca6"
+    ],
+    "3911": [
+      "https://www.babelstone.co.uk/Tangut/Or_12380_3911.html",
+      "a19e7ddc3800b19bc4723a18eccd040d074d8e346404194ba48915cd1a64b1a8"
+    ],
+    "early10": [
+      "https://raw.githubusercontent.com/mangooding/tangut-atlas/3c71b5020a42d712e45be0f770949ae13aecdc03/data/early10.tsv",
+      "80ac1b4ad1b4f180af65a075f3e17aacfb3dd948ead2a66ff56155ac7f1d93a9"
+    ],
+    "rhyme": [
+      "https://raw.githubusercontent.com/nkay0/Tangut-rhyme-dictionaries-data/5feb1ef399041c2749a5c007f4850c6bd53a0c65/tangut%20rhyme%20dictionaries%20data.csv",
+      "25f47f08ea77948503472c03b0155ca1b7e5d7c54f3da011d93cfc5a64107f95"
+    ],
+    "ty.js": [
+      "https://www.babelstone.co.uk/Tangut/TongyinLookup.js",
+      "91c8b9b2b55ee801ac201975fdff0d626dbe0de9624d6b88dc083ab87dd631b0"
+    ],
+    "wh.js": [
+      "https://www.babelstone.co.uk/Tangut/WenhaiLookup.js",
+      "678aebcca824de478ff624f6b71c957ac4d2bedeb92e12b7348a87239eacfae0"
+    ]
+  },
+  "extract_sha256": "91a86eddbd2158baa32a5f1f54ecc38744a6f2701e1d64fa1682d05402ee04df",
+  "revisions": {
+    "li_fanwen": 79050796,
+    "miyake": 79050797,
+    "kychanov": 79050795,
+    "sofronov": 79050799,
+    "nishida": 79050798
+  },
+  "totals": {
+    "寻找新来源": {
+      "count": 72,
+      "forms": 0,
+      "lookup": 0,
+      "rhyme_matches": 4,
+      "code_conflicts": 2,
+      "complete_fan": 0,
+      "manuscript": 0,
+      "palm": 0,
+      "located": 0
+    },
+    "校订残缺原栏": {
+      "count": 63,
+      "forms": 0,
+      "lookup": 62,
+      "rhyme_matches": 63,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": 0,
+      "palm": 0,
+      "located": 39
+    },
+    "核其他体系转写": {
+      "count": 19,
+      "forms": 19,
+      "lookup": 3,
+      "rhyme_matches": 4,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": 0,
+      "palm": 0,
+      "located": 3
+    }
+  },
+  "heads": {
+    "U+17252": {
+      "forms": {
+        "nishida": "ši?"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+173CD": {
+      "forms": {
+        "nishida": "tshị"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+173E7": {
+      "forms": {
+        "sofronov": "ꞏụ"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17917": {
+      "forms": {
+        "sofronov": "z̀wẹi2"
+      },
+      "lookup": [],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17A1F": {
+      "forms": {
+        "kychanov": "ndźa?"
+      },
+      "lookup": [
+        [
+          2494,
+          "40A37a",
+          "40B17a",
+          "M08.172"
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17A7A": {
+      "forms": {
+        "nishida": "ʁʷɪɦ"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17AD8": {
+      "forms": {
+        "sofronov": "ngɪ̭ə̣"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17ADD": {
+      "forms": {
+        "sofronov": "ldwê"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17B3D": {
+      "forms": {
+        "kychanov": "ri̯ẹ",
+        "nishida": "rǐẽ"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17B70": {
+      "forms": {
+        "sofronov": "z̀wi̭ə̣"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17DF0": {
+      "forms": {
+        "kychanov": "ndu?2"
+      },
+      "lookup": [
+        [
+          613,
+          "19B22a",
+          "20A34a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17FB0": {
+      "forms": {
+        "nishida": "lo(?)"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18031": {
+      "forms": {
+        "sofronov": "z̀i̭ẹi"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18166": {
+      "forms": {
+        "sofronov": "nɪ̭e"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18382": {
+      "forms": {
+        "nishida": "ᴛu"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18443": {
+      "forms": {
+        "sofronov": "lhi̭ọn"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18477": {
+      "forms": {
+        "kychanov": "?i̯ạ2"
+      },
+      "lookup": [
+        [
+          814,
+          "34A74a",
+          "34B71a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+184A0": {
+      "forms": {
+        "kychanov": "źi̯uo1",
+        "nishida": "ʟǐʷo1",
+        "sofronov": "z̀i̭uo1"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18769": {
+      "forms": {
+        "nishida": "ⁿdžʷɪɦ"
+      },
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17026": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17034": {
+      "forms": {},
+      "lookup": [
+        [
+          2955,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+170D0": {
+      "forms": {},
+      "lookup": [
+        [
+          1885,
+          "",
+          "38A65a",
+          "M07.242"
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17100": {
+      "forms": {},
+      "lookup": [
+        [
+          61,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17107": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17185": {
+      "forms": {},
+      "lookup": [
+        [
+          1911,
+          "39A17a",
+          "39A77a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+171E5": {
+      "forms": {},
+      "lookup": [
+        [
+          1159,
+          "45A66a",
+          "45B62a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1720E": {
+      "forms": {},
+      "lookup": [
+        [
+          1187,
+          "12B35a",
+          "20B14a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17216": {
+      "forms": {},
+      "lookup": [
+        [
+          1555,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+172B2": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+172E7": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+172F4": {
+      "forms": {},
+      "lookup": [
+        [
+          3548,
+          "34B51a",
+          "35A46a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17313": {
+      "forms": {},
+      "lookup": [
+        [
+          2729,
+          "41A61a",
+          "41B32a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17315": {
+      "forms": {},
+      "lookup": [
+        [
+          3007,
+          "19A24a",
+          "19B41a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17316": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17324": {
+      "forms": {},
+      "lookup": [
+        [
+          3034,
+          "54B37a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1736F": {
+      "forms": {},
+      "lookup": [
+        [
+          4086,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+173AA": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+173D7": {
+      "forms": {},
+      "lookup": [
+        [
+          3104,
+          "41A33a",
+          "41A77a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1748A": {
+      "forms": {},
+      "lookup": [
+        [
+          4673,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+174CC": {
+      "forms": {},
+      "lookup": [
+        [
+          5032,
+          "40A58a",
+          "40B37a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+174EF": {
+      "forms": {},
+      "lookup": [
+        [
+          5027,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17513": {
+      "forms": {},
+      "lookup": [
+        [
+          4961,
+          "54A74a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1751F": {
+      "forms": {},
+      "lookup": [
+        [
+          4701,
+          "20A22a",
+          "21A13a",
+          "M02.111"
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17583": {
+      "forms": {},
+      "lookup": [
+        [
+          627,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+176F3": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+176FD": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1770C": {
+      "forms": {},
+      "lookup": [
+        [
+          4386,
+          "34A35a",
+          "34B35a",
+          "M16.172"
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1771B": {
+      "forms": {},
+      "lookup": [
+        [
+          4285,
+          "54B53a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1773A": {
+      "forms": {},
+      "lookup": [
+        [
+          4221,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17745": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+177B9": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17847": {
+      "forms": {},
+      "lookup": [
+        [
+          4610,
+          "39A18a",
+          "39A78a",
+          "M17.211"
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1784A": {
+      "forms": {},
+      "lookup": [
+        [
+          4540,
+          "18B78a",
+          "19B26a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1784C": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17856": {
+      "forms": {},
+      "lookup": [
+        [
+          4599,
+          "39A21a",
+          "39A76a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17872": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1789C": {
+      "forms": {},
+      "lookup": [
+        [
+          2728,
+          "54B35a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1798D": {
+      "forms": {},
+      "lookup": [
+        [
+          3693,
+          "12B34a",
+          "20B12a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+179A8": {
+      "forms": {},
+      "lookup": [
+        [
+          2119,
+          "20A21a",
+          "21A11a",
+          "M02.110"
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+179C2": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+179C4": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17A00": {
+      "forms": {},
+      "lookup": [
+        [
+          2652,
+          "40A71a",
+          "40B48a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17A43": {
+      "forms": {},
+      "lookup": [
+        [
+          2875,
+          "54B16a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17AC6": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17AEA": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17B59": {
+      "forms": {},
+      "lookup": [
+        [
+          3863,
+          "34B28a",
+          "35A27a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17B9C": {
+      "forms": {},
+      "lookup": [
+        [
+          5431,
+          "55A43a",
+          "35B25a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17C15": {
+      "forms": {},
+      "lookup": [
+        [
+          6020,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17C32": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17C5F": {
+      "forms": {},
+      "lookup": [
+        [
+          1226,
+          "34A47a",
+          "34B45a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17CD7": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17CF0": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17D8C": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17D92": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17DAC": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17DCB": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17DD2": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17DD5": {
+      "forms": {},
+      "lookup": [
+        [
+          4476,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17DFD": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17E27": {
+      "forms": {},
+      "lookup": [
+        [
+          1415,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17E52": {
+      "forms": {},
+      "lookup": [
+        [
+          1562,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17E92": {
+      "forms": {},
+      "lookup": [
+        [
+          2591,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17E9B": {
+      "forms": {},
+      "lookup": [
+        [
+          3244,
+          "08B15a",
+          "09A45a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17EE5": {
+      "forms": {},
+      "lookup": [
+        [
+          6033,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+17FB3": {
+      "forms": {},
+      "lookup": [
+        [
+          2760,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18028": {
+      "forms": {},
+      "lookup": [
+        [
+          3880,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1804B": {
+      "forms": {},
+      "lookup": [
+        [
+          5624,
+          "20A24a",
+          "21A12a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1808A": {
+      "forms": {},
+      "lookup": [
+        [
+          5857,
+          "34B46a",
+          "35A43a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+180B5": {
+      "forms": {},
+      "lookup": [
+        [
+          5740,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18110": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1817D": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18189": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18190": {
+      "forms": {},
+      "lookup": [
+        [
+          994,
+          "55B74a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+181A5": {
+      "forms": {},
+      "lookup": [
+        [
+          768,
+          "55A34a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1823F": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+182A5": {
+      "forms": {},
+      "lookup": [
+        [
+          3915,
+          "41A41a",
+          "41B15a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+182F7": {
+      "forms": {},
+      "lookup": [
+        [
+          5651,
+          "34A48a",
+          "34B46a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1837F": {
+      "forms": {},
+      "lookup": [
+        [
+          5420,
+          "20A23a",
+          "21A14a",
+          "M02.112"
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18385": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+183C5": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18433": {
+      "forms": {},
+      "lookup": [
+        [
+          5302,
+          "54B31a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1845A": {
+      "forms": {},
+      "lookup": [
+        [
+          1016,
+          "19A46a",
+          "19B61a",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+184E7": {
+      "forms": {},
+      "lookup": [
+        [
+          1334,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+184F4": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18506": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1859D": {
+      "forms": {},
+      "lookup": [
+        [
+          4715,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+185A1": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+185BD": {
+      "forms": {},
+      "lookup": [
+        [
+          4816,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+185D1": {
+      "forms": {},
+      "lookup": [
+        [
+          6057,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+185E6": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1869E": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+186A7": {
+      "forms": {},
+      "lookup": [
+        [
+          4654,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+186C4": {
+      "forms": {},
+      "lookup": [
+        [
+          3847,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+186E0": {
+      "forms": {},
+      "lookup": [
+        [
+          5844,
+          "54B38a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+186FC": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1873F": {
+      "forms": {},
+      "lookup": [
+        [
+          1406,
+          "53B64a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18749": {
+      "forms": {},
+      "lookup": [
+        [
+          1860,
+          "53B63a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1875D": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+1876B": {
+      "forms": {},
+      "lookup": [
+        [
+          5219,
+          "55B61a",
+          "",
+          ""
+        ]
+      ],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187ED": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 1,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187EE": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 1,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187EF": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 1,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F0": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F2": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F3": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F4": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F5": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F6": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F7": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F8": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187F9": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187FA": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187FD": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187FE": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+187FF": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D09": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D0A": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D0B": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D0E": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D0F": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D10": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D11": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D12": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D13": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D14": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D15": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D16": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D17": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D18": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D19": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D1A": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D1B": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D1D": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    },
+    "U+18D20": {
+      "forms": {},
+      "lookup": [],
+      "rhyme_matches": 0,
+      "code_conflicts": 0,
+      "complete_fan": 0,
+      "manuscript": [],
+      "palm": []
+    }
+  }
+}

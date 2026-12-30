@@ -2,6 +2,13 @@
 
 [公开站点](https://mangooding.github.io/tangut-voice/) · [独立仓库](https://github.com/mangooding/tangut-voice) · [试听两栏](https://mangooding.github.io/tangut-voice/#U+17002)
 
+## 第六轮 · 记号、介音、校勘和交叉配对
+
+- [本轮核查](../docs/six.md)从原缺音表 154 个字开始，核完 [19 字 22 条转写](../reports/secondary-six.tsv)。新增 𗏍、𗬽、𘅦 三个无调试读，常规单字可听 6,026 / 6,177。[151 字余表](../reports/silent-six.tsv)含其他体系 16 字、残缺 63 字和空项 72 字。对照不计额外字头。
+- [克劳森校勘](../docs/new-source6.md)定位 54 字 57 条，另复核英藏资料、《掌中珠》及韵书的位置。记号证据见[索氏](../docs/sofronov6.md)与[西田](../docs/nishida6.md)。尚未取得两套原字表全部图版。下一步先查 𘎅、𘎌 的义项，勿将同条、异体或误写当独立支持。
+- [起音外推](../reports/transfer6.json)中 ŋ/d 与 ŋ/b 同样被判正，da 的 ə 组有缺测。不能据此确认第二音为 g。保留既有样音。[紧张度](../docs/tense6.md)的 6 个旧对照按同一时刻复核，3 对有反例。真人、真机及额外授权仍见[外部清单](../docs/pending.md)。
+- 发布与验证记录见本节后续回执。过往各轮浏览器原始报告保存在对应版本的 Git 历史。
+
 ## 第五轮 · 原书定位、气尾和起音复验
 
 - [第五轮报告](../docs/fifth.md)。新增西田栏的 𘐃、𗴶，单字可听 6,023 / 6,177。[154 字待核](../reports/silent-fifth.tsv)含 19 个其他体系字、63 个原栏残缺字、72 个五栏均缺字。另有 𗃐“腰”义词位假说，仅供对照。旧版报告按相应提交查阅。

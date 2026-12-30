@@ -90,6 +90,20 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 #tailOther{background:transparent;border:0;color:#17564e;text-decoration:underline;text-underline-offset:4px;padding:0}
 #tailOther:hover{color:#993c29}
 @media(max-width:580px){#tailCard,#locusCard{padding:10px}.shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#sixCard,#onset6{border-top:3px solid #35695d;background:#e7efe8;padding:14px 16px;margin:14px 0}
+#sixCard h3,#onset6 h3{margin:0;padding:0}
+#sixCard .meta,#onset6 .meta{margin:8px 0;line-height:1.65}
+#sixSwitch{border-top:1px solid #bfd4cc;padding-top:10px}
+#sixSwitch button{font-size:17px;flex:1}
+#sixCard .primary:hover,#onset6 .primary:hover{background:#296c61}
+.options6{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.transfer{border-top:1px solid #aec7b8;padding-top:10px;margin-top:10px}
+#onset6 table{width:100%;border-collapse:collapse;text-align:left;font:14px/1.7 system-ui,sans-serif;margin:12px 0;background:#ffffff87}
+#onset6 th,#onset6 td{padding:5px 10px;border-bottom:1px solid #cadbd2}
+#lookup6{border-left:3px solid #b37f43;background:#f5efdf;margin:12px 0;padding:8px 12px}
+#lookup6 p{margin:2px 0}
+.shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:580px){#sixCard,#onset6{padding:10px}#sixSwitch button{padding:4px 2px;font-size:16px}#onset6 .tools button{flex:1 0 40%}#onset6 th,#onset6 td{padding:4px 6px}#sixPlay button{flex:1 0 44%;padding:6px 2px}}
 </style></head>
 <body><main>
 <header><div><small>TANGUT VOICE</small><h1>西夏语音研究</h1></div><span class="tag">6,177 字检索 · @@COVERAGE@@ <button id="poemBtn">《将进酒》试诵</button><a href="https://github.com/mangooding/tangut-voice">源码 ↗</a></span></header>
@@ -113,9 +127,9 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <div class="layout"><aside>
 <div class="filters">
 <input type="search" id="query" aria-label="检索字、释义或码位" placeholder="字形、拟音、码位">
-<select id="filter" aria-label="筛选证据"><option value="lib">全部 6,177 字</option><option value="playable">可试听</option><option value="tail">有声气尾</option><option value="locus">原书查字</option><option value="recent">补充试读</option><option value="witness">版本对读</option><option value="unknown">三宅等别未定</option><option value="study">音段实验</option><option value="different">扩库 · 两种样音</option><option value="other">其他拟音试听</option><option value="silent">暂缺样音</option><option value="all">三栏精听 20 字</option><option value="extra">补排 32 字</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
+<select id="filter" aria-label="筛选证据"><option value="lib">全部 6,177 字</option><option value="playable">可试听</option><option value="six">本轮转写 19 字</option><option value="clauson">克劳森索引</option><option value="tail">有声气尾</option><option value="locus">原书查字</option><option value="recent">补充试读</option><option value="witness">版本对读</option><option value="unknown">三宅等别未定</option><option value="study">音段实验</option><option value="different">扩库 · 两种样音</option><option value="other">其他拟音试听</option><option value="silent">暂缺样音</option><option value="all">三栏精听 20 字</option><option value="extra">补排 32 字</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
 </div>
-<div id="shortcuts" class="shortcuts"><button id="tailBtn">有声气尾</button><button id="locusBtn">原书查字</button><button id="recentBtn">补充试读</button><button id="witnessBtn">版本对读</button><button id="labBtn">音段实验</button><button id="testBtn">辨音自测</button></div>
+<div id="shortcuts" class="shortcuts"><button id="sixBtn">转写核查</button><button id="onsetBtn">起音对照</button><button id="clauseBtn">克劳森索引</button><button id="tailBtn">有声气尾</button><button id="locusBtn">原书查字</button><button id="recentBtn">补充试读</button><button id="witnessBtn">版本对读</button><button id="labBtn">音段实验</button><button id="testBtn">辨音自测</button></div>
 <div class="row meta"><span id="count"></span><button id="reset">重置</button></div>
 <div id="menu"></div><div id="pages" hidden><button id="back">上页</button><span id="page" class="meta"></span><button id="more">下页</button></div><p class="side meta" id="tip"></p>
 </aside>
@@ -127,6 +141,22 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <div id="cols" class="cols"></div>
 <section id="contextCard" hidden><h3 id="contextTitle"></h3><div id="contextText"></div><div class="tools" id="contextActions"></div><p id="contextNote" class="meta"></p></section>
 <div id="status" role="status" class="meta"></div>
+<section id="sixCard" hidden><div class="row"><h3 id="sixTitle"></h3><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/six.md">依据与反例</a></div>
+<p id="sixIntro" class="meta"></p><div id="sixPlay" class="tools"></div><p class="meta" id="sixScore"></p>
+<div id="sixSwitch" class="lab-links" aria-label="切换本轮试读字"></div></section>
+<div id="lookup6" class="meta" hidden></div>
+<section id="onset6" hidden>
+<div class="row"><h3>起音对照 · ŋ / g</h3><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/six.md">实验与限制</a></div>
+<p class="meta">先听同一音库、同一元音里的三对起音。等长档与分析用的 160 ms 片段逐样本相同。</p>
+<div class="options6"><select id="onsetSet" aria-label="音库和元音"><option value="es:a">es 音库 · a</option><option value="es:i">es 音库 · i</option><option value="es:u">es 音库 · u</option><option value="pl:a">pl 音库 · a</option><option value="pl:i">pl 音库 · i</option><option value="pl:u">pl 音库 · u</option><option value="en:a">en 音库 · a</option><option value="en:i">en 音库 · i</option><option value="en:u">en 音库 · u</option></select>
+<select id="onsetMode" aria-label="试听长度"><option value="window">等长起音</option><option value="sounds">完整音节</option></select></div>
+<div class="tools" id="onsetPlay"></div>
+<table><thead><tr><th>音段</th><th>原判别</th><th>扣除共性后</th></tr></thead><tbody id="onsetResult"></tbody></table>
+<p class="meta">正向表示短窗频谱符合 ŋ/g 的差异方向。训练时同时排除当前音库和元音。扣除两类对照的平均差异后，9 对 ŋ/g 全部正向，18 对对照均未判正。仅限这批合成音。</p>
+<div class="transfer"><h3>反例 · 换掉 g 会怎样</h3>
+<p class="meta">把训练外的 it 音库和 e 元音固定，听完整音节。前三对的短窗均判正，末对不稳定。</p>
+<div class="tools" id="crossPlay"></div>
+<p class="meta">新测 9 格中，8 格的 ŋ/g、ŋ/d 和 ŋ/b 都判正，1 格音频未达标。这个方法还不能确定第二个音是 g。</p></div></section>
 <section id="tailCard" hidden><div class="row"><h3>有声气尾 · 对照实验</h3><button id="tailOther"></button></div>
 <p class="meta">三个版本等长，起音相同。对比末段是否保留了周期声。仅为西田方案的合成近似。</p>
 <div class="tools" id="tailPlayers"></div><p class="meta" id="tailScore"></p></section>
@@ -180,7 +210,7 @@ const reasons={missing:'原栏未列',incomplete:'有缺文或疑标',alternativ
 const route=(r,i)=>i===3?bank.other[r.code]?.[2]:bank.routes[r.code]?.[i]?.[0];
 const playable=r=>r.n?!!sounds.length:!!(route(r,0)||route(r,1)||route(r,3));
 const different=r=>route(r,0)&&route(r,1)&&route(r,0)!==route(r,1);
-const catalogFilters={lib:()=>true,playable,different,tail:r=>!!bank.tail?.[r.code],locus:r=>!!bank.loci?.[r.code],other:r=>!!route(r,3),silent:r=>!playable(r),extra:r=>!!composed[r.code],recent:r=>!!bank.trail[r.code]?.reading,study:r=>labGroup.has(r.code),witness:r=>!!bank.context?.[r.code],unknown:r=>!!bank.ungraded[r.code]};
+const catalogFilters={lib:()=>true,playable,different,six:r=>!!bank.six?.[r.code],clauson:r=>!!bank.clauson?.[r.code],tail:r=>!!bank.tail?.[r.code],locus:r=>!!bank.loci?.[r.code],other:r=>!!route(r,3),silent:r=>!playable(r),extra:r=>!!composed[r.code],recent:r=>!!bank.trail[r.code]?.reading,study:r=>labGroup.has(r.code),witness:r=>!!bank.context?.[r.code],unknown:r=>!!bank.ungraded[r.code]};
 let current=library.find(r=>r.code===location.hash.slice(1).toUpperCase())||library[2], pool=library, flat=0, version=0;
 if(current.n){pool=rows;$('filter').value='all'}else $('filter').value='lib';
 function halt(){
@@ -207,7 +237,7 @@ function search(first=false){
  const q=$('query').value.trim().toUpperCase();
  const key=$('filter').value;
  const base=catalogFilters[key]?library.filter(catalogFilters[key]):rows.filter(filters[key]);
- pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:r.pair),bank.other[r.code]?.[1],bank.ungraded[r.code]?.replace('<sub>?</sub>','₍?₎'),bank.context?.[r.code]?.search,bank.loci?.[r.code]?.map(t=>t[1]).join(" "),toneNames[bank.tone4?.[r.code]],...Object.values(bank.pending[r.code]||{})].some(t=>t&&t.toUpperCase().includes(q))):base;
+ pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:r.pair),bank.other[r.code]?.[1],bank.ungraded[r.code]?.replace('<sub>?</sub>','₍?₎'),bank.context?.[r.code]?.search,bank.clauson?.[r.code],bank.lookups?.[r.code],bank.loci?.[r.code]?.map(t=>t[1]).join(" "),toneNames[bank.tone4?.[r.code]],...Object.values(bank.pending[r.code]||{})].some(t=>t&&t.toUpperCase().includes(q))):base;
  show(!first&&pool.includes(current)?current:pool[0]);
 }
 function openGroup(key,code){
@@ -222,9 +252,51 @@ $('labBtn').onclick=()=>openGroup('study','U+1732D');
 function action(label,onClick,style=''){
  const b=document.createElement('button');b.textContent=label;b.onclick=onClick;b.className=style;return b;
 }
+$('sixBtn').onclick=()=>openGroup('six','U+173CD');
+$('onsetBtn').onclick=()=>openGroup('study','U+175DA');
+$('clauseBtn').onclick=()=>openGroup('clauson','U+17252');
+function drawOnset(){
+ halt();
+ const key=$('onsetSet').value||'es:a', mode=$('onsetMode').value||'window';
+ const label={forward:'正向',reverse:'反向',mixed:'不稳定',abstain:'缺测'};
+ const rows=bank.onsets[key],v=key.split(':')[1];
+ const controls=Object.entries(rows).map(([id,p])=>{
+  const [a,b]=id==='ng'?['ŋ','g']:[...id], name=a+v+' / '+b+v;
+  return action('▶ '+name,()=>play([[p[mode][0],a+v],[p[mode][1],b+v]]),id==='ng'?'primary':'');
+ });
+ $('onsetPlay').replaceChildren(...controls,action('停止',halt));
+ const cross=Object.entries(bank.transfer).map(([k,p])=>{
+  const label=(k[0]==='N'?'ŋ':'n')+'e / '+k[1]+'e';
+  return action('▶ '+label,()=>play(p.sounds.map(id=>[id,label])));
+ });
+ $('crossPlay').replaceChildren(...cross,action('停止',halt));
+ $('onsetResult').innerHTML=Object.entries(rows).map(([id,p])=>'<tr><th scope="row">'+({ng:'ŋ / g',nd:'n / d',mb:'m / b'})[id]+'</th><td>'+label[p.before]+'</td><td>'+label[p.after]+'</td></tr>').join('');
+}
+$('onsetSet').onchange=drawOnset;
+$('onsetMode').onchange=drawOnset;
+function showSix(code){
+ const p=bank.six?.[code],clause=bank.clauson?.[code],loc=bank.lookups?.[code];
+ $('sixCard').hidden=!p?.tracks.length;
+ if(p?.tracks.length){
+  $('sixTitle').textContent=p.title+' · 合成对照';
+  $('sixIntro').textContent=p.reason;
+  const clips=p.tracks.map(([name,id])=>[id,name]);
+  $('sixPlay').replaceChildren(...clips.map(t=>action('▶ '+t[1],()=>play([t]))),
+   action('依次连听',()=>play([...clips]),'primary'),action('停止',halt));
+  $('sixScore').textContent=p.detail;
+  $('sixSwitch').replaceChildren(...Object.entries(bank.six).filter(([,item])=>item.tracks.length).map(([k])=>
+    action(String.fromCodePoint(parseInt(k.slice(2),16))+' '+bank.other[k][1],()=>openGroup('six',k),k===code?'active':'')));
+ }
+ $('lookup6').hidden=!clause&&!loc;
+ $('lookup6').innerHTML=(clause?'<p>克劳森　'+esc(clause)+'　<a href="https://github.com/mangooding/tangut-voice/blob/main/docs/new-source6.md">查索引与校勘</a></p>':'')+
+  (loc?'<p>韵书索引　'+esc(loc)+'　<a href="https://github.com/mangooding/tangut-voice/blob/main/docs/six.md">核查范围</a></p>':'')+
+  '<p>索引只供查字。同条可能对应不同字形。</p>';
+}
 function showLab(r){
  const key=labGroup.get(r.code),p=bank.lab[key],ng=key==='ng';
  $('lab').hidden=!p;
+ $('onset6').hidden=!ng||!bank.onsets;
+ if(ng&&bank.onsets)drawOnset();
  if(!p)return;
  const glyph=c=>String.fromCodePoint(parseInt(c.slice(2),16));
  const labels=ng?['ŋa','ga','ŋjow','gjow']:['基线','只调频谱','只改收尾','两项合用'];
@@ -235,6 +307,10 @@ function showLab(r){
   action(ng?'两对连听':'基线与合用连听',()=>play(ng?[...clips]:[clips[0],clips[3]]),'primary'),action('停止',halt));
  const finding=ng?'高频上升量之差在 a 上为 +12.74 dB，在另一音库的 jow 上为 −9.15 dB。未替换原音。另测 16 对的早段频谱方向均相符，后移窗仅 11 对相符。':'合用时，50 ms 窗的未校正 H1−H2 降低 '+p.db+' dB，有声跨度缩短 '+p.shorter+'%。跨音节存在反例，不能据此确认紧喉或历史音值。';
  $('labResult').innerHTML=finding+' <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/'+(ng?'nasal':'tense')+'.md">实测与反例</a>';
+ if(p.retest){
+  const [shift,old,same]=p.retest;
+  $('labResult').innerHTML+=' 等长片段的起点相差 '+shift+' ms。27 种测量条件中，原片段有 '+old+' 项达标，统一起点后有 '+same+' 项。 <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/tense6.md">逐窗复测</a>';
+ }
  $('labChoices').replaceChildren(...Object.entries(bank.lab).map(([k,v])=>action(k==='ng'?'ŋ / g':k,()=>openGroup('study',v.codes[0]),k===key?'active':'')));
 }
 function showContext(code){
@@ -285,6 +361,7 @@ function show(r){
  showLab(r);
  showContext(r.code);
  showReview(r.code);
+ showSix(r.code);
  if(typeof history!=='undefined' && location.hash!=='#'+r.code)history.replaceState(null,'','#'+r.code);
  const menu=$('menu'), b=menu.querySelector('.active');
  menu.scrollLeft=b.offsetLeft-menu.offsetLeft-(menu.clientWidth-b.offsetWidth)/2;
@@ -307,7 +384,7 @@ function show(r){
    const hint=raw?'等别未定 · 原上标 '+raw[0]+(bank.tone4?' · '+toneNames[bank.tone4[r.code]]:''):i===3?(bank.tail?.[r.code]?'有声气尾模型':'补充拟音'):i===1&&/[1-4]$/.test(s)?'等别 '+s.at(-1):i===0&&/[12]$/.test(s)?'调类 '+s.at(-1):'';
    const missing=reasons[bank.withheld[r.code]?.[i]]||'未附样音';
    return '<article'+(i===3?' class="only"':'')+'><small>'+label+(hint?' · '+hint:'')+'</small><div class="ipa">'+display+'</div>'+
-    (info?'<button data-clip="'+i+'" aria-label="试听'+label+'">▶ 试听</button><small>'+info[2]+' ms　<span class="pitch">'+info[3]+' → '+info[4]+' Hz</span></small><p>'+(bank.tail?.[r.code]?'引擎回显　'+esc(info[1])+'　另加气尾':'引擎转写　'+esc(info[1]))+'</p><p>'+flags.map(f=>losses[f]).join('，')+'</p>':'<p>'+missing+'</p>')+'</article>';
+    (info?'<button data-clip="'+i+'" aria-label="试听'+label+'">▶ 试听</button><small>'+info[2]+' ms　<span class="pitch">'+info[3]+' → '+info[4]+' Hz</span></small><p>'+(r.code==='U+173CD'&&i===3?'引擎回显　'+esc(info[1])+'　另调频谱和时长':bank.tail?.[r.code]?'引擎回显　'+esc(info[1])+'　另加气尾':'引擎转写　'+esc(info[1]))+'</p><p>'+flags.map(f=>losses[f]).join('，')+'</p>':'<p>'+missing+'</p>')+'</article>';
   }).join('');
   $('cols').querySelectorAll('button').forEach(btn=>btn.onclick=()=>play([+btn.dataset.clip]));
   let note=!playable(r)?'本字暂缺可核验的样音。保留原栏，不猜读。':extra?'补充读法与已测音段的引擎转写逐符一致，未验证跨体系音值。':shared?'两栏共用一条录音。合成时省略的区别，不能用这条录音检验。':'请比较音段。统一音高只用于实验，不能据此推定历史声调。';
@@ -317,8 +394,8 @@ function show(r){
   const trail=bank.trail[r.code];
   if(trail){
    const source=trail.source?' · <a href="'+esc(trail.source)+'">查原始出处</a>':'';
-   note=(bank.context?.[r.code]?'<b>单字缺音</b>　上方文献对照不计入单字试听。':'<b>'+(trail.reading?'补充试读':'暂缺样音')+'</b>　'+esc(trail.reason))+(bank.pending[r.code]?'<p>'+Object.entries(bank.pending[r.code]).map(([k,v])=>schemes[k]+'　'+esc(v)).join('　')+'</p>':'')+
-    '<p class="meta">字形索引 '+esc(trail.ref)+source+' · <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/'+(bank.tail?.[r.code]||bank.loci?.[r.code]?'fifth':bank.context?.[r.code]?'fourth':'recovery')+'.md">逐字依据与取舍</a></p>';
+   note=(bank.context?.[r.code]?'<b>单字缺音</b>　上方文献对照不计入单字试听。':'<b>'+(trail.reading?'补充试读':'暂缺样音')+'</b>　'+(bank.six?.[r.code]?.tracks.length?'原录与实验参数见上方合成对照。':esc(trail.reason)))+(bank.pending[r.code]?'<p>'+Object.entries(bank.pending[r.code]).map(([k,v])=>schemes[k]+'　'+esc(v)).join('　')+'</p>':'')+
+    '<p class="meta">字形索引 '+esc(trail.ref)+source+' · <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/'+(bank.six?.[r.code]||bank.clauson?.[r.code]?'six':bank.tail?.[r.code]||bank.loci?.[r.code]?'fifth':bank.context?.[r.code]?'fourth':'recovery')+'.md">逐字依据与取舍</a></p>';
   }
   if(bank.ungraded[r.code]){
    const tone=bank.tone4?.[r.code];

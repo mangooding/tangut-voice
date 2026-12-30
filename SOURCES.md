@@ -40,6 +40,13 @@ Tangut Voice 按码位对齐、筛选和注记，另用 eSpeak NG 及 Praat 合�
 - [West 检字索引及书影定位](docs/loci.md)、[三宅原表与勘误](docs/miyake5.md)只用于校读和必要的个例引证，不发布原书影、作者工作簿或受限整表。三宅 2011 年个例单列，未推及其他义项。[原表核对](reports/miyake5.tsv)保留版本、字位、调类与缺项判定。作者部分旧站以 HTTP 传输，指纹用于核对当次文件，不证明发布者身份。
 - [留出音库复验](docs/onset5.md)使用第四轮等长档及单列对照，不含新录音或听者答案。
 
+## 第六轮新增核对
+
+- [三套转写核查](reports/secondary-six.tsv)和[剩余清单](reports/silent-six.tsv)按[固定修订](docs/secondary-sources.md)分组。英语 Wiktionary 贡献者的[西田](https://en.wiktionary.org/w/index.php?oldid=79050798)、[索氏](https://en.wiktionary.org/w/index.php?oldid=79050799)、[克氏](https://en.wiktionary.org/w/index.php?oldid=79050795)转写保留原串。选录和派生数据及 [audio/six](audio/six) 中的转写合成示例按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供，处理包括控制码转换、音高统一、频谱与时长实验及截窗。
+- [西田记号](docs/nishida6.md)与[索氏旧符号](docs/sofronov6.md)参照三宅的 105 韵表、[索弗罗诺夫 2012](https://www.orientalstudies.ru/rus/images/pdf/b_popova_ed_2012_29_sofronov.pdf#page=4)及 [West 2024](https://www.babelstone.co.uk/Publications/Sofronov_2024_West.pdf)。三宅旧站 HTTP 缓存按固定字节核验，不能证明传输身份。没有转发原表或书影。
+- [West 编克劳森字典](docs/new-source6.md)仅记检索坐标、版本问题和复算方法。[韵书和英藏资料核验](reports/audit6.json)给出原始链接和摘要，限制再分发的材料只作查核。原书索引不能单独确定读音。
+- [紧张复测](docs/tense6.md)复用公开基线。第六轮[音段与负对照](docs/six.md)为同一合成器内的工程实验，不涉及新增真人录音。
+
 ## 字库与字形
 
 - [inventory.tsv](https://raw.githubusercontent.com/mangooding/tangut-atlas/3c71b5020a42d712e45be0f770949ae13aecdc03/data/inventory.tsv) 据万彬上述十九订稿，提取全部行的码位并校对字符，不按拆字状态删行。校验和见 [核验记录](reports/font.json)。[Unicode License v3](assets/UNICODE-LICENSE.txt) 随附。
