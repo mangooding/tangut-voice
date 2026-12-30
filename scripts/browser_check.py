@@ -126,7 +126,7 @@ def check_audio(page, profile):
             document.querySelector('#status').textContent.includes('播放完毕')""", arg=count)
     page.locator("#reset").click()
     page.locator("#filter").select_option("playable")
-    require(page.evaluate("pool.length") == 6021, "Playable count mismatch")
+    require(page.evaluate("pool.length") == 6023, "Playable count mismatch")
     page.locator("#query").fill("U+17002")
     expect_result(page, chr(0x17002))
     page.locator("#listenBoth").click()
@@ -145,7 +145,7 @@ def check_audio(page, profile):
             page.locator("#cols button").count()==0, "Check the vajra source and abstention")
     page.locator("#recentBtn").click()
     expect_result(page, chr(0x173CC))
-    require(page.evaluate("pool.length") == 15, "Recovery filter mismatch")
+    require(page.evaluate("pool.length") == 17, "Recovery filter mismatch")
     page.locator('[data-clip="3"]').click()
     page.wait_for_function("audioEnds.length===13 && player.ended")
     page.locator("#query").fill("U+18D1F")
@@ -182,7 +182,7 @@ def check_audio(page, profile):
     page.locator("#reset").click()
     page.locator("#query").fill("⁴??")
     expect_result(page, chr(0x171E5))
-    require("等别未定" in page.locator("#cols").inner_text(), "False grade")
+    require(all(x in page.locator("#cols").inner_text() for x in ["等别未定","入声"]), "False grade")
     page.locator("#testBtn").click()
     page.locator("#testType").select_option("tense")
     choices=page.locator("#testChoices button")
@@ -207,10 +207,34 @@ def check_audio(page, profile):
     require(page.evaluate("audioEnds.slice(-3).every(v=>v===160)"),"Window duration changed")
     choices.first.click()
     require(page.evaluate("results[0].mode==='window'"),"Window label")
+    require("起音正向" in page.locator("#testAnswer").inner_text(),"No spectrum evidence")
     page.locator("#closeTest").click()
     page.wait_for_function("deck.length===0 && results.length===0")
     page.locator("#reset").click()
     require(page.locator("#lab").is_hidden(), "Stale study")
+    page.locator("#tailBtn").click()
+    expect_result(page, chr(0x18403))
+    page.locator("#tailPlayers .primary").click()
+    page.wait_for_function("audioEnds.length===35 && player.ended")
+    require(page.evaluate("new Set(audioEnds.slice(-3)).size===1"),"Tail length changed")
+    if profile in ("iphone","chrome"):
+        page.screenshot(path=ROOT / f"output/playwright/{profile}-tail.png", full_page=True)
+    page.locator("#tailOther").click()
+    expect_result(page, chr(0x17D36))
+    page.locator('[data-clip="3"]').click()
+    page.wait_for_function("audioEnds.length===36 && player.ended")
+    page.locator("#locusBtn").click()
+    expect_result(page, chr(0x170D0))
+    require(page.locator("#cols button").count()==0 and page.locator("#tailCard").is_hidden(),
+            "Position-only case leaked")
+    page.locator("#contextActions button").first.click()
+    page.wait_for_function("audioEnds.length===37 && player.ended")
+    if profile in ("iphone","chrome"):
+        page.screenshot(path=ROOT / f"output/playwright/{profile}-locus.png", full_page=True)
+    page.locator("#query").fill("19A24")
+    expect_result(page, chr(0x17315))
+    require("上声" in page.locator("#cols").inner_text(),"Missing tone class")
+    page.locator("#reset").click()
     page.locator("#poemBtn").click()
     page.locator("#poemDialog").wait_for()
     require(page.locator("#lines button").count() == 34, "Incomplete recitation")
@@ -262,9 +286,10 @@ def run(pw, profile, url, text, search_codes):
             "playback_order": ["three sample modes × 3", "U+17002 × 2", "U+17070 × 1",
                                "U+173CC × 1", "U+18D1F × 1", "ku A/D", "ŋ/g × 4",
                                "6077 × 2", "U+187F0 expansion × 3", "U+18D0F witness × 1",
-                               "tense ABX × 3", "ŋ/g window ABX × 3"],
+                               "tense ABX × 3", "ŋ/g window ABX × 3", "U+18403 × 3",
+                               "U+17D36 × 1","U+170D0 waist only × 1"],
             "unknown_grade_checked":"U+171E5", "abx_abstention":True,
-            "silent_checked": ["U+18D20", "U+187F0"], "playable_filter": 6021, "recovered_filter":15,
+            "silent_checked": ["U+18D20", "U+187F0"], "playable_filter": 6023, "recovered_filter":17,
             "mp3_duration_s": seconds, "verse_tokens": 34, "audio_prefetch": False,
         }
     finally:

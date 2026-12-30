@@ -8,8 +8,10 @@ from pathlib import Path
 import wave
 if __package__:
     from .fourth import attach, ungraded
+    from .fifth import apply as apply_fifth
 else:
     from fourth import attach, ungraded
+    from fifth import apply as apply_fifth
 
 ROOT = Path(__file__).resolve().parents[1]
 SYSTEMS = ['Li', 'Gong', 'Miyake']
@@ -80,10 +82,11 @@ def add_experiments(audio, listening, sounds):
     nasal = json.loads((ROOT/'reports/nasal.json').read_bytes())
     lab['ng'] = dict(codes=['U+175DA'],sounds=[verified(r) for group in
         (nasal['calibration']['es']['a'], nasal['target']) for r in group['items']])
-    return attach(listening, verified, nasal, tense)
+    previous = attach(listening, verified, nasal, tense)
+    return apply_fifth(listening, verified, previous)
 
 
-def render(audio, site=None):
+def render(audio, site=None, destination=None):
     def asset(raw, mime, ext):
         if site is None:
             return 'data:' + mime + ';base64,' + encode(raw)
@@ -156,13 +159,14 @@ def render(audio, site=None):
             if sha256(raw).hexdigest() != clip[0]:
                 raise ValueError('Damaged library clip: '+clip[0])
             clip[0] = sounds.setdefault(raw, len(sounds))
-        coverage = add_experiments(audio, listening, sounds)
     listening['ungraded'] = ungraded(source['records'])
+    if audio:
+        coverage = add_experiments(audio, listening, sounds)
     page = (ROOT/'scripts/reader.html').read_text('utf-8')
     page = page.replace('@@ABX@@', (ROOT/'scripts/abx.js').read_text('utf-8'))
     def safe(data):
         return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
-    return (page.replace('@@FONT@@', asset((ROOT/'assets/Tangut.woff2').read_bytes(), 'font/woff2', 'woff2'))
+    page = (page.replace('@@FONT@@', asset((ROOT/'assets/Tangut.woff2').read_bytes(), 'font/woff2', 'woff2'))
             .replace('@@OFL@@', (ROOT/'assets/OFL.txt').read_text('utf-8'))
             .replace('@@INVENTORY@@', safe(inventory)).replace('@@COMPOSED@@', safe(composed))
             .replace('@@OPEN@@', safe(list(source['records'].values())))
@@ -171,7 +175,26 @@ def render(audio, site=None):
             .replace('@@COVERAGE@@', f"{coverage:,} 字合成试听" if audio else "无音频版")
             .replace('@@POEM@@', safe(poem))
             .replace('@@DATA@@', safe(rows))
-            .replace('@@AUDIO@@', safe([asset(raw, 'audio/wav', 'wav') for raw in sounds])))
+            )
+    if destination is None:
+        return page.replace('@@AUDIO@@', safe([asset(raw, 'audio/wav', 'wav') for raw in sounds]))
+    # Avoid widening the entire embedded ASCII sound bank to a Unicode buffer.
+    before, after = page.split('@@AUDIO@@')
+    from tempfile import NamedTemporaryFile
+    tmp = NamedTemporaryFile(dir=destination.parent, suffix='.tmp', delete=False)
+    try:
+        with tmp:
+            tmp.write(before.encode('utf-8'))
+            tmp.write(b'[')
+            for i, raw in enumerate(sounds):
+                if i:
+                    tmp.write(b',')
+                tmp.write(safe(asset(raw,'audio/wav','wav')).encode('ascii'))
+            tmp.write(b']')
+            tmp.write(after.encode('utf-8'))
+        Path(tmp.name).replace(destination)
+    finally:
+        Path(tmp.name).unlink(missing_ok=True)
 
 
 if __name__ == '__main__':
@@ -187,4 +210,4 @@ if __name__ == '__main__':
         (args.site/'index.html').write_text(render(args.audio, args.site), encoding='utf-8', newline='\n')
         (args.site/'offline.html').write_bytes((ROOT/'index.html').read_bytes())
     else:
-        args.out.write_text(render(args.audio), encoding='utf-8', newline='\n')
+        render(args.audio, destination=args.out)

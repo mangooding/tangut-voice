@@ -1,0 +1,812 @@
+{
+  "setup": {
+    "eSpeak_NG": "1.52.0",
+    "seed": 1729,
+    "speed": 108,
+    "pitch_parameter": 53,
+    "target_Hz": 135,
+    "sampling_Hz": 22050,
+    "filter": "Butterworth order 2, 68–7800 Hz, causal",
+    "trim": 0.002,
+    "pad": [
+      1000,
+      1700
+    ],
+    "praat": "6.1.38",
+    "python": "3.12.13",
+    "os": "Windows",
+    "dependencies": {
+      "espeakng-loader": "0.2.4",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "praat-parselmouth": "0.4.7"
+    },
+    "source_sha256": {
+      "scripts/segments.py": "8f6c77bbf9c4425082ea5e1a7fd55594ca883374b007a47a7851a61a67c36082",
+      "scripts/phonemes.py": "f4ba3477a333b46d6bc26b96f71734830e412519221cefd175681fa55e545c58",
+      "scripts/acoustics.py": "5d980126c1a2eb28752be7f9de22a6310ff4ea17649a7741ea891d0fc2a420eb",
+      "synthesis/engine.py": "a8a5186e79ac8877eff32ab4d93b9e63fd758464f4da9864ab1ca2bd995a71ca",
+      "docs/segment-plan.md": "b9e2961d065717aa7f67fa00dbb0806221211f5b2e6288c92d29437f975142ea",
+      "data/open-readings.json": "319512baf8824a44a33bd6808cd308cf980d5621efe1c0e0d9bcd7cb68daa72f",
+      "docs/tail-plan.md": "4f22fe89bda0118c03236fad0cf0963b433e6e98de546194d8ec0fdbe6bbde8f",
+      "scripts/breathy.py": "17b93f8744db77d463484fce1d53982ceab5ca26b4006c28e68902c667bf9dc7",
+      "reports/secondary-sources.tsv": "8302b8d8d7a3dc0dad3f54efa7349cf00e5479e6131ee65f4ac1c6b92c7a1444"
+    },
+    "aspiration_seed": 1729,
+    "gaussian_hz": 180,
+    "emphasis_corner_Hz": 1100,
+    "envelope_sigma_ms": 8,
+    "fade_out_ms": 12,
+    "mix": [
+      0.72,
+      0.45
+    ],
+    "ramp_ms": 35,
+    "transition_ms": 125,
+    "window_before_end_ms": [
+      85,
+      20
+    ],
+    "period_band": [
+      127,
+      143
+    ],
+    "min_frames": 6,
+    "min_correlation": 0.5,
+    "min_drop": 0.08,
+    "min_F1_Hz": 60
+  },
+  "groups": {
+    "m": {
+      "items": {
+        "ɑ": {
+          "base_engine": {
+            "voice": "de",
+            "ph": "m'A",
+            "target": "mɑ",
+            "ipa": "mˈɑ",
+            "issues": [],
+            "sha256": "c26c69e133e00c99304ae8e964cc763cd89d67e2fa588056d431a95a62a6621e",
+            "metrics": {
+              "samples": 16942,
+              "ms": 768,
+              "voiced": 123,
+              "start_hz": 135.05,
+              "end_hz": 134.98,
+              "mid_F1_hz": 754.5,
+              "mid_F2_hz": 1258.4,
+              "mid_pairs": 27,
+              "VOT_ms": null,
+              "peak": 0.609467
+            }
+          },
+          "files": {
+            "base": {
+              "sha256": "c26c69e133e00c99304ae8e964cc763cd89d67e2fa588056d431a95a62a6621e",
+              "file": "audio/fifth/c26c69e133e00c99304ae8e964cc763cd89d67e2fa588056d431a95a62a6621e.wav",
+              "metrics": {
+                "samples": 16942,
+                "ms": 768,
+                "voiced": 123,
+                "start_hz": 135.05,
+                "end_hz": 134.98,
+                "mid_F1_hz": 754.5,
+                "mid_F2_hz": 1258.4,
+                "mid_pairs": 27,
+                "VOT_ms": null,
+                "peak": 0.609467
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9631197580099377,
+                "frames": 13,
+                "Hz": 134.9770336924669
+              }
+            },
+            "mixed": {
+              "sha256": "862231b506c7262d53a77e97350c7f1cbaea178b3c4ba38d0ecf326e1f1cc737",
+              "file": "audio/fifth/862231b506c7262d53a77e97350c7f1cbaea178b3c4ba38d0ecf326e1f1cc737.wav",
+              "metrics": {
+                "samples": 16942,
+                "ms": 768,
+                "voiced": 123,
+                "start_hz": 135.05,
+                "end_hz": 135.08,
+                "mid_F1_hz": 754.5,
+                "mid_F2_hz": 1258.4,
+                "mid_pairs": 27,
+                "VOT_ms": null,
+                "peak": 0.609467
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.7525367296445493,
+                "frames": 13,
+                "Hz": 135.0151185895459
+              }
+            },
+            "air": {
+              "sha256": "e473107c478952bdb9213c396b3b97298af91dcd69e2e86a6dee95998c08e037",
+              "file": "audio/fifth/e473107c478952bdb9213c396b3b97298af91dcd69e2e86a6dee95998c08e037.wav",
+              "metrics": {
+                "samples": 16942,
+                "ms": 768,
+                "voiced": 102,
+                "start_hz": 135.0,
+                "end_hz": 135.03,
+                "mid_F1_hz": 758.4,
+                "mid_F2_hz": 1231.7,
+                "mid_pairs": 22,
+                "VOT_ms": null,
+                "peak": 0.609467
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.025107146568604917,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "start": 12054,
+          "end": 14810,
+          "same_prefix_and_length": true,
+          "tests": {
+            "actual": {
+              "drop": 0.21058302836538834,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.21058302836538834,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.9380126114413327,
+              "passed": false
+            }
+          },
+          "passed": true
+        },
+        "ɔ": {
+          "base_engine": {
+            "voice": "de",
+            "ph": "m'O",
+            "target": "mɔ",
+            "ipa": "mˈɔ",
+            "issues": [],
+            "sha256": "82cd14abbf2072f324fd08b67d341e6de47f3a7b1e09f058ac589ea082192690",
+            "metrics": {
+              "samples": 11416,
+              "ms": 518,
+              "voiced": 74,
+              "start_hz": 134.98,
+              "end_hz": 135.06,
+              "mid_F1_hz": 474.2,
+              "mid_F2_hz": 849.5,
+              "mid_pairs": 18,
+              "VOT_ms": null,
+              "peak": 0.849976
+            }
+          },
+          "files": {
+            "base": {
+              "sha256": "82cd14abbf2072f324fd08b67d341e6de47f3a7b1e09f058ac589ea082192690",
+              "file": "audio/fifth/82cd14abbf2072f324fd08b67d341e6de47f3a7b1e09f058ac589ea082192690.wav",
+              "metrics": {
+                "samples": 11416,
+                "ms": 518,
+                "voiced": 74,
+                "start_hz": 134.98,
+                "end_hz": 135.06,
+                "mid_F1_hz": 474.2,
+                "mid_F2_hz": 849.5,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9771586944151537,
+                "frames": 12,
+                "Hz": 135.04575944342892
+              }
+            },
+            "mixed": {
+              "sha256": "ec6355cfeef08f89167bd1d335632d164134678fab6458aa9a8548bc0eb517a9",
+              "file": "audio/fifth/ec6355cfeef08f89167bd1d335632d164134678fab6458aa9a8548bc0eb517a9.wav",
+              "metrics": {
+                "samples": 11416,
+                "ms": 518,
+                "voiced": 74,
+                "start_hz": 134.98,
+                "end_hz": 135.24,
+                "mid_F1_hz": 474.2,
+                "mid_F2_hz": 849.5,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.7024652098733785,
+                "frames": 12,
+                "Hz": 135.14330223812195
+              }
+            },
+            "air": {
+              "sha256": "7debf92cc35c98dc3dfb8ae2edbbf85e3e22b37d390151bc06e52673e259dc79",
+              "file": "audio/fifth/7debf92cc35c98dc3dfb8ae2edbbf85e3e22b37d390151bc06e52673e259dc79.wav",
+              "metrics": {
+                "samples": 11416,
+                "ms": 518,
+                "voiced": 53,
+                "start_hz": 135.01,
+                "end_hz": 135.12,
+                "mid_F1_hz": 292.6,
+                "mid_F2_hz": 1122.4,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.0018575715048013942,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "start": 6590,
+          "end": 9346,
+          "same_prefix_and_length": true,
+          "tests": {
+            "actual": {
+              "drop": 0.2746934845417752,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.2746934845417752,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.9753011229103523,
+              "passed": false
+            }
+          },
+          "passed": true
+        }
+      },
+      "F1": {
+        "base": {
+          "gap_Hz": 280.3,
+          "passed": true,
+          "reverse": false,
+          "copy": false
+        },
+        "mixed": {
+          "gap_Hz": 280.3,
+          "passed": true,
+          "reverse": false,
+          "copy": false
+        }
+      },
+      "passed": true
+    },
+    "n": {
+      "items": {
+        "ɑ": {
+          "base_engine": {
+            "voice": "de",
+            "ph": "n'A",
+            "target": "nɑ",
+            "ipa": "nˈɑ",
+            "issues": [],
+            "sha256": "7970e10277fac55c3cb904d095e9319b485998506f7dd6ca422b4e2f78716dd2",
+            "metrics": {
+              "samples": 16904,
+              "ms": 767,
+              "voiced": 123,
+              "start_hz": 135.03,
+              "end_hz": 134.95,
+              "mid_F1_hz": 752.0,
+              "mid_F2_hz": 1255.1,
+              "mid_pairs": 27,
+              "VOT_ms": null,
+              "peak": 0.635834
+            }
+          },
+          "files": {
+            "base": {
+              "sha256": "7970e10277fac55c3cb904d095e9319b485998506f7dd6ca422b4e2f78716dd2",
+              "file": "audio/fifth/7970e10277fac55c3cb904d095e9319b485998506f7dd6ca422b4e2f78716dd2.wav",
+              "metrics": {
+                "samples": 16904,
+                "ms": 767,
+                "voiced": 123,
+                "start_hz": 135.03,
+                "end_hz": 134.95,
+                "mid_F1_hz": 752.0,
+                "mid_F2_hz": 1255.1,
+                "mid_pairs": 27,
+                "VOT_ms": null,
+                "peak": 0.635834
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9436924108690005,
+                "frames": 13,
+                "Hz": 135.08004940764664
+              }
+            },
+            "mixed": {
+              "sha256": "d071172da198ee6e6cfeda3c64b82e5132b81f61cbed9138640f2972d3dc1957",
+              "file": "audio/fifth/d071172da198ee6e6cfeda3c64b82e5132b81f61cbed9138640f2972d3dc1957.wav",
+              "metrics": {
+                "samples": 16904,
+                "ms": 767,
+                "voiced": 123,
+                "start_hz": 135.03,
+                "end_hz": 135.06,
+                "mid_F1_hz": 752.0,
+                "mid_F2_hz": 1255.1,
+                "mid_pairs": 27,
+                "VOT_ms": null,
+                "peak": 0.635834
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.681061920855222,
+                "frames": 13,
+                "Hz": 135.20778867531652
+              }
+            },
+            "air": {
+              "sha256": "67d6f1e03d2020a76fd627883eefdaabed3f6d2e337a8ddb55bf39e01baf0284",
+              "file": "audio/fifth/67d6f1e03d2020a76fd627883eefdaabed3f6d2e337a8ddb55bf39e01baf0284.wav",
+              "metrics": {
+                "samples": 16904,
+                "ms": 767,
+                "voiced": 102,
+                "start_hz": 135.03,
+                "end_hz": 134.98,
+                "mid_F1_hz": 762.3,
+                "mid_F2_hz": 1235.2,
+                "mid_pairs": 22,
+                "VOT_ms": null,
+                "peak": 0.635834
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.027134470052255076,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "start": 11980,
+          "end": 14736,
+          "same_prefix_and_length": true,
+          "tests": {
+            "actual": {
+              "drop": 0.2626304900137785,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.2626304900137785,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.9165579408167454,
+              "passed": false
+            }
+          },
+          "passed": true
+        },
+        "ɔ": {
+          "base_engine": {
+            "voice": "de",
+            "ph": "n'O",
+            "target": "nɔ",
+            "ipa": "nˈɔ",
+            "issues": [],
+            "sha256": "b35c9d27b33f149bb5e2430dbdb0fcdeaf75cf2bccdb758c201b3b957b678af1",
+            "metrics": {
+              "samples": 12072,
+              "ms": 547,
+              "voiced": 82,
+              "start_hz": 135.09,
+              "end_hz": 135.07,
+              "mid_F1_hz": 532.6,
+              "mid_F2_hz": 1053.2,
+              "mid_pairs": 18,
+              "VOT_ms": null,
+              "peak": 0.849976
+            }
+          },
+          "files": {
+            "base": {
+              "sha256": "b35c9d27b33f149bb5e2430dbdb0fcdeaf75cf2bccdb758c201b3b957b678af1",
+              "file": "audio/fifth/b35c9d27b33f149bb5e2430dbdb0fcdeaf75cf2bccdb758c201b3b957b678af1.wav",
+              "metrics": {
+                "samples": 12072,
+                "ms": 547,
+                "voiced": 82,
+                "start_hz": 135.09,
+                "end_hz": 135.07,
+                "mid_F1_hz": 532.6,
+                "mid_F2_hz": 1053.2,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9754287618449562,
+                "frames": 13,
+                "Hz": 134.88341165269532
+              }
+            },
+            "mixed": {
+              "sha256": "f82ae402b29ea44fadf1b85a87fe211a42f708abe7d98acb591aba42356c9766",
+              "file": "audio/fifth/f82ae402b29ea44fadf1b85a87fe211a42f708abe7d98acb591aba42356c9766.wav",
+              "metrics": {
+                "samples": 12072,
+                "ms": 547,
+                "voiced": 82,
+                "start_hz": 135.09,
+                "end_hz": 135.12,
+                "mid_F1_hz": 532.6,
+                "mid_F2_hz": 1053.2,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.6900472489852909,
+                "frames": 13,
+                "Hz": 135.02265335270235
+              }
+            },
+            "air": {
+              "sha256": "d6b24be4f82a01a36abb8a8871da161405deef26cc80b799c791c909c0a3f2c7",
+              "file": "audio/fifth/d6b24be4f82a01a36abb8a8871da161405deef26cc80b799c791c909c0a3f2c7.wav",
+              "metrics": {
+                "samples": 12072,
+                "ms": 547,
+                "voiced": 61,
+                "start_hz": 135.09,
+                "end_hz": 134.98,
+                "mid_F1_hz": 487.0,
+                "mid_F2_hz": 1260.9,
+                "mid_pairs": 13,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.0021753758845540674,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "start": 7470,
+          "end": 10226,
+          "same_prefix_and_length": true,
+          "tests": {
+            "actual": {
+              "drop": 0.2853815128596653,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.2853815128596653,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.9732533859604021,
+              "passed": false
+            }
+          },
+          "passed": true
+        }
+      },
+      "F1": {
+        "base": {
+          "gap_Hz": 219.4,
+          "passed": true,
+          "reverse": false,
+          "copy": false
+        },
+        "mixed": {
+          "gap_Hz": 219.4,
+          "passed": true,
+          "reverse": false,
+          "copy": false
+        }
+      },
+      "passed": true
+    },
+    "l": {
+      "items": {
+        "ɑ": {
+          "base_engine": {
+            "voice": "de",
+            "ph": "l'A",
+            "target": "lɑ",
+            "ipa": "lˈɑ",
+            "issues": [],
+            "sha256": "9130ff8bc7367a2bb8205d549cca480cb5a06f6a5eea4a974104641b5ac438a0",
+            "metrics": {
+              "samples": 15826,
+              "ms": 718,
+              "voiced": 114,
+              "start_hz": 135.02,
+              "end_hz": 135.06,
+              "mid_F1_hz": 750.7,
+              "mid_F2_hz": 1262.3,
+              "mid_pairs": 26,
+              "VOT_ms": null,
+              "peak": 0.585602
+            }
+          },
+          "files": {
+            "base": {
+              "sha256": "9130ff8bc7367a2bb8205d549cca480cb5a06f6a5eea4a974104641b5ac438a0",
+              "file": "audio/fifth/9130ff8bc7367a2bb8205d549cca480cb5a06f6a5eea4a974104641b5ac438a0.wav",
+              "metrics": {
+                "samples": 15826,
+                "ms": 718,
+                "voiced": 114,
+                "start_hz": 135.02,
+                "end_hz": 135.06,
+                "mid_F1_hz": 750.7,
+                "mid_F2_hz": 1262.3,
+                "mid_pairs": 26,
+                "VOT_ms": null,
+                "peak": 0.585602
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.969708524398468,
+                "frames": 13,
+                "Hz": 134.94378049076136
+              }
+            },
+            "mixed": {
+              "sha256": "9ad4251fb35f8c8779b480a3d9fcd0d993df1f27bf51edcee9361f5740327794",
+              "file": "audio/fifth/9ad4251fb35f8c8779b480a3d9fcd0d993df1f27bf51edcee9361f5740327794.wav",
+              "metrics": {
+                "samples": 15826,
+                "ms": 718,
+                "voiced": 114,
+                "start_hz": 135.02,
+                "end_hz": 134.99,
+                "mid_F1_hz": 750.7,
+                "mid_F2_hz": 1262.3,
+                "mid_pairs": 26,
+                "VOT_ms": null,
+                "peak": 0.585602
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.7066181053468964,
+                "frames": 13,
+                "Hz": 134.99559880191066
+              }
+            },
+            "air": {
+              "sha256": "0ee719a82da8f110549d1895702b3952ed2dcfd9f53a7635fc529bd25a079282",
+              "file": "audio/fifth/0ee719a82da8f110549d1895702b3952ed2dcfd9f53a7635fc529bd25a079282.wav",
+              "metrics": {
+                "samples": 15826,
+                "ms": 718,
+                "voiced": 93,
+                "start_hz": 135.02,
+                "end_hz": 134.98,
+                "mid_F1_hz": 758.7,
+                "mid_F2_hz": 1243.8,
+                "mid_pairs": 21,
+                "VOT_ms": null,
+                "peak": 0.585602
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.030602442581257692,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "start": 11000,
+          "end": 13756,
+          "same_prefix_and_length": true,
+          "tests": {
+            "actual": {
+              "drop": 0.2630904190515716,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.2630904190515716,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.9391060818172103,
+              "passed": false
+            }
+          },
+          "passed": true
+        },
+        "ɔ": {
+          "base_engine": {
+            "voice": "de",
+            "ph": "l'O",
+            "target": "lɔ",
+            "ipa": "lˈɔ",
+            "issues": [],
+            "sha256": "9f2867669a2507768947ad084ac89cb79dac3b9617b925d4d4b0be0ee9a92075",
+            "metrics": {
+              "samples": 12285,
+              "ms": 557,
+              "voiced": 83,
+              "start_hz": 134.99,
+              "end_hz": 134.98,
+              "mid_F1_hz": 509.8,
+              "mid_F2_hz": 921.5,
+              "mid_pairs": 19,
+              "VOT_ms": null,
+              "peak": 0.849976
+            }
+          },
+          "files": {
+            "base": {
+              "sha256": "9f2867669a2507768947ad084ac89cb79dac3b9617b925d4d4b0be0ee9a92075",
+              "file": "audio/fifth/9f2867669a2507768947ad084ac89cb79dac3b9617b925d4d4b0be0ee9a92075.wav",
+              "metrics": {
+                "samples": 12285,
+                "ms": 557,
+                "voiced": 83,
+                "start_hz": 134.99,
+                "end_hz": 134.98,
+                "mid_F1_hz": 509.8,
+                "mid_F2_hz": 921.5,
+                "mid_pairs": 19,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.9765223557977994,
+                "frames": 12,
+                "Hz": 134.97569038671605
+              }
+            },
+            "mixed": {
+              "sha256": "be7a63d8147d05a1c796f8724dfba21d36ff000908270ed49d9e2387a6f4fb1a",
+              "file": "audio/fifth/be7a63d8147d05a1c796f8724dfba21d36ff000908270ed49d9e2387a6f4fb1a.wav",
+              "metrics": {
+                "samples": 12285,
+                "ms": 557,
+                "voiced": 82,
+                "start_hz": 134.99,
+                "end_hz": 135.03,
+                "mid_F1_hz": 507.6,
+                "mid_F2_hz": 924.8,
+                "mid_pairs": 18,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.6996047942838372,
+                "frames": 12,
+                "Hz": 134.86514712178206
+              }
+            },
+            "air": {
+              "sha256": "a040fb8456f1fcd0b26dbd04ba0b245f33e60ff2184ac3d9e849ca80f172d5f6",
+              "file": "audio/fifth/a040fb8456f1fcd0b26dbd04ba0b245f33e60ff2184ac3d9e849ca80f172d5f6.wav",
+              "metrics": {
+                "samples": 12285,
+                "ms": 557,
+                "voiced": 62,
+                "start_hz": 134.99,
+                "end_hz": 134.92,
+                "mid_F1_hz": 398.8,
+                "mid_F2_hz": 1038.9,
+                "mid_pairs": 14,
+                "VOT_ms": null,
+                "peak": 0.849976
+              },
+              "issues": [],
+              "tail": {
+                "periodicity": 0.00025092722033215456,
+                "frames": 0,
+                "Hz": null
+              }
+            }
+          },
+          "start": 7576,
+          "end": 10332,
+          "same_prefix_and_length": true,
+          "tests": {
+            "actual": {
+              "drop": 0.2769175615139623,
+              "passed": true
+            },
+            "reverse": {
+              "drop": -0.2769175615139623,
+              "passed": false
+            },
+            "copy": {
+              "drop": 0.0,
+              "passed": false
+            },
+            "air": {
+              "drop": 0.9762714285774673,
+              "passed": false
+            }
+          },
+          "passed": true
+        }
+      },
+      "F1": {
+        "base": {
+          "gap_Hz": 240.9,
+          "passed": true,
+          "reverse": false,
+          "copy": false
+        },
+        "mixed": {
+          "gap_Hz": 243.1,
+          "passed": true,
+          "reverse": false,
+          "copy": false
+        }
+      },
+      "passed": true
+    }
+  },
+  "context": {
+    "voice": "pl",
+    "ph": "dZ'yw",
+    "target": "dʒɨw",
+    "ipa": "dʒˈɨw",
+    "issues": [],
+    "sha256": "8507e0b6f634523d3a1c2e3a963c2f65446293d2b061be70a2d95700691fc0f5",
+    "metrics": {
+      "samples": 11525,
+      "ms": 523,
+      "voiced": 68,
+      "start_hz": 135.03,
+      "end_hz": 135.0,
+      "mid_F1_hz": 406.9,
+      "mid_F2_hz": 1760.2,
+      "mid_pairs": 16,
+      "VOT_ms": null,
+      "peak": 0.718323
+    },
+    "file": "audio/fifth/8507e0b6f634523d3a1c2e3a963c2f65446293d2b061be70a2d95700691fc0f5.wav"
+  },
+  "eligible": true
+}

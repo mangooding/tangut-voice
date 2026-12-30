@@ -34,6 +34,12 @@ Tangut Voice 按码位对齐、筛选和注记，另用 eSpeak NG 及 Praat 合�
 - 李范文 2012 年论文原页、字典补遗影印见[逐条校读及来源](docs/editions.md)。[合写](docs/abbreviations.md)和[词位、反切与图版](docs/fourth.md)仅引个例和定位，未分发第三方原图、词典或整表。UTN 42、N4724、N5217R、N5286 版本和指纹见[输入](reports/recovery.json)。
 - [新合成的元音对照](audio/editions)、[由既有开放样音截取的等长对照](audio/windows)和[第四轮索引](reports/fourth.json)按 CC BY-SA 4.0 发布，来源、测量和波形指纹见[复算文档](docs/fourth.md)。不包含真人录制或第三方语音引擎程序。
 
+## 第五轮补音与字位
+
+- 两个西田读法据英语 Wiktionary 贡献者整理的[西田栏固定修订](https://en.wiktionary.org/w/index.php?oldid=79050798)。[合成与消融对照](audio/fifth)、[索引](reports/fifth.json)、[待核表](reports/silent-fifth.tsv)和[原条定位及注记](reports/loci.tsv)按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 发布。音节基线采用 eSpeak NG，另以 Praat、NumPy、SciPy 处理，未以引擎回显代替末段测量。理论线索、参数、反例和可复算记录见[第五轮报告](docs/fifth.md)。
+- [West 检字索引及书影定位](docs/loci.md)、[三宅原表与勘误](docs/miyake5.md)只用于校读和必要的个例引证，不发布原书影、作者工作簿或受限整表。三宅 2011 年个例单列，未推及其他义项。[原表核对](reports/miyake5.tsv)保留版本、字位、调类与缺项判定。作者部分旧站以 HTTP 传输，指纹用于核对当次文件，不证明发布者身份。
+- [留出音库复验](docs/onset5.md)使用第四轮等长档及单列对照，不含新录音或听者答案。
+
 ## 字库与字形
 
 - [inventory.tsv](https://raw.githubusercontent.com/mangooding/tangut-atlas/3c71b5020a42d712e45be0f770949ae13aecdc03/data/inventory.tsv) 据万彬上述十九订稿，提取全部行的码位并校对字符，不按拆字状态删行。校验和见 [核验记录](reports/font.json)。[Unicode License v3](assets/UNICODE-LICENSE.txt) 随附。

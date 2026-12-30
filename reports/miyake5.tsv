@@ -1,0 +1,185 @@
+code	char	status	row4	lfw	version	initial_class	rhyme	tone	subrhyme	grade	part	version_check	source
+U+17026	𗀦	absent											S1968-0077
+U+17034	𗀴	matched	2959	L2955	2008	?		0			both_missing	same_complex	L2008-2955
+U+170D0	𗃐	matched	1887	L1885	2008	?		0			both_missing	same_complex	L2008-1885
+U+17100	𗄀	matched	62	L0061	2008	?		0			both_missing	same_complex	L2008-0061
+U+17107	𗄇	other_edition											L2006-6027
+U+17116	𗄖	matched	124	L0123	2008	VII		0			grade_only_missing	same_complex	L2008-0123
+U+17177	𗅷	matched	2966	L2962	2008	VII		0			final_missing	same_complex	L2008-2962
+U+17185	𗆅	matched	1913	L1911	2008	VII		0			both_missing	same_complex	L2008-1911
+U+171BB	𗆻	matched	3461	L3455	2008	VIII		0			grade_only_missing	same_complex	L2008-3455
+U+171E5	𗇥	matched	1160	L1159	2008	VIII		4			both_missing	same_complex	L2008-1159
+U+17209	𗈉	matched	1472	L1470	2008	III		0			grade_only_missing	same_complex	L2008-1470
+U+1720E	𗈎	matched	1188	L1187	2008	III		0			both_missing	same_complex	L2008-1187
+U+17216	𗈖	matched	1557	L1555	2008	?		0			both_missing	same_complex	L2008-1555
+U+1722A	𗈪	matched	5988	L5981	2008	VIII		0			grade_only_missing	same_complex	L2008-5981
+U+1722C	𗈬	matched	5958	L5951	2008	VIII		0			grade_only_missing	same_complex	L2008-5951
+U+17252	𗉒	absent											N1966-185-065
+U+1729A	𗊚	matched	2412	L2410	2008	III		0			grade_only_missing	same_complex	L2008-2410
+U+172B2	𗊲	absent											S1968-4313
+U+172E7	𗋧	absent											S1968-4266
+U+172F4	𗋴	matched	3554	L3548	2008	VI		0			both_missing	same_complex	L2008-3548
+U+17313	𗌓	matched	2731	L2729	2008	VII		0			both_missing	same_complex	L2008-2729
+U+17315	𗌕	matched	3011	L3007A	2008	?	87	2	74		initial_missing	unsplit_3007	L2008-3007A
+U+17316	𗌖	matched	3012	L3007B	2008	?	87	2	74		initial_missing	unsplit_3007	L2008-3007B
+U+17324	𗌤	matched	3039	L3034	2008	IX		0			both_missing	same_complex	L2008-3034
+U+1736F	𗍯	matched	4092	L4086	2008	?		0			both_missing	same_complex	L2008-4086
+U+173AA	𗎪	absent											H2004-A-5829
+U+173CD	𗏍	absent											N1966-202-051
+U+173D7	𗏗	matched	3109	L3104	2008	VII		0			final_missing	same_complex	L2008-3104
+U+173E7	𗏧	absent											S1968-5574
+U+17440	𗑀	matched	4937	L4931	2008	VII		0			grade_only_missing	same_complex	L2008-4931
+U+1748A	𗒊	matched	4679	L4673	2008	?		0			both_missing	same_complex	L2008-4673
+U+174CC	𗓌	matched	5038	L5032	2008	VII		0			both_missing	same_complex	L2008-5032
+U+174CF	𗓏	matched	4816	L4810	2008	VII		0			grade_only_missing	same_complex	L2008-4810
+U+174EF	𗓯	matched	5033	L5027	2008	?		0			both_missing	same_complex	L2008-5027
+U+17513	𗔓	matched	4967	L4961	2008	IX		0			both_missing	same_complex	L2008-4961
+U+1751F	𗔟	matched	4707	L4701	2008	IV		0			final_missing	same_complex	L2008-4701
+U+17583	𗖃	matched	628	L0627	2008	?		0			both_missing	same_complex	L2008-0627
+U+176F3	𗛳	absent											N1966-017-09K
+U+176FD	𗛽	absent											N1966-017-10D
+U+1770C	𗜌	matched	4392	L4386	2008	VI		0			both_missing	same_complex	L2008-4386
+U+1771B	𗜛	matched	4291	L4285	2008	IX		0			both_missing	same_complex	L2008-4285
+U+1773A	𗜺	matched	4227	L4221	2008	?		0			both_missing	same_complex	L2008-4221
+U+17745	𗝅	other_edition											L2006-6051
+U+177A9	𗞩	matched	4359	L4353	2008	III		0			grade_only_missing	same_complex	L2008-4353
+U+177B9	𗞹	absent											H2004-A-1805
+U+1781D	𗠝	matched	4547	L4541	2008	VIII		1			grade_only_missing	tone_0_to_1	L2008-4541
+U+17847	𗡇	matched	4616	L4610	2008	VII		0			both_missing	same_complex	L2008-4610
+U+1784A	𗡊	matched	4546	L4540	2008	III		0			both_missing	same_complex	L2008-4540
+U+1784C	𗡌	absent											N1966-255-107
+U+17856	𗡖	matched	4605	L4599	2008	VII		0			both_missing	same_complex	L2008-4599
+U+1786F	𗡯	matched	303	L0302	2008	VII		0			grade_only_missing	same_complex	L2008-0302
+U+17872	𗡲	matched	6083	L5996	1997	VIII?					both_missing	1997_only	L1997-5996
+U+1789C	𗢜	matched	2730	L2728	2008	IX		0			both_missing	same_complex	L2008-2728
+U+17917	𗤗	matched	6085	L5998	1997	?					both_missing	1997_only	L1997-5998
+U+1797C	𗥼	matched	3660	L3654	2008	VIII		0			grade_only_missing	same_complex	L2008-3654
+U+1798D	𗦍	matched	3699	L3693	2008	III		0			both_missing	same_complex	L2008-3693
+U+179A8	𗦨	matched	2121	L2119	2008	IV		0			both_missing	same_complex	L2008-2119
+U+179C2	𗧂	absent											S1968-3624
+U+179C4	𗧄	matched	6086	L5999	1997	?					both_missing	1997_only	L1997-5999
+U+179FB	𗧻	matched	2284	L2282	2008	VII		0			grade_only_missing	same_complex	L2008-2282
+U+17A00	𗨀	matched	2654	L2652	2008	VII		0			final_missing	same_complex	L2008-2652
+U+17A1F	𗨟	matched	2496	L2494	2008	VII		0			final_missing	same_complex	L2008-2494
+U+17A43	𗩃	matched	2878	L2875	2008	IX		0			both_missing	same_complex	L2008-2875
+U+17A7A	𗩺	absent											N1966-204-10GG
+U+17AC6	𗫆	other_edition											L2006-6054
+U+17AD8	𗫘	absent											S1968-3449
+U+17ADD	𗫝	absent											S1968-3641
+U+17AEA	𗫪	absent											N1966-204-13B
+U+17B3D	𗬽	other_edition											L2006-6006
+U+17B45	𗭅	matched	4748	L4742	2008	VII		0			grade_only_missing	same_complex	L2008-4742
+U+17B59	𗭙	matched	3869	L3863	2008	VI		0			both_missing	same_complex	L2008-3863
+U+17B70	𗭰	id_conflict										different_code	L1997-6000
+U+17B88	𗮈	matched	5554	L5547	2008	IV		0			grade_only_missing	same_complex	L2008-5547
+U+17B9C	𗮜	matched	5438	L5431	2008	IX		0			both_missing	same_complex	L2008-5431
+U+17C15	𗰕	matched	6027	L6020	2008	?		0			both_missing	same_complex	L2008-6020
+U+17C32	𗰲	absent											N1966-190-053
+U+17C5F	𗱟	matched	1227	L1226	2008	VI		0			both_missing	same_complex	L2008-1226
+U+17CD7	𗳗	absent											S1968-5379
+U+17CE2	𗳢	matched	304	L0303	2008	VII		0			grade_only_missing	same_complex	L2008-0303
+U+17CF0	𗳰	absent											S1968-5397
+U+17D36	𗴶	absent											N1966-018-083
+U+17D8C	𗶌	other_edition											L2006-6014
+U+17D92	𗶒	absent											H2004-A-5841
+U+17DAC	𗶬	absent											N1966-319-114
+U+17DCB	𗷋	absent											H2004-A-5844
+U+17DD2	𗷒	absent											H2004-A-5845
+U+17DD5	𗷕	matched	4482	L4476	2008	?		0			both_missing	same_complex	L2008-4476
+U+17DF0	𗷰	matched	614	L0613	2008	III		2			final_missing	same_complex	L2008-0613
+U+17DFC	𗷼	matched	617	L0616	2008	III		0			grade_only_missing	same_complex	L2008-0616
+U+17DFD	𗷽	absent											S1968-0333
+U+17E04	𗸄	matched	1806	L1804	2008	III		0			grade_only_missing	same_complex	L2008-1804
+U+17E27	𗸧	matched	1417	L1415	2008	?		0			both_missing	same_complex	L2008-1415
+U+17E52	𗹒	matched	1564	L1562	2008	?		0			both_missing	same_complex	L2008-1562
+U+17E92	𗺒	matched	2593	L2591	2008	?		0			both_missing	same_complex	L2008-2591
+U+17E9B	𗺛	matched	3249	L3244	2008	I		0			both_missing	same_complex	L2008-3244
+U+17EE5	𗻥	matched	6040	L6033	2008	?		0			both_missing	same_complex	L2008-6033
+U+17FB0	𗾰	absent											N1966-211-078
+U+17FB3	𗾳	matched	2762	L2760	2008	?		0			both_missing	same_complex	L2008-2760
+U+18028	𘀨	matched	3886	L3880	2008	?		0			both_missing	same_complex	L2008-3880
+U+18031	𘀱	absent											S1968-3063
+U+1804B	𘁋	matched	5631	L5624	2008	IV		0			both_missing	same_complex	L2008-5624
+U+18060	𘁠	matched	5075	L5069	2008	VIII		0			grade_only_missing	same_complex	L2008-5069
+U+1808A	𘂊	matched	5864	L5857	2008	VI		0			both_missing	same_complex	L2008-5857
+U+180B5	𘂵	matched	5747	L5740	2008	?		0			both_missing	same_complex	L2008-5740
+U+18110	𘄐	other_edition											L1986-3906
+U+18166	𘅦	absent											S1968-4780
+U+1817D	𘅽	absent											H2004-A-5854
+U+18189	𘆉	absent											N1966-059-111
+U+18190	𘆐	matched	995	L0994	2008	IX		0			both_missing	same_complex	L2008-0994
+U+181A5	𘆥	matched	769	L0768	2008	IX		0			both_missing	same_complex	L2008-0768
+U+181CE	𘇎	matched	1605	L1603	2008	IV		0			grade_only_missing	same_complex	L2008-1603
+U+181FE	𘇾	matched	1744	L1742	2008	VII		2			grade_only_missing	same_complex	L2008-1742
+U+1823F	𘈿	absent											N1966-136-052
+U+18294	𘊔	matched	3574	L3568	2008	VII		0			vowel_missing	same_complex	L2008-3568
+U+18295	𘊕	matched	2894	L2891	2008	VII		0			final_missing	same_complex	L2008-2891
+U+182A5	𘊥	matched	3921	L3915	2008	VII		0			final_missing	same_complex	L2008-3915
+U+182F7	𘋷	matched	5658	L5651	2008	VI		0			both_missing	same_complex	L2008-5651
+U+1837F	𘍿	matched	5427	L5420	2008	IV		0			both_missing	same_complex	L2008-5420
+U+18382	𘎂	absent											N1966-111-081
+U+18385	𘎅	absent											H2004-A-5796
+U+183C5	𘏅	absent											S1968-2650
+U+183DF	𘏟	matched	5627	L5620	2008	VIII		0			grade_only_missing	same_complex	L2008-5620
+U+18403	𘐃	absent											N1966-236-07G
+U+18433	𘐳	matched	5309	L5302	2008	IX		0			both_missing	same_complex	L2008-5302
+U+18443	𘑃	other_edition											L1986-4840
+U+1845A	𘑚	matched	1017	L1016	2008	III		0			both_missing	same_complex	L2008-1016
+U+18477	𘑷	matched	815	L0814	2008	VI	67	2	57	IV	initial_missing	same_complex	L2008-0814
+U+184A0	𘒠	other_edition											L2006-1186
+U+184B9	𘒹	matched	1765	L1763	2008	IX		0			grade_only_missing	same_complex	L2008-1763
+U+184E7	𘓧	matched	1336	L1334	2008	?		0			both_missing	same_complex	L2008-1334
+U+184F4	𘓴	other_edition											L1986-5541
+U+18506	𘔆	absent											N1966-256-113
+U+1859D	𘖝	matched	4721	L4715	2008	?		0			both_missing	same_complex	L2008-4715
+U+185A1	𘖡	absent											S1968-2589
+U+185BD	𘖽	matched	4822	L4816	2008	?		0			both_missing	same_complex	L2008-4816
+U+185D1	𘗑	matched	6064	L6057	2008	II		1			final_missing	same_complex	L2008-6057
+U+185E6	𘗦	absent											N1966-172-041
+U+1869D	𘚝	matched	1330	L1328	2008	IX		0			grade_only_missing	same_complex	L2008-1328
+U+1869E	𘚞	matched	6082	L5995	1997	VII?					both_missing	1997_only	L1997-5995
+U+186A7	𘚧	matched	4660	L4654	2008	?		0			both_missing	same_complex	L2008-4654
+U+186C4	𘛄	matched	3853	L3847	2008	?		0			both_missing	same_complex	L2008-3847
+U+186E0	𘛠	matched	5851	L5844	2008	IX		0			both_missing	same_complex	L2008-5844
+U+186FC	𘛼	absent											H2004-A-5647
+U+1873F	𘜿	matched	1408	L1406	2008	IX		0			both_missing	same_complex	L2008-1406
+U+18749	𘝉	matched	1862	L1860	2008	IX		0			both_missing	same_complex	L2008-1860
+U+1875D	𘝝	other_edition											L2006-5998
+U+18766	𘝦	matched	5611	L5604	2008	VII		0			grade_only_missing	same_complex	L2008-5604
+U+18769	𘝩	absent											N1966-299-021
+U+1876B	𘝫	matched	5226	L5219	2008	IX		0			both_missing	same_complex	L2008-5219
+U+187ED	𘟭	other_edition											L2012-6075
+U+187EE	𘟮	other_edition											L2012-6076
+U+187EF	𘟯	other_edition											L2012-6077
+U+187F0	𘟰	absent											UTN42-004
+U+187F2	𘟲	absent											UTN42-006
+U+187F3	𘟳	absent											UTN42-007
+U+187F4	𘟴	absent											UTN42-008
+U+187F5	𘟵	absent											UTN42-009
+U+187F6	𘟶	absent											UTN42-010
+U+187F7	𘟷	absent											UTN42-011
+U+187F8	𘟸	absent											N5217-01
+U+187F9	𘟹	absent											N5217-02
+U+187FA	𘟺	absent											N5217-03
+U+187FD	𘟽	absent											N5217-06
+U+187FE	𘟾	absent											N5217-07
+U+187FF	𘟿	absent											N5217-08
+U+18D09	𘴉	absent											N5217-09
+U+18D0A	𘴊	absent											N5217-10
+U+18D0B	𘴋	absent											N5217-11
+U+18D0E	𘴎	absent											N5217-14
+U+18D0F	𘴏	absent											N5217-15
+U+18D10	𘴐	absent											N5217-16
+U+18D11	𘴑	absent											N5217-17
+U+18D12	𘴒	absent											N5217-18
+U+18D13	𘴓	absent											N5217-19
+U+18D14	𘴔	absent											N5217-20
+U+18D15	𘴕	absent											N5217-21
+U+18D16	𘴖	absent											N5217-22
+U+18D17	𘴗	absent											N5217-23
+U+18D18	𘴘	absent											N5217-24
+U+18D19	𘴙	absent											N5217-25
+U+18D1A	𘴚	absent											N5217-26
+U+18D1B	𘴛	absent											N5217-27
+U+18D1D	𘴝	absent											H2021-309801
+U+18D20	𘴠	absent											N5314-01

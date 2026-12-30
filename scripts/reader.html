@@ -80,6 +80,16 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 
 .shortcuts{display:grid;grid-template-columns:1fr 1fr}
 @media(max-width:580px){.shortcuts{grid-template-columns:repeat(4,1fr);gap:4px}.shortcuts button{font-size:13px}}
+#tailCard,#locusCard{margin:14px 0;background:#e7efe8;padding:14px 16px;border-left:3px solid #35695d}
+#tailCard h3,#locusCard h3{margin:0 0 6px;padding:0}
+#tailCard .tools{margin:10px 0}
+#tailCard .primary:hover,#tailCard .primary:focus-visible{background:#286a5e}
+#locusRows p{padding:6px 0;border-top:1px solid #cbd9d1}
+#locusRows span{display:block;font-size:14px}
+#locusCard a{font-size:14px}
+#tailOther{background:transparent;border:0;color:#17564e;text-decoration:underline;text-underline-offset:4px;padding:0}
+#tailOther:hover{color:#993c29}
+@media(max-width:580px){#tailCard,#locusCard{padding:10px}.shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style></head>
 <body><main>
 <header><div><small>TANGUT VOICE</small><h1>西夏语音研究</h1></div><span class="tag">6,177 字检索 · @@COVERAGE@@ <button id="poemBtn">《将进酒》试诵</button><a href="https://github.com/mangooding/tangut-voice">源码 ↗</a></span></header>
@@ -103,9 +113,9 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <div class="layout"><aside>
 <div class="filters">
 <input type="search" id="query" aria-label="检索字、释义或码位" placeholder="字形、拟音、码位">
-<select id="filter" aria-label="筛选证据"><option value="lib">全部 6,177 字</option><option value="playable">可试听</option><option value="recent">补充试读</option><option value="witness">版本对读</option><option value="unknown">三宅等别未定</option><option value="study">音段实验</option><option value="different">扩库 · 两种样音</option><option value="other">其他拟音试听</option><option value="silent">暂缺样音</option><option value="all">三栏精听 20 字</option><option value="extra">补排 32 字</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
+<select id="filter" aria-label="筛选证据"><option value="lib">全部 6,177 字</option><option value="playable">可试听</option><option value="tail">有声气尾</option><option value="locus">原书查字</option><option value="recent">补充试读</option><option value="witness">版本对读</option><option value="unknown">三宅等别未定</option><option value="study">音段实验</option><option value="different">扩库 · 两种样音</option><option value="other">其他拟音试听</option><option value="silent">暂缺样音</option><option value="all">三栏精听 20 字</option><option value="extra">补排 32 字</option><option value="diff">李龚有异</option><option value="fan">《文海》反切</option><option value="ms">英藏注音</option><option value="palm">《掌中珠》字位</option></select>
 </div>
-<div id="shortcuts" class="shortcuts"><button id="recentBtn">补充试读</button><button id="witnessBtn">版本对读</button><button id="labBtn">音段实验</button><button id="testBtn">辨音自测</button></div>
+<div id="shortcuts" class="shortcuts"><button id="tailBtn">有声气尾</button><button id="locusBtn">原书查字</button><button id="recentBtn">补充试读</button><button id="witnessBtn">版本对读</button><button id="labBtn">音段实验</button><button id="testBtn">辨音自测</button></div>
 <div class="row meta"><span id="count"></span><button id="reset">重置</button></div>
 <div id="menu"></div><div id="pages" hidden><button id="back">上页</button><span id="page" class="meta"></span><button id="more">下页</button></div><p class="side meta" id="tip"></p>
 </aside>
@@ -117,6 +127,10 @@ dialog audio{width:100%;height:40px}.poetry{padding:16px 20px 22px}
 <div id="cols" class="cols"></div>
 <section id="contextCard" hidden><h3 id="contextTitle"></h3><div id="contextText"></div><div class="tools" id="contextActions"></div><p id="contextNote" class="meta"></p></section>
 <div id="status" role="status" class="meta"></div>
+<section id="tailCard" hidden><div class="row"><h3>有声气尾 · 对照实验</h3><button id="tailOther"></button></div>
+<p class="meta">三个版本等长，起音相同。对比末段是否保留了周期声。仅为西田方案的合成近似。</p>
+<div class="tools" id="tailPlayers"></div><p class="meta" id="tailScore"></p></section>
+<section id="locusCard" hidden><div class="row"><h3>原书字位</h3><a href="https://github.com/mangooding/tangut-voice/blob/main/docs/loci.md">书影核查与冲突</a></div><div id="locusRows"></div></section>
 <section id="lab" hidden aria-label="声学实验"><h3 id="labTitle"></h3><p class="meta" id="labIntro"></p>
 <div class="tools" id="labPlayers"></div><p class="meta" id="labResult"></p>
 <div class="lab-links" id="labChoices"></div></section>
@@ -166,7 +180,7 @@ const reasons={missing:'原栏未列',incomplete:'有缺文或疑标',alternativ
 const route=(r,i)=>i===3?bank.other[r.code]?.[2]:bank.routes[r.code]?.[i]?.[0];
 const playable=r=>r.n?!!sounds.length:!!(route(r,0)||route(r,1)||route(r,3));
 const different=r=>route(r,0)&&route(r,1)&&route(r,0)!==route(r,1);
-const catalogFilters={lib:()=>true,playable,different,other:r=>!!route(r,3),silent:r=>!playable(r),extra:r=>!!composed[r.code],recent:r=>!!bank.trail[r.code]?.reading,study:r=>labGroup.has(r.code),witness:r=>!!bank.context?.[r.code],unknown:r=>!!bank.ungraded[r.code]};
+const catalogFilters={lib:()=>true,playable,different,tail:r=>!!bank.tail?.[r.code],locus:r=>!!bank.loci?.[r.code],other:r=>!!route(r,3),silent:r=>!playable(r),extra:r=>!!composed[r.code],recent:r=>!!bank.trail[r.code]?.reading,study:r=>labGroup.has(r.code),witness:r=>!!bank.context?.[r.code],unknown:r=>!!bank.ungraded[r.code]};
 let current=library.find(r=>r.code===location.hash.slice(1).toUpperCase())||library[2], pool=library, flat=0, version=0;
 if(current.n){pool=rows;$('filter').value='all'}else $('filter').value='lib';
 function halt(){
@@ -193,7 +207,7 @@ function search(first=false){
  const q=$('query').value.trim().toUpperCase();
  const key=$('filter').value;
  const base=catalogFilters[key]?library.filter(catalogFilters[key]):rows.filter(filters[key]);
- pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:r.pair),bank.other[r.code]?.[1],bank.ungraded[r.code]?.replace('<sub>?</sub>','₍?₎'),bank.context?.[r.code]?.search,...Object.values(bank.pending[r.code]||{})].some(t=>t&&t.toUpperCase().includes(q))):base;
+ pool=q?base.filter(r=>[r.x,r.code,...(r.n?[r.name,r.lfw,...r.cols]:r.pair),bank.other[r.code]?.[1],bank.ungraded[r.code]?.replace('<sub>?</sub>','₍?₎'),bank.context?.[r.code]?.search,bank.loci?.[r.code]?.map(t=>t[1]).join(" "),toneNames[bank.tone4?.[r.code]],...Object.values(bank.pending[r.code]||{})].some(t=>t&&t.toUpperCase().includes(q))):base;
  show(!first&&pool.includes(current)?current:pool[0]);
 }
 function openGroup(key,code){
@@ -202,6 +216,8 @@ function openGroup(key,code){
 }
 $('recentBtn').onclick=()=>openGroup('recent','U+173CC');
 $('witnessBtn').onclick=()=>openGroup('witness','U+187EF');
+$('tailBtn').onclick=()=>openGroup('tail','U+18403');
+$('locusBtn').onclick=()=>openGroup('locus','U+170D0');
 $('labBtn').onclick=()=>openGroup('study','U+1732D');
 function action(label,onClick,style=''){
  const b=document.createElement('button');b.textContent=label;b.onclick=onClick;b.className=style;return b;
@@ -217,7 +233,7 @@ function showLab(r){
  $('labIntro').textContent=ng?'前两段用 es 音库，后两段用 de。请在同一对内比较。原第 08 字的统一音高档保留在上方。':'两字在主库中共用样音。下方以同一波形为基线，分别调整谐波强弱和有声段长度，供比较听感。';
  $('labPlayers').replaceChildren(...clips.map(c=>action('▶ '+c[1],()=>play([c]))),
   action(ng?'两对连听':'基线与合用连听',()=>play(ng?[...clips]:[clips[0],clips[3]]),'primary'),action('停止',halt));
- const finding=ng?'高频上升量之差在 a 上为 +12.74 dB，在另一音库的 jow 上为 −9.15 dB。新方案未达到替换原音的条件。':'合用时，50 ms 窗的未校正 H1−H2 降低 '+p.db+' dB，有声跨度缩短 '+p.shorter+'%。跨音节存在反例，不能据此确认紧喉或历史音值。';
+ const finding=ng?'高频上升量之差在 a 上为 +12.74 dB，在另一音库的 jow 上为 −9.15 dB。未替换原音。另测 16 对的早段频谱方向均相符，后移窗仅 11 对相符。':'合用时，50 ms 窗的未校正 H1−H2 降低 '+p.db+' dB，有声跨度缩短 '+p.shorter+'%。跨音节存在反例，不能据此确认紧喉或历史音值。';
  $('labResult').innerHTML=finding+' <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/'+(ng?'nasal':'tense')+'.md">实测与反例</a>';
  $('labChoices').replaceChildren(...Object.entries(bank.lab).map(([k,v])=>action(k==='ng'?'ŋ / g':k,()=>openGroup('study',v.codes[0]),k===key?'active':'')));
 }
@@ -233,6 +249,23 @@ function showContext(code){
  $('contextActions').replaceChildren(...actions);
  $('contextActions').hidden=!actions.length;
  $('contextNote').innerHTML=esc(c.note)+' <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/'+esc(c.doc)+'.md">校读记录</a>';
+}
+const toneNames={'0':'调类未知','1':'平声','2':'上声','4':'入声'};
+const locusNames={tya:'《同音》甲',tyb:'《同音》乙',wh:'《文海》'};
+function showReview(code){
+ const p=bank.tail?.[code],loci=bank.loci?.[code];
+ $('locusCard').hidden=!loci;
+ $('tailCard').hidden=!p;
+ if(loci)$('locusRows').innerHTML=loci.map(([source,id,status,note,url])=>
+  '<p><a href="'+esc(url)+'">'+esc(locusNames[source]||source)+' '+esc(id)+' ↗</a><span>'+esc(note)+'</span></p>').join('');
+ if(!p)return;
+ const other=code==='U+18403'?'U+17D36':'U+18403';
+ $('tailOther').textContent='换听 '+String.fromCodePoint(parseInt(other.slice(2),16))+' '+bank.other[other][1];
+ $('tailOther').onclick=()=>openGroup('tail',other);
+ const tracks=['原元音','有声气尾','去掉周期声'].map((t,i)=>[p.sounds[i],t]);
+ $('tailPlayers').replaceChildren(...tracks.map(t=>action('▶ '+t[1],()=>play([t]))),
+   action('三段连听',()=>play([...tracks]),'primary'),action('停止',halt));
+ $('tailScore').innerHTML='末段周期性依次为 '+p.periodicity.map(x=>x.toFixed(3)).join('、')+'。数值反映波形重复程度，不能证明历史读音。 <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/fifth.md">参数与反例</a>';
 }
 function show(r){
  halt();$('body').hidden=!r;$('empty').hidden=!!r;
@@ -251,6 +284,7 @@ function show(r){
  current=r;
  showLab(r);
  showContext(r.code);
+ showReview(r.code);
  if(typeof history!=='undefined' && location.hash!=='#'+r.code)history.replaceState(null,'','#'+r.code);
  const menu=$('menu'), b=menu.querySelector('.active');
  menu.scrollLeft=b.offsetLeft-menu.offsetLeft-(menu.clientWidth-b.offsetWidth)/2;
@@ -270,10 +304,10 @@ function show(r){
    const info=bank.clips[key],flags=bank.routes[r.code]?.[i]?.[1]||[];
    const raw=i===1&&bank.ungraded[r.code];
    const display=s?esc((raw||s).replaceAll('<sub>?</sub>','₍?₎')):'—';
-   const hint=raw?'等别未定 · 原上标 '+raw[0]:i===3?'补充拟音':i===1&&/[1-4]$/.test(s)?'等别 '+s.at(-1):i===0&&/[12]$/.test(s)?'调类 '+s.at(-1):'';
+   const hint=raw?'等别未定 · 原上标 '+raw[0]+(bank.tone4?' · '+toneNames[bank.tone4[r.code]]:''):i===3?(bank.tail?.[r.code]?'有声气尾模型':'补充拟音'):i===1&&/[1-4]$/.test(s)?'等别 '+s.at(-1):i===0&&/[12]$/.test(s)?'调类 '+s.at(-1):'';
    const missing=reasons[bank.withheld[r.code]?.[i]]||'未附样音';
    return '<article'+(i===3?' class="only"':'')+'><small>'+label+(hint?' · '+hint:'')+'</small><div class="ipa">'+display+'</div>'+
-    (info?'<button data-clip="'+i+'" aria-label="试听'+label+'">▶ 试听</button><small>'+info[2]+' ms　<span class="pitch">'+info[3]+' → '+info[4]+' Hz</span></small><p>引擎转写　'+esc(info[1])+'</p><p>'+flags.map(f=>losses[f]).join('，')+'</p>':'<p>'+missing+'</p>')+'</article>';
+    (info?'<button data-clip="'+i+'" aria-label="试听'+label+'">▶ 试听</button><small>'+info[2]+' ms　<span class="pitch">'+info[3]+' → '+info[4]+' Hz</span></small><p>'+(bank.tail?.[r.code]?'引擎回显　'+esc(info[1])+'　另加气尾':'引擎转写　'+esc(info[1]))+'</p><p>'+flags.map(f=>losses[f]).join('，')+'</p>':'<p>'+missing+'</p>')+'</article>';
   }).join('');
   $('cols').querySelectorAll('button').forEach(btn=>btn.onclick=()=>play([+btn.dataset.clip]));
   let note=!playable(r)?'本字暂缺可核验的样音。保留原栏，不猜读。':extra?'补充读法与已测音段的引擎转写逐符一致，未验证跨体系音值。':shared?'两栏共用一条录音。合成时省略的区别，不能用这条录音检验。':'请比较音段。统一音高只用于实验，不能据此推定历史声调。';
@@ -284,9 +318,12 @@ function show(r){
   if(trail){
    const source=trail.source?' · <a href="'+esc(trail.source)+'">查原始出处</a>':'';
    note=(bank.context?.[r.code]?'<b>单字缺音</b>　上方文献对照不计入单字试听。':'<b>'+(trail.reading?'补充试读':'暂缺样音')+'</b>　'+esc(trail.reason))+(bank.pending[r.code]?'<p>'+Object.entries(bank.pending[r.code]).map(([k,v])=>schemes[k]+'　'+esc(v)).join('　')+'</p>':'')+
-    '<p class="meta">字形索引 '+esc(trail.ref)+source+' · <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/'+(bank.context?.[r.code]?'fourth':'recovery')+'.md">逐字依据与取舍</a></p>';
+    '<p class="meta">字形索引 '+esc(trail.ref)+source+' · <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/'+(bank.tail?.[r.code]||bank.loci?.[r.code]?'fifth':bank.context?.[r.code]?'fourth':'recovery')+'.md">逐字依据与取舍</a></p>';
   }
-  if(bank.ungraded[r.code])note+='<p>三宅栏保留原上标，₍?₎ 表示下标未知。<a href="https://github.com/mangooding/tangut-voice/blob/main/docs/primary-followup.md">原串核查</a></p>';
+  if(bank.ungraded[r.code]){
+   const tone=bank.tone4?.[r.code];
+   note+='<p>三宅栏保留原上标，₍?₎ 表示下标未知。'+(toneNames[tone]?'三宅 4.0 记为'+toneNames[tone]+'，调值未定。':'')+' <a href="https://github.com/mangooding/tangut-voice/blob/main/docs/miyake5.md">调类与等别核查</a></p>';
+  }
   const sources='<a href="https://en.wiktionary.org/w/index.php?oldid=79050796">李范文</a>、<a href="https://en.wiktionary.org/w/index.php?oldid=79050797">三宅</a>'+(extra?.[3]?'、<a href="https://en.wiktionary.org/w/index.php?oldid='+extra[3]+'">'+schemes[extra[0]]+'</a>':'');
   $('notes').innerHTML='<div class="note">'+note+'</div><p class="meta">英语 Wiktionary 贡献者 · '+sources+'（CC BY-SA 4.0）。龚煌城栏仅在 20 字精听中逐例引用。</p>'+reviewText(r.code);
   const details=[0,1,3].filter(i=>route(r,i)).map(i=>'<p>'+(i===3?schemes[extra[0]]:names[i*2])+'　<code>'+esc(route(r,i))+'</code></p>').join('');
@@ -303,7 +340,7 @@ function show(r){
  $('cols').querySelectorAll('button').forEach(btn=>btn.onclick=()=>play([+btn.dataset.clip]));
  $('notes').innerHTML='<p class="meta">'+(sounds.length?'基频为合成有声段首尾各五分之一的中位数。':'当前为无音频版。')+'三宅末数不作声调。</p><div class="note"><b>'+(filters.diff(r)?'李、龚写法有异':'李、龚写法相同')+'</b>　'+esc(r.note)+'</div>';
  if(flat===2)$('notes').innerHTML='<p class="accent">'+(r.tone===1?'平声高降 · 目标 172 → 105 Hz':'上声中平 · 复用统一档 135 Hz')+'。绝对频率由本项目设定，历史调值未定。</p>'+$('notes').innerHTML;
- if(r.n===8)$('notes').innerHTML+='<p class="accent">统一档 ŋ / g 两栏的低频周期段同为 75 ms，本次指标未能区分起音。</p>';
+ if(r.n===8)$('notes').innerHTML+='<p class="accent">统一档 ŋ / g 两栏的低频周期段同为 75 ms。早段频谱方向可以区分这两条合成音，但 m/b 和 n/d 也有相同方向。<a href="https://github.com/mangooding/tangut-voice/blob/main/docs/onset5.md">短窗复验</a></p>';
  $('notes').innerHTML+='<details><summary>音素替代与控制码</summary><p class="meta">eSpeak NG 的控制码及引擎转写，未作人工音标鉴定。三宅栏为演示简读。</p>'+r.clips.map((c,i)=>'<p>'+names[i]+'　'+esc(c.voice)+'　<code>'+esc(c.ph)+'</code>　'+esc(c.ipa)+'</p>').join('')+'<a href="https://github.com/mangooding/tangut-voice/blob/main/reports/acoustics.tsv">声学测量与文件哈希</a></details>';
  $('rime').innerHTML='韵表序号 '+esc(r.seq)+(r.fan?'　《文海》'+esc(r.wen)+'　反切 <strong>'+esc(r.fan)+'</strong>':'　样本未列反切')+(r.check.length?'<p class="meta">三栏已经逐项对照十九订稿 '+esc(r.check.join('、'))+' 表。</p>':'');
  $('ms').innerHTML=r.sources.length?'<table><tr><th>馆号 · 行位</th><th>West</th><th>Tai</th><th>Stein</th></tr>'+r.sources.map(g=>'<tr><td><a href="https://www.babelstone.co.uk/Tangut/Or_12380_'+Number(g.position.split('·')[0])+'.html">'+esc(g.position)+'</a></td><td>'+esc(g.West)+'</td><td>'+esc(g.Tai)+'</td><td>'+esc(g.Stein1928)+'</td></tr>').join('')+'</table><p class="meta">据 West 对读表复核，未校原件。横线表示未列。多次出现不能算作多份独立证据。</p>':'本批未列藏文注音。';

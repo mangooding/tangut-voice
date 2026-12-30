@@ -69,6 +69,10 @@ function answerTrial(item,i){
  $('testChoices').hidden=true;
  $('testStatus').textContent=(match===null?'已跳过':match?'匹配':'未匹配')+' · X 是 '+answer;
  $('testAnswer').textContent='A　'+forms[0]+'　 B　'+forms[1]+(!item.trimmed&&item.stable?'。这组也能按时长区分。':'');
+ if(item.spectra){
+  const state={forward:'正向',reverse:'反向',mixed:'未稳定',abstain:'不可测'};
+  $('testAnswer').textContent+=' 等长片段的频谱检验，起音'+state[item.spectra[0]]+'，后移窗'+state[item.spectra[1]]+'。m/b 和 n/d 的起音也呈正向，无法据此认定发音部位。';
+ }
  $('testStop').hidden=true;
  $('testNext').textContent=results.length===deck.length?'查看结果':'下一组';
  $('testNext').hidden=false;

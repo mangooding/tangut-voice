@@ -25,7 +25,15 @@ class Snapshot(unittest.TestCase):
             validate(rows, sources)
 
     def test_rebuild(self):
-        self.assertEqual(render(ROOT/'audio'), (ROOT/'index.html').read_text('utf-8'))
+        from filecmp import cmp
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        with TemporaryDirectory() as folder:
+            output = Path(folder)/'rebuilt.html'
+            render(ROOT/'audio', destination=output)
+            self.assertTrue(cmp(output, ROOT/'index.html', shallow=False))
+            render(None, destination=output)
+            self.assertEqual(output.read_bytes(),render(None).encode())
         self.assertEqual(len(set(f.read_bytes() for f in (ROOT/'audio').glob('*.wav'))), 82)
 
 
